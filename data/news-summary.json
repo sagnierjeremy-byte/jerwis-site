@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-11-28T13:51:25.717Z",
-  "day_label": "Samedi 28 novembre",
+  "generated_at": "2026-11-29T13:56:38.590Z",
+  "day_label": "Dimanche 29 novembre",
   "items": [
     {
-      "title": "S&P menace de dégrader la note de la France",
-      "why_it_matters": "Je retiens que nos finances publiques restent fragiles. Ça peut faire monter les taux et freiner les investissements des entreprises.",
+      "title": "300 patrons alertent : 500 à 800 € de surcoût par salarié",
+      "why_it_matters": "Je retiens que le partage de la valeur va alourdir ma fiche de paie. C'est une vraie prise de conscience collective.",
       "sources": [
         {
           "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/conjoncture/c-est-un-avertissement-reagit-roland-lescure-a-la-perspective-negative-de-s-p-sur-la-dette-francaise-20261128"
+          "url": "https://www.lefigaro.fr/societes/un-surcout-de-500-a-800-euros-par-salarie-300-grands-patrons-demandent-la-suppression-d-un-article-du-budget-de-la-secu-20261129"
         },
         {
           "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/s-p-maintient-la-note-de-la-france-mais-menace-de-la-degrader-la-faute-a-une-politique-economique-qui-soigne-le-mal-par-le-mal-selon-eric-coquerel_8304498.html#xtor=RSS-3-%5Beconomie%5D"
+          "url": "https://www.franceinfo.fr/economie/budget/pres-de-300-patrons-demandent-la-suppression-d-un-article-du-budget-de-la-securite-sociale-sur-le-partage-de-la-valeur_8305665.html#xtor=RSS-3-%5Beconomie%5D"
         }
       ]
     },
     {
-      "title": "Les méga-data centers poussent partout en France",
-      "why_it_matters": "Je note que l'IA demande énormément d'énergie et d'espace. Ça change nos territoires et nos factures électriques futures.",
+      "title": "Le SMIC augmente d'au moins 0,6 % au 1er décembre",
+      "why_it_matters": "Je note que le coup de pouce au smic est confirmé. Ça change directement mon coût de personnel si j'ai des salariés au minimum.",
       "sources": [
         {
-          "name": "Presse-citron",
-          "url": "https://www.presse-citron.net/les-effets-sur-notre-quotidien-sont-concrets-pourquoi-larrivee-des-mega-data-centers-concerne-tous-les-francais/"
+          "name": "France Info Éco",
+          "url": "https://www.franceinfo.fr/economie/le-coup-de-pouce-au-smic-sera-d-au-moins-0-6-confirme-le-ministre-du-travail_8305569.html#xtor=RSS-3-%5Beconomie%5D"
         }
       ]
     },
     {
-      "title": "Binance quitte l'Europe, la régulation crypto se durcit",
-      "why_it_matters": "Je retiens que même les géants peinent à obtenir leurs autorisations. La nouvelle régulation change la donne pour les entreprises de la finance.",
+      "title": "Les prix alimentaires vont augmenter de 4 % début 2027",
+      "why_it_matters": "Je retiens que le ministre du Commerce confirme la hausse. Ça impacte mes coûts si je suis dans la restauration ou l'alimentaire.",
       "sources": [
         {
-          "name": "Le Monde Pixels",
-          "url": "https://www.lemonde.fr/economie/article/2026/11/28/binance-geant-mondial-des-cryptomonnaies-prepare-sa-sortie-de-l-europe-faute-de-visa-des-regulateurs_6816107_3234.html"
+          "name": "France Info Éco",
+          "url": "https://www.franceinfo.fr/economie/pouvoir-achat/les-prix-des-produits-alimentaires-vont-augmenter-avertit-le-ministre-du-commerce_8305458.html#xtor=RSS-3-%5Beconomie%5D"
         },
         {
           "name": "Le Monde Économie",
-          "url": "https://www.lemonde.fr/economie/article/2026/11/28/binance-geant-mondial-des-cryptomonnaies-prepare-sa-sortie-de-l-europe-faute-de-visa-des-regulateurs_6816107_3234.html"
+          "url": "https://www.lemonde.fr/economie/article/2026/11/29/le-monde-agricole-cherche-a-peser-dans-les-negociations-entre-distributeurs-et-industriels-nous-voulons-savoir-qui-nous-ment-le-plus_6816341_3234.html"
         }
       ]
     },
     {
-      "title": "Un outil IA pour tableurs promet de gagner des heures",
-      "why_it_matters": "Je retiens que l'IA remplit les feuilles de calcul toute seule. C'est concret pour la productivité des petites entreprises.",
+      "title": "Le Sénat veut recalculer la taxe foncière à chaque achat",
+      "why_it_matters": "Je note que la taxe foncière pourrait exploser dès que j'achète ou hérite d'un local. À prévoir dans mes simulations immobilières.",
       "sources": [
         {
-          "name": "ZDNet France",
-          "url": "https://www.zdnet.fr/pratique/jai-teste-claude-sheets-sur-trois-taches-et-ca-ma-permis-de-gagner-des-heures-de-travail-en-seulement-10-minutes-508834.htm#xtor=RSS-1"
+          "name": "Capital",
+          "url": "https://www.capital.fr/immobilier/vous-achetez-ou-heritez-d-un-logement-le-senat-veut-recalculer-votre-taxe-fonciere-et-ca-pourrait-couter-cher-1532249"
         }
       ]
     },
     {
-      "title": "Fuite record de 2 milliards de mots de passe",
-      "why_it_matters": "Je note que les Français sont visés. C'est un rappel brutal de sécuriser les accès de nos entreprises maintenant.",
+      "title": "Hausse des taux : jusqu'à 17 000 € d'emprunt en moins",
+      "why_it_matters": "Je retiens que la hausse des taux réduit mon pouvoir d'achat immobilier. Mon futur local commercial ou personnel rétrécit.",
       "sources": [
         {
-          "name": "01net",
-          "url": "https://www.01net.com/actualites/fuite-geante-de-2-milliards-de-mots-de-passe-le-chercheur-alerte-les-francais-une-cible-plus-rentable-pour-les-pirates.html"
+          "name": "Capital",
+          "url": "https://www.capital.fr/immobilier/votre-futur-logement-va-retrecir-la-hausse-des-taux-vous-fait-perdre-jusqu-a-17-000-euros-demprunt-1532248"
         }
       ]
     }
