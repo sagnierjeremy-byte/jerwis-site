@@ -516,8 +516,9 @@
       "topic": "faire ses courses moins cher avec l'IA : planifier ses repas, comparer les prix, faire sa liste, ce qui marche vraiment en France",
       "type": "A",
       "priority": 2,
-      "status": "pending",
-      "added": "2026-11-02"
+      "status": "done",
+      "added": "2026-11-02",
+      "published_at": "2026-11-30"
     },
     {
       "id": "aider-parents-ia",

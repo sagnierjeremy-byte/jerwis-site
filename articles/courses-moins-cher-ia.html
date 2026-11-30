@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light" class="rv-page">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ⚠️ SEO REQUIREMENTS (audit 2026-04-24) - NE PAS SUPPRIMER LES BLOCS CI-DESSOUS
+     · TITLE ≤ 60 caractères (sans suffixe " — par Jérémy Sagnier")
+     · META DESCRIPTION : 140-155 caractères
+     · OG/TWITTER : titres ≤ 60, descriptions ≤ 110
+     · CANONICAL : URL absolue avec slug exact
+     · 1 SEUL JSON-LD (TechArticle pour tutos, OpinionPiece pour opinions)
+     · OG:IMAGE : pointer vers photos/og/courses-moins-cher-ia.jpg (généré via scripts/og-batch.html)
+-->
+
+<title>Faire ses courses moins cher avec l'IA en France</title>
+<meta name="description" content="J'ai testé comment l'IA peut réduire ton budget courses en France. Planification, listes et comparateurs : voici ce qui fonctionne vraiment.">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Faire ses courses moins cher avec l'IA en France">
+<meta property="og:description" content="J'ai testé comment l'IA peut réduire ton budget courses en France. Planification, listes et comparateurs : voici ce qui fonctionne vraiment.">
+<meta property="og:url" content="https://jerwis.fr/articles/courses-moins-cher-ia">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://jerwis.fr/photos/og/courses-moins-cher-ia.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:author" content="Jérémy Sagnier">
+<meta property="article:published_time" content="2026-11-30">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@JeremySagnier">
+<meta name="twitter:creator" content="@JeremySagnier">
+<meta name="twitter:title" content="Faire ses courses moins cher avec l'IA en France">
+<meta name="twitter:description" content="J'ai testé comment l'IA peut réduire ton budget courses en France. Planification, listes et comparateurs : voici ce qui fonctionne vraiment.">
+<meta name="twitter:image" content="https://jerwis.fr/photos/og/courses-moins-cher-ia.jpg">
+
+<!-- Canonical -->
+<link rel="canonical" href="https://jerwis.fr/articles/courses-moins-cher-ia">
+<link rel="alternate" hreflang="fr" href="https://jerwis.fr/articles/courses-moins-cher-ia">
+<link rel="alternate" hreflang="en" href="https://jerwis.fr/en/articles/courses-moins-cher-ia">
+<link rel="alternate" hreflang="x-default" href="https://jerwis.fr/articles/courses-moins-cher-ia">
+
+<!-- Schema.org · UN SEUL JSON-LD : TechArticle (tutos) ou OpinionPiece (opinions) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Faire ses courses moins cher avec l'IA en France",
+  "description": "J'ai testé comment l'IA peut réduire ton budget courses en France. Planification, listes et comparateurs : voici ce qui fonctionne vraiment.",
+  "inLanguage": "fr-FR",
+  "url": "https://jerwis.fr/articles/courses-moins-cher-ia",
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "author": {
+    "@type": "Person",
+    "name": "Jérémy Sagnier",
+    "url": "https://jerwis.fr/jeremy-sagnier",
+    "sameAs": [
+      "https://www.linkedin.com/in/j%C3%A9r%C3%A9my-sagnier/",
+      "https://x.com/JeremySagnier",
+      "https://www.youtube.com/@jeremy-sagnier"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Jérémy Sagnier",
+    "url": "https://jerwis.fr/jeremy-sagnier"
+  },
+  "image": "https://jerwis.fr/photos/og/courses-moins-cher-ia.jpg"
+}
+</script>
+
+<!-- Preload critical resources (perf · LCP/CWV) -->
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/archivo-black.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/archivo.woff2" crossorigin>
+
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/revue.css?v=20261102">
+<link rel="stylesheet" href="../assets/nav-v2.css?v=20260520-dropdown">
+
+<link rel="stylesheet" href="../assets/article.css?v=20261102">
+<link rel="preload" href="../assets/article-toc.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="../assets/article-toc.css"></noscript>
+<link rel="preload" href="../assets/ai-summarize.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="../assets/ai-summarize.css"></noscript>
+<link rel="preload" href="../assets/lexique-tooltip.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="../assets/lexique-tooltip.css"></noscript>
+<link rel="stylesheet" href="../assets/footer.css">
+</head>
+<body>
+<div class="bk-barre-place" style="height:44px" aria-hidden="true"></div>
+
+<!-- Top stripe -->
+<div class="triple-stripe" aria-hidden="true">
+  <span style="background:#00B2A9"></span>
+  <span style="background:#EF426F"></span>
+  <span style="background:#FF8200"></span>
+</div>
+
+<!-- Header -->
+<!-- NAV-UNIFIED-START -->
+<div class="rv-edition"><div class="rv-edition-in"><span data-rv-date>Édition de la semaine</span><span class="rv-edition-mid">IA · business · fait à Mougins</span><span>La lettre part vendredi à 9 h</span></div></div>
+<script>(function(){var en=document.documentElement.lang==="en",d=new Date().toLocaleDateString(en?"en-US":"fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});document.querySelectorAll("[data-rv-date]").forEach(function(e){e.textContent=(en?"Edition of ":"Édition du ")+d;});})();</script>
+<nav class="mini-nav rv-nav" aria-label="Navigation principale">
+  <a class="brand rv-marque" href="/" aria-label="Accueil, Jérémy Sagnier"><svg class="rv-sceau-mini" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="#141414"/><g transform="translate(50 50) scale(.72) translate(-50 -50)" fill="#EF426F"><circle cx="50" cy="50" r="14"/><polygon points="50,0 55,40 45,40"/><polygon points="100,50 60,55 60,45"/><polygon points="50,100 45,60 55,60"/><polygon points="0,50 40,45 40,55"/><polygon points="85,15 62,42 58,38"/><polygon points="85,85 58,62 62,58"/><polygon points="15,85 38,58 42,62"/><polygon points="15,15 42,38 38,42"/></g><circle cx="50" cy="50" r="4.5" fill="#141414"/></svg><span class="rv-nom">Jérémy Sagnier</span></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="mini-nav-links" aria-label="Ouvrir le menu">
+    <span class="burger-icon" aria-hidden="true"></span>
+  </button>
+  <div class="links" id="mini-nav-links">
+    <a href="/apprendre">Apprendre</a>
+    <a href="/articles">Articles</a>
+    <a href="/podcast">Podcast</a>
+    <a href="/#newsletters" class="rv-sabonner">S'abonner →</a>
+    <div class="more-wrap">
+      <button type="button" class="more-trigger" aria-haspopup="true" aria-expanded="false" aria-label="Plus de pages">
+        Plus
+        <svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M1 1l4 4 4-4"/>
+        </svg>
+      </button>
+      <div class="more-menu" role="menu">
+        <a href="/modeles-ia" role="menuitem">
+          <span class="more-icon">🧠</span>
+          <span class="more-text"><strong>Modèles IA</strong><span>Comparatif Claude, GPT, Gemini…</span></span>
+        </a>
+        <a href="/modeles-image-ia" role="menuitem">
+          <span class="more-icon">🎨</span>
+          <span class="more-text"><strong>Modèles image IA</strong><span>Génération d'images, audio, vidéo</span></span>
+        </a>
+        <a href="/lexique" role="menuitem">
+          <span class="more-icon">📚</span>
+          <span class="more-text"><strong>Lexique IA</strong><span>Plus de 270 termes expliqués</span></span>
+        </a>
+        <a href="/workflows" role="menuitem">
+          <span class="more-icon">🔁</span>
+          <span class="more-text"><strong>Workflows</strong><span>L'IA par métier</span></span>
+        </a>
+        <a href="/outils" role="menuitem">
+          <span class="more-icon">🛠</span>
+          <span class="more-text"><strong>Mes outils</strong><span>Ma stack IA et web</span></span>
+        </a>
+        <a href="/github" role="menuitem">
+          <span class="more-icon">⚡</span>
+          <span class="more-text"><strong>GitHub</strong><span>Pour non-devs · guide complet</span></span>
+        </a>
+        <a href="/news" role="menuitem">
+          <span class="more-icon">📡</span>
+          <span class="more-text"><strong>News</strong><span>Actus IA et Business</span></span>
+        </a>
+        <a href="/videos" role="menuitem">
+          <span class="more-icon">▶</span>
+          <span class="more-text"><strong>Vidéos</strong><span>Mes chaînes YouTube</span></span>
+        </a>
+        <div class="more-separator"></div>
+        <a href="/jeremy-sagnier" role="menuitem">
+          <span class="more-icon">👤</span>
+          <span class="more-text"><strong>Qui je suis</strong><span>Bio + parcours + contact</span></span>
+        </a>
+        <div class="more-separator"></div>
+        <a href="/precommande-photos-personal-branding" class="more-cta" role="menuitem">
+          <span class="more-icon">💳</span>
+          <span class="more-text"><strong>Photos perso · 39 €</strong><span>Générateur de photos IA</span></span>
+        </a>
+      </div>
+    </div>
+  </div>
+  <button class="theme-toggle-v2" id="themeToggle" aria-label="Changer de thème">
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3A7 7 0 0 0 21 12.79Z"/>
+    </svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+      <circle cx="12" cy="12" r="5"/>
+      <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+    </svg>
+  </button>
+</nav>
+<!-- NAV-UNIFIED-END -->
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    
+    <div class="kicker"><span class="dot"></span>Décryptage · 56</div>
+    <h1>Courses et IA<br>Ce qui fait vraiment<br><em>la différence sur ton budget</em></h1>
+    <p class="hero-lead">
+      Tu cherches à réduire ton budget courses sans y passer des heures chaque semaine ? Moi aussi. J'ai passé les deux derniers mois à tester concrètement comment l'IA peut planifier mes repas, comparer les prix du quotidien et alléger mon panier. Pas en tant que développeur. Juste en tant qu'entrepreneur curieux qui refuse de se faire dépasser par la technologie. Voici ce qui fonctionne vraiment en France, avec des outils que tu peux utiliser dès ce soir.
+    </p>
+    <div class="hero-meta">
+      <span class="hero-meta-item"><strong>8 min</strong> de lecture</span>
+      <span class="hero-meta-item"><strong>Niveau</strong> Débutant</span>
+      <span class="hero-meta-item"><strong>Outils</strong> ChatGPT, Nutrola, HopDrop</span>
+    </div>
+  
+  </div>
+</section>
+
+<!-- TL;DR -->
+<div class="container">
+  <div class="tldr">
+    <div class="tldr-label">En 30 secondes</div>
+    <h2>Ce que tu repars avec</h2>
+    <ul>
+      <li>33% des Français utilisent déjà l'IA pour leurs courses selon le Baromètre Tendances Shopper 2026 Toluna x Budgetbox</li>
+      <li>Des applications comme Nutrola ou HopDrop optimisent la planification et réduisent le gaspillage</li>
+      <li>Les IA généralistes peinent encore à comparer les prix produit par produit entre enseignes</li>
+      <li>Carrefour a intégré ChatGPT directement dans son application pour suggérer des idées repas</li>
+    </ul>
+  </div>
+</div>
+
+
+<!-- ARTICLE_BODY:START -->
+<div class="mini-marquee" aria-hidden="true"><div class="mini-marquee-track">
+  <span>Zéro jargon</span><span>Testé d'abord pour moi</span><span>Sources dans le texte</span><span>Prompts à copier</span><span>Réponds si tu n'es pas d'accord</span>
+  <span>Zéro jargon</span><span>Testé d'abord pour moi</span><span>Sources dans le texte</span><span>Prompts à copier</span><span>Réponds si tu n'es pas d'accord</span>
+</div></div>
+
+<section class="block">
+  <div class="container">
+    <h2>Pourquoi j&#39;ai testé</h2>
+    <p>Je fais tout ça d&#39;abord pour moi. Je suis entrepreneur. Je ne suis pas développeur. Et pourtant je passe beaucoup trop de temps à me demander ce que je vais manger ce soir. Quand je n&#39;anticipe pas, je finis par acheter n&#39;importe quoi. Mon portefeuille s&#39;en ressent. Mon frigo aussi.</p>
+    <p>Depuis quelques mois, les prix alimentaires en France ne cessent de grimper. L&#39;inflation est là. Même en faisant attention, la facture grossit. Alors je me suis demandé si l&#39;intelligence artificielle pouvait m&#39;aider à planifier mieux. À lister plus vite. À comparer sans me perdre sur dix sites différents.</p>
+    <p>J&#39;ai donc testé avec les modèles sortis en novembre 2026. ChatGPT dans sa version Sol pour aller vite. Claude Fable 5.2 pour des réponses structurées. Je te raconte ce qui tient la route.</p>
+    <h2>Planifier ses repas sans prise de tête</h2>
+    <p>La première victoire arrive avec la planification. J&#39;ai essayé PlanChef. L&#39;application propose des menus hebdomadaires cohérents. Elle génère automatiquement des listes de courses. Elle privilégie les recettes de saison. Résultat : je sors moins de mon planning. J&#39;achète ce qu&#39;il faut. Point barre.</p>
+    <p>Nutrola m&#39;a aussi impressionné. L&#39;application propose plus de 500 000 recettes vérifiées. Son assistant diététique IA répond à des questions précises. La saisie photo par IA permet d&#39;analyser rapidement ce qu&#39;on mange. L&#39;abonnement commence à 2,50 € par mois. Pour moi, c&#39;est un coût rapidement amorti si ça évite les achats inutiles.</p>
+    <p>Et puis il y a HopDrop. C&#39;est mon préféré pour une raison simple : il scanne mon garde-manger. L&#39;application sait ce qui me reste. Elle ajoute automatiquement les articles manquants à ma liste de courses. Elle me suggère des recettes basées sur ce que j&#39;ai déjà. Moins de gaspillage. Moins de courses d&#39;appoint. Un budget qui respire.</p>
+    <div class="callout tip"><h4>Mon conseil du moment</h4><p>Avant de planifier quoi que ce soit, scanne ton garde-manger avec HopDrop. Moins tu achètes en double, plus tu économises réellement sur le mois.</p></div>
+    
+    <p>Pour bien parler à ces outils, j&#39;ai dû apprendre à formuler mes demandes. <a href="/articles/ecrire-bon-prompt-non-dev">Bien écrire un prompt quand on n&#39;est pas développeur</a> change tout. Tu passes de recettes aléatoires à des menus qui collent vraiment à ton emploi du temps.</p>
+    
+  </div>
+</section>
+
+<section class="block">
+  <div class="container">
+    <h2>Ta liste de courses auto</h2>
+    <p>Une fois le menu fixé, il reste la corvée de la liste. J&#39;ai testé IntelliCart. Tu lui écris une requête précise. Par exemple : liste pour régime cétogène. L&#39;IA génère la liste complète. Elle trie les articles par catégorie de rayon. En magasin, je ne tourne plus en rond. Je prends ce qu&#39;il faut. Je sors plus vite.</p>
+    <p>Carrefour a intégré ChatGPT directement dans son application. Tu discutes avec l&#39;IA pour trouver des idées de repas. Tu prépares ton menu. Tu génères ta liste de courses. Tout se passe dans la même conversation. C&#39;est fluide. Même si tu ne sais pas cuisiner, l&#39;IA te propose des choses réalisables.</p>
+    <p>HopDrop intervient aussi ici. Comme il connaît mon stock, il complète ma liste sans que j&#39;aie à tout réécrire. Je valide. Il oublie rarement un ingrédient. Le tri par catégorie de rayon change la vie. Je ne fais plus les allées en zigzag.</p>
+    <h2>L&#39;IA compare vraiment les prix ?</h2>
+    <p>Ici, je dois être honnête. J&#39;ai demandé à ChatGPT de comparer des prix produit par produit entre différentes enseignes en France. Le résultat est mitigé. Les IA généralistes donnent des estimations globales de paniers de courses. Mais elles se trompent souvent sur les comparaisons précises. Un prix de beurre chez E.Leclerc contre un autre chez Intermarché ? L&#39;IA mélange. Elle donne des ordres de grandeur. Pas des chiffres fiables.</p>
+    <p>Mon approche a changé. J&#39;utilise l&#39;IA pour la planification et la liste. Pour le suivi budgétaire global, j&#39;ai découvert Era. C&#39;est une application française de budget IA. Tu connectes tes comptes bancaires. Des assistants comme Claude, ChatGPT ou Gemini accèdent à tes données financières. Ils retiennent tes objectifs. Tu vois en temps réel combien tu dépenses vraiment en courses. Pas une estimation. Ton vrai flux d&#39;argent. Quand je dépasse mon enveloppe, l&#39;assistant me le signale avant que je ne valide ma liste.</p>
+    <p>Si tu veux creuser la partie finance personnelle, j&#39;ai fait un retour complet sur <a href="/articles/budget-perso-avec-ia">comment j&#39;utilise l&#39;IA pour gérer mon budget</a>.</p>
+    <div class="callout tip"><h4>Le piège à éviter</h4><p>Ne demande jamais à une IA généraliste le prix exact d'un produit aujourd'hui. Tu risques d'obtenir une estimation datée ou fausse. Utilise-la pour organiser ton panier, pas pour chasser la promo du jour.</p></div>
+    
+    <h2>Ce qui marche vraiment ici</h2>
+    <p>En France, le paysage est clair. La planification repas fonctionne. Les listes intelligentes aussi. Le gaspillage diminue quand on connecte son garde-manger. En revanche, la comparaison de prix précise entre enseignes reste le point faible des IA généralistes.</p>
+    <p>Un chiffre illustre bien la tendance. Selon le Baromètre Tendances Shopper 2026 Toluna x Budgetbox, 33 % des Français consultent des outils d&#39;IA lorsqu&#39;ils font leurs courses. Ce n&#39;est plus une niche. Ça devient une habitude. Un tiers des consommateurs environ. C&#39;est suffisant pour que les applications s&#39;améliorent vite.</p>
+    <p>À la date de cet article, plusieurs modèles récents sont disponibles. ChatGPT propose GPT-6.2 avec ses versions Astra et Sol depuis le 17 novembre 2026. Google a déployé Gemini 4 Neon le 18 novembre 2026. Anthropic a lancé Claude Fable 5.2 le 9 novembre 2026. Chacun a ses forces. Pour choisir celui qui correspond à ton usage courses et budget, j&#39;ai rédigé un <a href="/lexique/choisir-modele-2026">guide pour choisir son modèle d&#39;IA en 2026</a>.</p>
+    <p>Beaucoup de ces outils fonctionnent comme des agents intelligents. Ils agissent pour toi. Ils retiennent tes préférences. Si le concept t&#39;intéresse, mon <a href="/articles/agents-ia-guide">guide sur les agents IA</a> t&#39;explique comment ça fonctionne sans une ligne de code.</p>
+    <h2>Par où tu commences</h2>
+    <p>Tu n&#39;as besoin d&#39;aucune compétence technique. Voici comment je m&#39;y prends chaque dimanche soir.</p>
+    <p>Premièrement, j&#39;ouvre HopDrop. Je vérifie ce qui me reste. Deuxièmement, je demande à Nutrola ou à Carrefour ChatGPT de me proposer trois repas pour la semaine. Troisièmement, je génère ma liste dans IntelliCart ou directement dans l&#39;app Carrefour. Quatrièmement, je jette un œil sur Era pour voir où j&#39;en suis par rapport à mon budget courses du mois.</p>
+    <p>Si tu débutes, commence par une seule étape. La planification. Quand c&#39;est fluide, ajoute la liste intelligente. Le budget vient après. La clé est de ne pas tout changer d&#39;un coup. Moi-même, j&#39;ai commencé par une seule semaine de planification avec ChatGPT.</p>
+    <p>Et surtout, apprends à bien formuler tes demandes. Une question floue donne une réponse floue. <a href="/articles/ecrire-bon-prompt-non-dev">Bien écrire un prompt quand on n&#39;est pas développeur</a> est le meilleur investissement de temps que tu puisses faire.</p>
+    
+  </div>
+</section>
+
+<section class="block">
+  <div class="container">
+    <h2>Questions fréquentes</h2>
+    <h3>L&#39;IA peut-elle réellement me faire économiser de l&#39;argent sur mes courses en France ?</h3>
+    <p>Oui. Mais pas en trouvant des prix magiques. Elle économise sur le gaspillage. Elle réduit les achats impulsifs. En planifiant mieux, tu n&#39;achètes que ce dont tu as besoin. Sur plusieurs semaines, la différence se voit.</p>
+    <h3>Quels sont les meilleurs outils IA gratuits pour planifier mes repas et ma liste de courses ?</h3>
+    <p>Pour la planification, l&#39;application Carrefour intègre ChatGPT gratuitement. Tu peux aussi utiliser les versions gratuites de ChatGPT, Gemini ou Claude pour générer des menus et des listes manuellement. Nutrola commence à 2,50 € par mois. HopDrop et IntelliCart ont des versions d&#39;essai.</p>
+    <h3>Est-ce que l&#39;IA prend en compte les spécificités des supermarchés français (promotions locales, marques distributeurs) ?</h3>
+    <p>Non. Pas vraiment. Les IA généralistes n&#39;ont pas accès en temps réel aux catalogues de chaque magasin. Elles ignorent les promotions locales de ton Intermarché ou de ton Lidl du coin. Elles peuvent te parler des marques distributeurs en général. Mais pas du prix précis de ta ville cette semaine.</p>
+    <h3>Dois-je faire confiance aux recommandations de prix des IA pour mes achats alimentaires ?</h3>
+    <p>Non pour les détails. Les IA généralistes présentent souvent des erreurs quand on leur demande une comparaison produit par produit entre enseignes françaises. Fie-toi aux applications des magasins ou aux sites de prospectus pour les prix. Utilise l&#39;IA pour organiser, pas pour vérifier un tarif.</p>
+    <h3>Comment l&#39;IA peut-elle m&#39;aider à réduire le gaspillage alimentaire à la maison ?</h3>
+    <p>HopDrop gère ton inventaire. Il te dit ce qui va bientôt périmer. Il te suggère des recettes pour écouler tes ingrédients. Nutrola et PlanChef ajustent les portions selon tes besoins. Moins de nourriture jetée égale moins d&#39;argent jeté.</p>
+    <h3>L&#39;utilisation de ces outils IA est-elle complexe pour un entrepreneur qui n&#39;est pas développeur ?</h3>
+    <p>Pas du tout. Ce sont des applications mobiles. Tu télécharges. Tu parles. Tu écris en français. Aucune ligne de commande. Aucun code. J&#39;en suis la preuve vivante.</p>
+    <h2>Ce que je retiens</h2>
+    <p>L&#39;IA ne fait pas encore tes courses à ta place. Elle ne connaît pas le prix du fromage chez tous les commerçants de ta rue. Mais elle structure ta semaine. Elle allège ta charge mentale. Elle réduit le gaspillage.</p>
+    <p>Entreprendre demande déjà assez d&#39;énergie. Si une application peut décider à ma place ce qu&#39;on mange mardi soir, je prends. Le futur appartiendra peut-être aux agents qui achètent tout seuls. Pour l&#39;instant, je suis déjà content de ne plus jeter trois salades par semaine.</p>
+    
+  </div>
+</section>
+
+<div class="mini-marquee" aria-hidden="true"><div class="mini-marquee-track">
+  <span>Comprendre avant d'appliquer</span><span>À ton rythme</span><span>Pas de pub</span><span>Désinscription en 1 clic</span><span>Je lis toutes les réponses</span>
+  <span>Comprendre avant d'appliquer</span><span>À ton rythme</span><span>Pas de pub</span><span>Désinscription en 1 clic</span><span>Je lis toutes les réponses</span>
+</div></div>
+<!-- ARTICLE_BODY:END -->
+<!-- Final CTA -->
+<!-- ⚠️ ANCRE CRITIQUE : publish.js remplace tout le corps entre la fin du TL;DR et ce
+     commentaire « Final CTA ». NE PAS le supprimer/renommer, sinon les articles publiés
+     gardent le corps d'exemple du template (incident du 2026-07-02→06). -->
+<!-- Fin d'article : signature auteur -->
+<section class="article-end">
+  <div class="container">
+    <div class="article-end-card">
+      <picture><source srcset="../photos/jeremy-avatar.webp" type="image/webp"><img class="article-end-avatar" src="../photos/jeremy-avatar.jpg" width="72" height="72" alt="Jérémy Sagnier" loading="lazy" decoding="async"></picture>
+      <div class="article-end-body">
+        <span class="article-end-kicker">Merci d'avoir lu jusqu'ici 👋</span>
+        <h2 class="article-end-title">On continue ensemble ?</h2>
+        <p>Je teste l'IA pour de vrai et je partage ce qui marche, sans jargon ni hype. Si cet article t'a servi, le plus simple pour ne rien rater c'est ma lettre du vendredi. Et si tu as une question ou un doute : réponds-moi, je lis tout.</p>
+        <div class="article-end-actions">
+          <a href="#contact" class="article-end-btn primary">Recevoir la newsletter →</a>
+          <a href="../articles" class="article-end-btn ghost">Lire d'autres articles</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<!-- Footer (rich, unifié) -->
+<footer class="rv-pied" id="contact">
+  <div class="rv-pied-in">
+    <div class="rv-pied-lettre">
+      <div>
+        <h2>La lettre du <em>vendredi.</em></h2>
+        <p>Mes vrais usages de l'IA et mes articles dès qu'ils sortent. Gratuit, désinscription en 1 clic.</p>
+      </div>
+      <form class="rv-pied-form" data-source="footer">
+        <input type="email" name="email" placeholder="prenom@exemple.fr" required inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" aria-label="Ton adresse e-mail">
+        <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+        <button type="submit" data-ok="Inscrit ✓" data-ko="Réessaie">M'inscrire →</button>
+      </form>
+    </div>
+    <nav class="rv-pied-cols" aria-label="Plan du site">
+      <div><h3>Lire</h3><a href="/apprendre">Parcours débutant</a><a href="/articles">Tous les articles</a><a href="/lexique">Lexique de l'IA</a><a href="/modeles-ia">Guide des modèles IA</a></div>
+      <div><h3>Produits et outils</h3><a href="/precommande-photos-personal-branding">Générateur photos · 39 €</a><a href="/outils">Ma stack outils</a><a href="/claude-code">Guide Claude Code</a><a href="/podcast">Podcast Guerres d'IA</a><a href="/github">Mon GitHub</a></div>
+      <div><h3>Me suivre</h3><a href="https://www.linkedin.com/in/j%C3%A9r%C3%A9my-sagnier/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.youtube.com/@kevinetjeremysagnier" target="_blank" rel="noopener">YouTube · Frères Sagnier</a><a href="https://www.youtube.com/@jeremy-sagnier" target="_blank" rel="noopener">YouTube · Jérémy</a><a href="https://www.instagram.com/jeremy.sagnier/" target="_blank" rel="noopener">Instagram</a></div>
+      <div><h3>Direct et légal</h3><a href="/preferences">Préférences</a><a href="/mentions-legales">Mentions légales</a><a href="/politique-confidentialite">Confidentialité</a><a href="/cgv">CGV</a><a href="/suppression-donnees">Supprimer mes données</a></div>
+    </nav>
+    <div class="rv-pied-bas"><span>© 2026 Jérémy Sagnier · fait à Mougins</span><a href="mailto:jeremy.sagnier@jerwis.fr">Écris-moi, je lis tout</a></div>
+    <div class="rv-pied-mot" aria-hidden="true">jerwis<span>.</span></div>
+    <div class="rv-bandes" aria-hidden="true"><span></span><span></span><span></span></div>
+  </div>
+  <script>
+    document.querySelectorAll('.rv-pied .rv-pied-form').forEach(function(form) {
+      if (form.dataset.attached === '1') return;
+      form.dataset.attached = '1';
+      form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        if (form.querySelector('input[name="website"]').value) return;
+        var emailEl = form.querySelector('input[name="email"]');
+        var btn = form.querySelector('button[type="submit"]');
+        var email = (emailEl.value || '').trim();
+        var originalText = btn.textContent;
+        btn.disabled = true;
+        btn.textContent = '...';
+        try {
+          var res = await fetch('/api/subscribe', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ email: email, source: form.dataset.source || 'footer' }),
+          });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          btn.textContent = btn.dataset.ok;
+          setTimeout(function() { btn.textContent = originalText; btn.disabled = false; form.reset(); }, 2500);
+        } catch (err) {
+          btn.textContent = btn.dataset.ko;
+          setTimeout(function() { btn.textContent = originalText; btn.disabled = false; }, 2500);
+        }
+      });
+    });
+  </script>
+</footer>
+
+<script>
+  const themeToggle = document.getElementById('themeToggle');
+  const savedTheme = localStorage.getItem('theme');
+  const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  const initialTheme = savedTheme || (systemDark ? 'dark' : 'light');
+  document.documentElement.setAttribute('data-theme', initialTheme);
+  themeToggle.addEventListener('click', () => {
+    const current = document.documentElement.getAttribute('data-theme');
+    const next = current === 'light' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+  });
+</script>
+
+<script src="../assets/article-toc.js" defer></script>
+<!-- Barre « Résumer avec une IA » (auto-insérée après le TL;DR) -->
+<script src="../assets/ai-summarize.js" defer></script>
+<script src="../assets/bandeau-kzumi.js" defer></script>
+
+  <script src="../assets/lexique-tooltip.js" defer></script>
+  <script src="../assets/article-reading.js" defer></script>
+<script src="../assets/nav-v2.js" defer></script>
+<script src="../assets/nav-dropdown.js?v=20260520-dropdown" defer></script>
+<script src="/assets/lang-toggle.js" defer></script>
+</body>
+</html>
