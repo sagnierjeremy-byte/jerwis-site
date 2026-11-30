@@ -1,62 +1,54 @@
 {
-  "generated_at": "2026-11-29T13:56:38.590Z",
-  "day_label": "Dimanche 29 novembre",
+  "generated_at": "2026-11-30T16:31:20.949Z",
+  "day_label": "Lundi 30 novembre",
   "items": [
     {
-      "title": "300 patrons alertent : 500 à 800 € de surcoût par salarié",
-      "why_it_matters": "Je retiens que le partage de la valeur va alourdir ma fiche de paie. C'est une vraie prise de conscience collective.",
+      "title": "Les clouds français Infomaniak et Scaleway augmentent leurs tarifs",
+      "why_it_matters": "Je retiens que l'hébergement en Europe coûte plus cher. Si vous avez des serveurs chez eux, votre facture va grimper dès janvier.",
+      "sources": [
+        {
+          "name": "Next",
+          "url": "https://next.ink/270951/infomaniak-annonce-une-hausse-de-tarifs-sur-les-instances-de-son-cloud-public/"
+        }
+      ]
+    },
+    {
+      "title": "La France en récession inquiète au-delà de ses frontières",
+      "why_it_matters": "Je note que notre économie s'appauvrit. Moins de clients solvables, plus de difficultés à vendre en B2B ou B2C.",
+      "sources": [
+        {
+          "name": "L'Express Économie",
+          "url": "https://www.lexpress.fr/economie/lenfant-a-problemes-de-leurope-entree-en-recession-la-france-inquiete-au-dela-de-ses-frontieres-VKFGW2BPHFHUPGWGQQPCGFZKEA/"
+        }
+      ]
+    },
+    {
+      "title": "Google transforme son moteur de recherche en agent IA personnel",
+      "why_it_matters": "Je retiens que la façon de trouver des clients en ligne va changer. Le référencement classique risque de mourir progressivement.",
+      "sources": [
+        {
+          "name": "Next",
+          "url": "https://next.ink/brief-article/google-veut-faire-evoluer-son-moteur-de-recherche-vers-un-agent-ia-personnel/"
+        }
+      ]
+    },
+    {
+      "title": "Amazon lance sa suite bureautique Docs, Sheets et Slides avec IA",
+      "why_it_matters": "Je note qu'un nouveau concurrent sérieux arrive face à Microsoft et Google. Ça peut faire baisser vos coûts bureautiques.",
+      "sources": [
+        {
+          "name": "Frandroid IA",
+          "url": "https://www.frandroid.com/marques/amazon/3346731_aws-quick-amazon-lance-docs-sheets-et-slides-une-suite-bureautique-pensee-pour-lia-et-concue-avec-lia"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia resserre le contrôle sur l'utilisation de ses puces à l'étranger",
+      "why_it_matters": "Je retiens que la guerre des puces s'intensifie. L'accès aux serveurs puissants pour l'IA pourrait devenir plus compliqué en France.",
       "sources": [
         {
           "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/societes/un-surcout-de-500-a-800-euros-par-salarie-300-grands-patrons-demandent-la-suppression-d-un-article-du-budget-de-la-secu-20261129"
-        },
-        {
-          "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/economie/budget/pres-de-300-patrons-demandent-la-suppression-d-un-article-du-budget-de-la-securite-sociale-sur-le-partage-de-la-valeur_8305665.html#xtor=RSS-3-%5Beconomie%5D"
-        }
-      ]
-    },
-    {
-      "title": "Le SMIC augmente d'au moins 0,6 % au 1er décembre",
-      "why_it_matters": "Je note que le coup de pouce au smic est confirmé. Ça change directement mon coût de personnel si j'ai des salariés au minimum.",
-      "sources": [
-        {
-          "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/economie/le-coup-de-pouce-au-smic-sera-d-au-moins-0-6-confirme-le-ministre-du-travail_8305569.html#xtor=RSS-3-%5Beconomie%5D"
-        }
-      ]
-    },
-    {
-      "title": "Les prix alimentaires vont augmenter de 4 % début 2027",
-      "why_it_matters": "Je retiens que le ministre du Commerce confirme la hausse. Ça impacte mes coûts si je suis dans la restauration ou l'alimentaire.",
-      "sources": [
-        {
-          "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/economie/pouvoir-achat/les-prix-des-produits-alimentaires-vont-augmenter-avertit-le-ministre-du-commerce_8305458.html#xtor=RSS-3-%5Beconomie%5D"
-        },
-        {
-          "name": "Le Monde Économie",
-          "url": "https://www.lemonde.fr/economie/article/2026/11/29/le-monde-agricole-cherche-a-peser-dans-les-negociations-entre-distributeurs-et-industriels-nous-voulons-savoir-qui-nous-ment-le-plus_6816341_3234.html"
-        }
-      ]
-    },
-    {
-      "title": "Le Sénat veut recalculer la taxe foncière à chaque achat",
-      "why_it_matters": "Je note que la taxe foncière pourrait exploser dès que j'achète ou hérite d'un local. À prévoir dans mes simulations immobilières.",
-      "sources": [
-        {
-          "name": "Capital",
-          "url": "https://www.capital.fr/immobilier/vous-achetez-ou-heritez-d-un-logement-le-senat-veut-recalculer-votre-taxe-fonciere-et-ca-pourrait-couter-cher-1532249"
-        }
-      ]
-    },
-    {
-      "title": "Hausse des taux : jusqu'à 17 000 € d'emprunt en moins",
-      "why_it_matters": "Je retiens que la hausse des taux réduit mon pouvoir d'achat immobilier. Mon futur local commercial ou personnel rétrécit.",
-      "sources": [
-        {
-          "name": "Capital",
-          "url": "https://www.capital.fr/immobilier/votre-futur-logement-va-retrecir-la-hausse-des-taux-vous-fait-perdre-jusqu-a-17-000-euros-demprunt-1532248"
+          "url": "https://www.lefigaro.fr/secteur/high-tech/nvidia-annonce-renforcer-le-controle-de-l-utilisation-de-ses-puces-a-l-etranger-20261130"
         }
       ]
     }
