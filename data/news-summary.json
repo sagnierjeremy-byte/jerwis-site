@@ -1,54 +1,58 @@
 {
-  "generated_at": "2026-11-30T16:31:20.949Z",
-  "day_label": "Lundi 30 novembre",
+  "generated_at": "2026-12-01T23:25:06.299Z",
+  "day_label": "Mardi 1 décembre",
   "items": [
     {
-      "title": "Les clouds français Infomaniak et Scaleway augmentent leurs tarifs",
-      "why_it_matters": "Je retiens que l'hébergement en Europe coûte plus cher. Si vous avez des serveurs chez eux, votre facture va grimper dès janvier.",
+      "title": "Budget 2027 : le 49.3 envisagé avant Noël",
+      "why_it_matters": "Je retiens que l'instabilité politique freine la prévisibilité économique pour 2027.",
       "sources": [
         {
-          "name": "Next",
-          "url": "https://next.ink/270951/infomaniak-annonce-une-hausse-de-tarifs-sur-les-instances-de-son-cloud-public/"
+          "name": "France Info Éco",
+          "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html#xtor=RSS-3-%5Beconomie%5D"
+        },
+        {
+          "name": "Capital",
+          "url": "https://www.capital.fr/economie-politique/budget-2027-sebastien-lecornu-evoquera-le-493-mercredi-en-conseil-des-ministres-1532314"
         }
       ]
     },
     {
-      "title": "La France en récession inquiète au-delà de ses frontières",
-      "why_it_matters": "Je note que notre économie s'appauvrit. Moins de clients solvables, plus de difficultés à vendre en B2B ou B2C.",
+      "title": "Fin de l'exonération de cotisations sur les heures sup",
+      "why_it_matters": "Je note que le coût des heures sup va augmenter pour les employeurs dès 2027.",
       "sources": [
         {
-          "name": "L'Express Économie",
-          "url": "https://www.lexpress.fr/economie/lenfant-a-problemes-de-leurope-entree-en-recession-la-france-inquiete-au-dela-de-ses-frontieres-VKFGW2BPHFHUPGWGQQPCGFZKEA/"
+          "name": "Capital",
+          "url": "https://www.capital.fr/votre-carriere/mauvaise-nouvelle-si-vous-faites-des-heures-sup-les-deputes-votent-la-fin-de-l-exoneration-de-cotisations-1532316"
         }
       ]
     },
     {
-      "title": "Google transforme son moteur de recherche en agent IA personnel",
-      "why_it_matters": "Je retiens que la façon de trouver des clients en ligne va changer. Le référencement classique risque de mourir progressivement.",
+      "title": "L'État veut résilier 222 000 contrats solaires en 2027",
+      "why_it_matters": "Je retiens que les anciens contrats photovoltaïques risquent d'être coupés, ce qui menace la rentabilité de certains investissements.",
       "sources": [
         {
-          "name": "Next",
-          "url": "https://next.ink/brief-article/google-veut-faire-evoluer-son-moteur-de-recherche-vers-un-agent-ia-personnel/"
+          "name": "Capital",
+          "url": "https://www.capital.fr/immobilier/panneaux-solaires-poses-entre-2006-et-2010-l-etat-veut-resilier-votre-contrat-de-rachat-d-electricite-en-2027-1532317"
         }
       ]
     },
     {
-      "title": "Amazon lance sa suite bureautique Docs, Sheets et Slides avec IA",
-      "why_it_matters": "Je note qu'un nouveau concurrent sérieux arrive face à Microsoft et Google. Ça peut faire baisser vos coûts bureautiques.",
+      "title": "Immobilier : 80 % des ventes se négocient à la baisse",
+      "why_it_matters": "Je note que le marché s'inverse enfin, c'est le moment d'acheter ou de renégocier des baux commerciaux.",
       "sources": [
         {
-          "name": "Frandroid IA",
-          "url": "https://www.frandroid.com/marques/amazon/3346731_aws-quick-amazon-lance-docs-sheets-et-slides-une-suite-bureautique-pensee-pour-lia-et-concue-avec-lia"
+          "name": "France Info Éco",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/immobilier-c-est-le-moment-de-negocier-les-prix-a-la-baisse_8310099.html#xtor=RSS-3-%5Beconomie%5D"
         }
       ]
     },
     {
-      "title": "Nvidia resserre le contrôle sur l'utilisation de ses puces à l'étranger",
-      "why_it_matters": "Je retiens que la guerre des puces s'intensifie. L'accès aux serveurs puissants pour l'IA pourrait devenir plus compliqué en France.",
+      "title": "Les voitures électriques dominent le marché du neuf",
+      "why_it_matters": "Je retiens qu'il devient urgent de penser flottes électriques et bornes de recharge pour les entreprises.",
       "sources": [
         {
-          "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/nvidia-annonce-renforcer-le-controle-de-l-utilisation-de-ses-puces-a-l-etranger-20261130"
+          "name": "France Info Éco",
+          "url": "https://www.franceinfo.fr/economie/automobile/les-voitures-electriques-pour-la-premiere-fois-tete-du-marche-du-neuf-en-france_8310006.html#xtor=RSS-3-%5Beconomie%5D"
         }
       ]
     }
