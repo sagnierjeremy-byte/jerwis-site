@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light" class="rv-page">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ⚠️ SEO REQUIREMENTS (audit 2026-04-24) - NE PAS SUPPRIMER LES BLOCS CI-DESSOUS
+     · TITLE ≤ 60 caractères (sans suffixe " — par Jérémy Sagnier")
+     · META DESCRIPTION : 140-155 caractères
+     · OG/TWITTER : titres ≤ 60, descriptions ≤ 110
+     · CANONICAL : URL absolue avec slug exact
+     · 1 SEUL JSON-LD (TechArticle pour tutos, OpinionPiece pour opinions)
+     · OG:IMAGE : pointer vers photos/og/aider-parents-ia.jpg (généré via scripts/og-batch.html)
+-->
+
+<title>Aider ses parents à utiliser l'IA sans se faire arnaquer</title>
+<meta name="description" content="Guide pratique pour initier tes parents à l'IA sans risque : choix des outils, réglages anti-arnaque et conseils pour les accompagner sereinement.">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Aider ses parents à utiliser l'IA sans se faire arnaquer">
+<meta property="og:description" content="Guide pratique pour initier tes parents à l'IA sans risque : choix des outils, réglages anti-arnaque et conseils pour les accompagner sereinement.">
+<meta property="og:url" content="https://jerwis.fr/articles/aider-parents-ia">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://jerwis.fr/photos/og/aider-parents-ia.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:author" content="Jérémy Sagnier">
+<meta property="article:published_time" content="2026-12-01">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@JeremySagnier">
+<meta name="twitter:creator" content="@JeremySagnier">
+<meta name="twitter:title" content="Aider ses parents à utiliser l'IA sans se faire arnaquer">
+<meta name="twitter:description" content="Guide pratique pour initier tes parents à l'IA sans risque : choix des outils, réglages anti-arnaque et conseils pour les accompagner sereinement.">
+<meta name="twitter:image" content="https://jerwis.fr/photos/og/aider-parents-ia.jpg">
+
+<!-- Canonical -->
+<link rel="canonical" href="https://jerwis.fr/articles/aider-parents-ia">
+<link rel="alternate" hreflang="fr" href="https://jerwis.fr/articles/aider-parents-ia">
+<link rel="alternate" hreflang="en" href="https://jerwis.fr/en/articles/aider-parents-ia">
+<link rel="alternate" hreflang="x-default" href="https://jerwis.fr/articles/aider-parents-ia">
+
+<!-- Schema.org · UN SEUL JSON-LD : TechArticle (tutos) ou OpinionPiece (opinions) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Aider ses parents à utiliser l'IA sans se faire arnaquer",
+  "description": "Guide pratique pour initier tes parents à l'IA sans risque : choix des outils, réglages anti-arnaque et conseils pour les accompagner sereinement.",
+  "inLanguage": "fr-FR",
+  "url": "https://jerwis.fr/articles/aider-parents-ia",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "author": {
+    "@type": "Person",
+    "name": "Jérémy Sagnier",
+    "url": "https://jerwis.fr/jeremy-sagnier",
+    "sameAs": [
+      "https://www.linkedin.com/in/j%C3%A9r%C3%A9my-sagnier/",
+      "https://x.com/JeremySagnier",
+      "https://www.youtube.com/@jeremy-sagnier"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Jérémy Sagnier",
+    "url": "https://jerwis.fr/jeremy-sagnier"
+  },
+  "image": "https://jerwis.fr/photos/og/aider-parents-ia.jpg"
+}
+</script>
+
+<!-- Preload critical resources (perf · LCP/CWV) -->
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/archivo-black.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/archivo.woff2" crossorigin>
+
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/revue.css?v=20261102">
+<link rel="stylesheet" href="../assets/nav-v2.css?v=20260520-dropdown">
+
+<link rel="stylesheet" href="../assets/article.css?v=20261102">
+<link rel="preload" href="../assets/article-toc.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="../assets/article-toc.css"></noscript>
+<link rel="preload" href="../assets/ai-summarize.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="../assets/ai-summarize.css"></noscript>
+<link rel="preload" href="../assets/lexique-tooltip.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="../assets/lexique-tooltip.css"></noscript>
+<link rel="stylesheet" href="../assets/footer.css">
+</head>
+<body>
+<div class="bk-barre-place" style="height:44px" aria-hidden="true"></div>
+
+<!-- Top stripe -->
+<div class="triple-stripe" aria-hidden="true">
+  <span style="background:#00B2A9"></span>
+  <span style="background:#EF426F"></span>
+  <span style="background:#FF8200"></span>
+</div>
+
+<!-- Header -->
+<!-- NAV-UNIFIED-START -->
+<div class="rv-edition"><div class="rv-edition-in"><span data-rv-date>Édition de la semaine</span><span class="rv-edition-mid">IA · business · fait à Mougins</span><span>La lettre part vendredi à 9 h</span></div></div>
+<script>(function(){var en=document.documentElement.lang==="en",d=new Date().toLocaleDateString(en?"en-US":"fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});document.querySelectorAll("[data-rv-date]").forEach(function(e){e.textContent=(en?"Edition of ":"Édition du ")+d;});})();</script>
+<nav class="mini-nav rv-nav" aria-label="Navigation principale">
+  <a class="brand rv-marque" href="/" aria-label="Accueil, Jérémy Sagnier"><svg class="rv-sceau-mini" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="#141414"/><g transform="translate(50 50) scale(.72) translate(-50 -50)" fill="#EF426F"><circle cx="50" cy="50" r="14"/><polygon points="50,0 55,40 45,40"/><polygon points="100,50 60,55 60,45"/><polygon points="50,100 45,60 55,60"/><polygon points="0,50 40,45 40,55"/><polygon points="85,15 62,42 58,38"/><polygon points="85,85 58,62 62,58"/><polygon points="15,85 38,58 42,62"/><polygon points="15,15 42,38 38,42"/></g><circle cx="50" cy="50" r="4.5" fill="#141414"/></svg><span class="rv-nom">Jérémy Sagnier</span></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="mini-nav-links" aria-label="Ouvrir le menu">
+    <span class="burger-icon" aria-hidden="true"></span>
+  </button>
+  <div class="links" id="mini-nav-links">
+    <a href="/apprendre">Apprendre</a>
+    <a href="/articles">Articles</a>
+    <a href="/podcast">Podcast</a>
+    <a href="/#newsletters" class="rv-sabonner">S'abonner →</a>
+    <div class="more-wrap">
+      <button type="button" class="more-trigger" aria-haspopup="true" aria-expanded="false" aria-label="Plus de pages">
+        Plus
+        <svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M1 1l4 4 4-4"/>
+        </svg>
+      </button>
+      <div class="more-menu" role="menu">
+        <a href="/modeles-ia" role="menuitem">
+          <span class="more-icon">🧠</span>
+          <span class="more-text"><strong>Modèles IA</strong><span>Comparatif Claude, GPT, Gemini…</span></span>
+        </a>
+        <a href="/modeles-image-ia" role="menuitem">
+          <span class="more-icon">🎨</span>
+          <span class="more-text"><strong>Modèles image IA</strong><span>Génération d'images, audio, vidéo</span></span>
+        </a>
+        <a href="/lexique" role="menuitem">
+          <span class="more-icon">📚</span>
+          <span class="more-text"><strong>Lexique IA</strong><span>Plus de 270 termes expliqués</span></span>
+        </a>
+        <a href="/workflows" role="menuitem">
+          <span class="more-icon">🔁</span>
+          <span class="more-text"><strong>Workflows</strong><span>L'IA par métier</span></span>
+        </a>
+        <a href="/outils" role="menuitem">
+          <span class="more-icon">🛠</span>
+          <span class="more-text"><strong>Mes outils</strong><span>Ma stack IA et web</span></span>
+        </a>
+        <a href="/github" role="menuitem">
+          <span class="more-icon">⚡</span>
+          <span class="more-text"><strong>GitHub</strong><span>Pour non-devs · guide complet</span></span>
+        </a>
+        <a href="/news" role="menuitem">
+          <span class="more-icon">📡</span>
+          <span class="more-text"><strong>News</strong><span>Actus IA et Business</span></span>
+        </a>
+        <a href="/videos" role="menuitem">
+          <span class="more-icon">▶</span>
+          <span class="more-text"><strong>Vidéos</strong><span>Mes chaînes YouTube</span></span>
+        </a>
+        <div class="more-separator"></div>
+        <a href="/jeremy-sagnier" role="menuitem">
+          <span class="more-icon">👤</span>
+          <span class="more-text"><strong>Qui je suis</strong><span>Bio + parcours + contact</span></span>
+        </a>
+        <div class="more-separator"></div>
+        <a href="/precommande-photos-personal-branding" class="more-cta" role="menuitem">
+          <span class="more-icon">💳</span>
+          <span class="more-text"><strong>Photos perso · 39 €</strong><span>Générateur de photos IA</span></span>
+        </a>
+      </div>
+    </div>
+  </div>
+  <button class="theme-toggle-v2" id="themeToggle" aria-label="Changer de thème">
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3A7 7 0 0 0 21 12.79Z"/>
+    </svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+      <circle cx="12" cy="12" r="5"/>
+      <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+    </svg>
+  </button>
+</nav>
+<!-- NAV-UNIFIED-END -->
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    
+    <div class="kicker"><span class="dot"></span>Décryptage · 43</div>
+    <h1>L'IA et tes<br>parents<br><em>comment les aider sans les piéger</em></h1>
+    <p class="hero-lead">
+      Tu veux aider tes parents ou grands-parents à saisir ce que l'intelligence artificielle peut leur apporter au quotidien, mais tu crains les arnaques et les réglages trop complexes ? Je partage ici la démarche que j'ai mise au point pour accompagner les miens : choisir un seul outil, verrouiller la confidentialité, repérer les pièges avant qu'ils ne tombent dedans et leur donner l'envie de revenir. Je fais tout ça d'abord pour moi, parce que je préfère mille fois anticiper que réparer.
+    </p>
+    <div class="hero-meta">
+      <span class="hero-meta-item"><strong>8 min</strong> de lecture</span>
+      <span class="hero-meta-item"><strong>Niveau</strong> Débutant</span>
+      <span class="hero-meta-item"><strong>Outils</strong> ChatGPT, Claude, Gemini, Vibe</span>
+    </div>
+  
+  </div>
+</section>
+
+<!-- TL;DR -->
+<div class="container">
+  <div class="tldr">
+    <div class="tldr-label">En 30 secondes</div>
+    <h2>Ce que tu repars avec</h2>
+    <ul>
+      <li>Choisir <strong>un seul assistant IA</strong> officiel pour démarrer</li>
+      <li>Désactiver l'entraînement des modèles dans les paramètres de confidentialité</li>
+      <li>Repérer les <strong>deepfakes vocaux</strong> et les faux sites administratifs</li>
+      <li>Accompagner sans infantiliser en posant des questions simples</li>
+    </ul>
+  </div>
+</div>
+
+
+<!-- ARTICLE_BODY:START -->
+<div class="mini-marquee" aria-hidden="true"><div class="mini-marquee-track">
+  <span>Zéro jargon</span><span>Testé d'abord pour moi</span><span>Sources dans le texte</span><span>Prompts à copier</span><span>Réponds si tu n'es pas d'accord</span>
+  <span>Zéro jargon</span><span>Testé d'abord pour moi</span><span>Sources dans le texte</span><span>Prompts à copier</span><span>Réponds si tu n'es pas d'accord</span>
+</div></div>
+
+<section class="block">
+  <div class="container">
+    <h2>Pourquoi parler d&#39;IA à tes parents</h2>
+    <p>Mes parents m&#39;ont appelé l&#39;autre jour parce qu&#39;un site web leur proposait une aide financière en échange de leur numéro de carte. Le site ressemblait à un service public. Le formulaire était propre. Le logo aussi. Heureusement, ils ont hésité. Ils m&#39;ont envoyé une photo. J&#39;ai vu l&#39;arnaque en dix secondes. Eux n&#39;ont pas cliqué. Cette anecdote résume bien la situation. D&#39;un côté, l&#39;IA offre des possibilités pour simplifier le quotidien. De l&#39;autre, elle donne des armes nouvelles aux escrocs. Notre rôle n&#39;est pas d&#39;interdire. C&#39;est de guider.</p>
+    <p>Beaucoup de seniors hésitent à demander de l&#39;aide parce qu&#39;ils craignent de passer pour dépassés. C&#39;est faux. L&#39;IA évolue tellement vite que même les plus jeunes peinent à suivre. Ce qui compte, c&#39;est de construire un environnement sûr avant de se lancer. Je préfère leur montrer comment avancer en toute sécurité plutôt que de les laisser découvrir seuls les pièges.</p>
+    <p>Selon la Fédération Bancaire Française, 82% des seniors estiment que leur génération est ciblée en priorité par les fraudes en 2026. Ce chiffre ne me surprend pas. Les arnaques se sont multipliées. Elles se sont aussi sophistiquées. On trouve désormais des deepfakes vocaux et faciaux. On trouve aussi de faux conseillers IA. Sans oublier les faux sites administratifs ultra-crédibles. À côté de ça, l&#39;intelligence artificielle peut pourtant devenir un allié précieux pour nos aînés. Elle peut les aider à écrire un courrier, à comprendre une lettre administrative ou à vérifier une information qui leur semble douteuse.</p>
+    <p>Le problème, c&#39;est que sans repères, ils risquent de se faire piéger avant même de découvrir les bénéfices. Je ne suis pas développeur. Je n&#39;écris pas de code. Mais je suis entrepreneur curieux et je refuse de laisser mes proches de côté face à ces outils. Si tu es dans la même situation, cet article est pour toi. Si un terme te bloque, jette un œil au <a href="/lexique/bases">lexique des bases</a>.</p>
+    
+  </div>
+</section>
+
+<section class="block">
+  <div class="container">
+    <h2>Par où je commencerais</h2>
+    <p>Je conseille toujours de choisir un seul assistant IA pour commencer. Pas deux, pas trois. Un. Cela évite de noyer ton père ou ta grand-mère sous les interfaces. Privilégie les sites ou applications officielles. Évite les copies ou les agrégateurs douteux qui ressemblent à des outils connus mais ne le sont pas.</p>
+    <p>La peur de faire une bêtise est souvent plus forte que l&#39;envie d&#39;apprendre. C&#39;est normal. En choisissant un seul outil, tu réduis cette peur. Ils n&#39;ont pas à se demander s&#39;ils sont sur le bon site. Ils savent. Et toi, tu sais exactement où vérifier les réglages de sécurité.</p>
+    <p>À la date de cet article, les options stables et accessibles sont ChatGPT, Claude, Gemini et Vibe. Ce dernier s&#39;appelait encore Le Chat chez Mistral au printemps 2026. Les versions gratuites suffisent largement pour débuter. Pas besoin d&#39;abonnement. ChatGPT compte des centaines de millions d&#39;utilisateurs, mais ce qui compte pour toi, c&#39;est que ton parent se sente en confiance sur une seule plateforme.</p>
+    <p>Pour les premières sessions, demande à un proche de confiance de les accompagner. Ce n&#39;est pas une question de compétence. C&#39;est une question de présence. Avoir quelqu&#39;un à côté qui rassure change tout. Si tes parents utilisent surtout leur téléphone, regarde comment <a href="/articles/ia-sur-telephone">utiliser l&#39;IA sur mobile</a> avant de leur expliquer. Et si tu veux leur apprendre à poser leurs premières questions, il existe une méthode simple pour <a href="/articles/ecrire-bon-prompt-non-dev">écrire un bon prompt sans être développeur</a>.</p>
+    <h3>Un seul outil pour démarrer</h3>
+    <p>Ne leur demande pas de comparer les modèles. Choisis toi-même celui qui correspond à leurs habitudes. S&#39;ils ont déjà un compte Google, Gemini leur semblera familier. Si tu préfères une interface très épurée, Claude est une bonne porte d&#39;entrée. L&#39;objectif est qu&#39;ils sachent où aller sans réfléchir.</p>
+    <h3>La version gratuite suffit</h3>
+    <p>Tu n&#39;as pas besoin de payer pour sécuriser l&#39;expérience. Les versions gratuites permettent déjà de poser des questions, de reformuler des textes et de vérifier des informations. L&#39;important est de partir d&#39;un outil officiel et de vérifier l&#39;adresse du site.</p>
+    
+  </div>
+</section>
+
+<section class="block">
+  <div class="container">
+    <h2>Quand l&#39;IA imite ta famille</h2>
+    <p>Voici la partie qui m&#39;inquiète le plus. Les escrocs utilisent l&#39;IA pour cloner des voix. Ils imitent ton petit-fils, ta fille ou ton neveu. L&#39;appel est bref. La voix tremble. On demande de l&#39;argent en urgence. La ressemblance est troublante. La fraude au clonage vocal exploite l&#39;émotion pour déclencher des virements immédiats. Même une personne avertie peut hésiter une seconde. Et une seconde suffit.</p>
+    <p>Mais ce n&#39;est pas tout. On trouve aussi de faux conseillers IA qui proposent de l&#39;aide technique ou financière. Et des sites administratifs ultra-crédibles qui récupèrent des données personnelles. Ces arnaques ciblent délibérément les personnes âgées parce qu&#39;elles peuvent hésiter à remettre en cause une voix familière ou un logo officiel.</p>
+    <p>J&#39;ai écrit un article pour approfondir le risque des <a href="/articles/arnaque-faux-conseiller-voix-clonee">arnaques par voix clonée</a>. Et si tu veux apprendre à tes proches à repérer les images ou vidéos suspectes, ce guide pour <a href="/articles/reperer-contenu-ia-deepfake">reconnaître un contenu généré par IA</a> peut servir.</p>
+    <h3>Le faux appel du petit-fils</h3>
+    <p>Si quelqu&#39;un appelle en demandant de l&#39;argent, même en pleurant, la règle est simple. Raccroche. Rappelle la personne sur son numéro habituel. Ne transfère jamais d&#39;argent sur un nouveau compte sans vérification croisée. La technologie permet de copier une voix à partir de quelques secondes d&#39;audio trouvées en ligne.</p>
+    <h3>Les faux sites trop bien faits</h3>
+    <p>Les organismes publics ne demandent jamais d&#39;identifiants, de codes de carte ou de paiements pour verser une aide. Si ton parent tombe sur un formulaire qui réclame ces informations, c&#39;est une arnaque. Il faut passer par l&#39;espace personnel officiel ou demander l&#39;avis d&#39;un proche en cas de doute.</p>
+    <div class="callout tip"><h4>Le réflexe que je répète</h4><p>Quand je parle à mes parents, je ne leur donne pas une liste de dix points à retenir. Je leur donne une seule phrase : si on te met la pression, c'est suspect. L'urgence est l'arme favorite des escrocs. Pas la mienne.</p></div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="container">
+    <h2>Les réglages à vérifier ensemble</h2>
+    <p>Avant même de poser la première question à une IA, il faut verrouiller la confidentialité. Beaucoup d&#39;assistants utilisent par défaut tes conversations pour entraîner leurs modèles. Ce n&#39;est pas forcément visible au premier coup d&#39;œil. Et ce n&#39;est pas une question d&#39;argent. C&#39;est une question de respect.</p>
+    <p>Chez ChatGPT, l&#39;option s&#39;appelle &quot;Améliorer le modèle pour tous&quot;. Chez Claude, c&#39;est &quot;Contribuez à améliorer nos modèles d&#39;IA&quot;. Il faut désactiver ces cases. Pour Vibe, l&#39;ancien Le Chat de Mistral, la situation est similaire. Par défaut, les messages et réponses des comptes individuels servent à l&#39;entraînement. Il faut aller dans les paramètres de confidentialité pour s&#39;y opposer.</p>
+    <p>Ces réglages changent parfois de place après une mise à jour. C&#39;est frustrant. C&#39;est pourquoi je prends une capture d&#39;écran une fois que c&#39;est fait. Si l&#39;interface évolue, j&#39;ai une trace de ce qui avait été désactivé. Cela me permet de vérifier rapidement lors d&#39;une prochaine visite. Tes parents doivent comprendre une chose : le service est gratuit, mais leurs données ont de la valeur. Ne pas les donner gratuitement à un algorithme d&#39;entraînement, c&#39;est déjà reprendre le contrôle.</p>
+    <p>Je te conseille de faire cette manip toi-même devant eux. Une fois. Ensuite, note sur un papier où se trouve le réglage. Cela rassure et cela évite de recommencer à chaque visite. Pour aller plus loin sur ces enjeux, j&#39;ai détaillé les risques dans mon article sur les <a href="/articles/donnees-perso-ia-confidentialite">données personnelles et la confidentialité avec l&#39;IA</a>.</p>
+    <h3>Où se cachent ces options</h3>
+    <p>Dans la plupart des outils, le menu se trouve dans les paramètres de compte, sous un onglet &quot;Confidentialité&quot; ou &quot;Données&quot;. Prends le temps de cliquer avec eux. Montre-leur que ces réglages existent et qu&#39;ils ont le droit de les contrôler. Ce n&#39;est pas réservé aux experts.</p>
+    
+  </div>
+</section>
+
+<section class="block">
+  <div class="container">
+    <h2>Accompagner sans prendre la main</h2>
+    <p>C&#39;est peut-être la partie la plus délicate. Tu veux protéger tes parents, mais tu ne veux pas les infantiliser. Je m&#39;y prends en posant des questions plutôt qu&#39;en donnant des ordres. Je leur demande : qu&#39;est-ce que tu aimerais demander à cette machine ? Ensuite, je les laisse taper. Je corrige seulement s&#39;ils bloquent.</p>
+    <p>Pour les premières sessions, être présent à côté d&#39;eux change tout. Un proche de confiance qui accompagne sans prendre la main donne une assurance que ne procure aucun tutoriel. Je crée aussi un petit carnet papier avec les étapes. Un schéma simple. Le mot de passe n&#39;est pas dessus, juste le nom du site et l&#39;endroit où cliquer. Ils gardent ce papier à côté de l&#39;ordinateur.</p>
+    <p>Je leur montre aussi qu&#39;il est normal de se tromper. Si la réponse de l&#39;IA est bizarre, on recommence. On reformule la question. Cela leur apprend que l&#39;outil n&#39;a pas de jugement sur eux. Contrairement à ce qu&#39;ils peuvent craindre, personne ne les regarde de l&#39;autre côté de l&#39;écran. L&#39;accompagnement fonctionne mieux en plusieurs courts moments qu&#39;en une longue session qui fatigue. Vingt minutes suffisent. Puis on reprend le jour d&#39;après.</p>
+    <h3>La règle du proche de confiance</h3>
+    <p>Si tu ne peux pas être là tout le temps, désigne un voisin, un neveu ou une amie qui habite à proximité. L&#39;important est que ton parent sache vers qui se tourner avant de cliquer sur un lien douteux. La solitude devient un facteur de risque quand l&#39;arnaque frappe.</p>
+    
+  </div>
+</section>
+
+<section class="block">
+  <div class="container">
+    <h2>Ce que l&#39;IA peut faire pour eux</h2>
+    <p>L&#39;IA n&#39;est pas là pour remplacer leur jugement. Elle est là pour le soutenir. Voici ce que je propose à mes proches de faire avec ces outils.</p>
+    <p>Écrire ou reformuler un courrier administratif. Résumer une lettre longue et compliquée. Vérifier si une information vue sur un réseau social est fiable. Poser des questions de santé générale pour préparer un rendez-vous chez le médecin. Aucun de ces usages ne demande de partager des données bancaires ou des mots de passe.</p>
+    <p>Mon père utilise l&#39;IA pour vérifier les horaires de train quand un site lui semble confus. Ma tante lui demande de résumer les actualités locales. Chacun trouve son usage. L&#39;important est que ce soit leur idée, pas la mienne. Je les encourage à toujours garder un œil critique. L&#39;IA peut se tromper. Elle peut inventer des détails. C&#39;est pourquoi je leur répète de ne jamais prendre une réponse pour une vérité absolue sans vérification.</p>
+    <p>J&#39;ai montré à ma mère comment demander à l&#39;IA de lui expliquer un terme juridique comme elle le ferait avec un voisin patient. Le résultat l&#39;a surprise. Elle est revenue le lendemain avec une nouvelle question. C&#39;est exactement ce que je voulais. Si tu veux leur donner des bases solides pour dialoguer avec l&#39;outil, montre-leur comment <a href="/articles/ecrire-bon-prompt-non-dev">écrire un bon prompt sans être développeur</a>.</p>
+    <h3>Des usages simples chaque jour</h3>
+    <p>Le but n&#39;est pas de transformer tes parents en experts. C&#39;est de leur donner un allié pour les tâches qui les fatiguent. Un coup de pouce pour l&#39;administratif. Une vérification rapide pour l&#39;actualité. Rien de plus.</p>
+    
+  </div>
+</section>
+
+<section class="block">
+  <div class="container">
+    <h2>Si un doute traverse l&#39;écran</h2>
+    <p>Ton parent a reçu un message étrange. Un site demande ses identifiants. Un inconnu au téléphone prétend être un conseiller. Que faire ?</p>
+    <p>D&#39;abord, respirer. Les organismes publics ne demandent jamais d&#39;identifiants, de codes de carte ou de paiements pour verser une aide. Ensuite, ne jamais cliquer sous la pression. Si un message crée de l&#39;urgence, c&#39;est presque toujours un piège. La bonne pratique consiste à passer par l&#39;espace personnel officiel ou à demander l&#39;avis d&#39;un proche en cas de doute.</p>
+    <p>Je leur ai appris à faire une pause. À éteindre l&#39;écran. À m&#39;appeler. Cette pause de cinq minutes évite neuf arnaques sur dix. Ce n&#39;est pas de la technologie. C&#39;est du bon sens. Le doute est ton meilleur allié. Si une offre semble trop belle, elle l&#39;est probablement. Si un interlocuteur refuse de laisser le temps de réfléchir, il y a un problème. La lenteur est une protection. La réactivité immédiate, rarement.</p>
+    <p>J&#39;ai placé un post-it sur l&#39;écran de mes parents. Il porte quelques mots. Pause. Vérifier. Et appeler. Avant de répondre à quoi que ce soit d&#39;inhabituel, ils doivent passer par ces étapes. Cela ralentit le processus. C&#39;est exactement le but. Un escroc pressé n&#39;attend pas. Il passe à une cible plus facile. Cette méthode a un autre avantage. Elle redonne du pouvoir à ton parent. Il ne se sent plus victime potentielle. Il se sent acteur de sa propre sécurité. C&#39;est un changement d&#39;état d&#39;esprit puissant. Et c&#39;est peut-être le cadeau le plus important que tu puisses leur faire.</p>
+    <h2>Questions fréquentes</h2>
+    <h3>Quelle est la meilleure IA pour débuter quand on est senior ?</h3>
+    <p>Il n&#39;y a pas de meilleure IA absolue. Choisis celle qui ressemble le plus à leurs habitudes. Gemini si ils vivent dans l&#39;écosystème Google. ChatGPT si tu veux l&#39;outil le plus connu. Claude pour un ton posé. Vibe si tu préfères une entreprise française. L&#39;essentiel est de n&#39;en choisir qu&#39;un seul pour commencer.</p>
+    <h3>Comment savoir si un appel ou un message vient d&#39;une IA frauduleuse ?</h3>
+    <p>Méfie-toi de l&#39;urgence. Le clonage vocal imite un proche en détresse pour demander de l&#39;argent. La voix peut être troublante de réalisme. Si quelqu&#39;un demande un virement ou un code, raccroche. Rappelle la personne directement sur son numéro habituel. Pour les vidéos ou images suspectes, apprends à tes proches à <a href="/articles/reperer-contenu-ia-deepfake">reconnaître un contenu généré par IA</a>.</p>
+    <h3>Dois-je payer pour utiliser une IA en toute sécurité ?</h3>
+    <p>Non. Les versions gratuites de ChatGPT, Claude, Gemini ou Vibe suffisent pour les usages du quotidien. La sécurité ne vient pas du paiement. Elle vient des réglages de confidentialité et de la prudence face aux arnaques.</p>
+    <h3>Quelles informations ne faut-il jamais donner à une IA ?</h3>
+    <p>Ne partage jamais tes identifiants administratifs, tes codes de carte bancaire ou tes mots de passe dans une conversation avec une IA. Traite cet échange comme une discussion avec un inconnu au téléphone. Les organismes publics ne demandent jamais ces éléments pour verser une aide.</p>
+    <h3>Comment désactiver l&#39;utilisation de mes conversations pour l&#39;entraînement des IA ?</h3>
+    <p>Dans les paramètres de confidentialité de chaque outil, désactive l&#39;option correspondante. Chez ChatGPT, c&#39;est &quot;Améliorer le modèle pour tous&quot;. Chez Claude, c&#39;est &quot;Contribuez à améliorer nos modèles d&#39;IA&quot;. Chez Vibe, il faut aussi se désabonner manuellement de l&#39;entraînement par défaut.</p>
+    <h3>L&#39;IA peut-elle vraiment aider mes parents au quotidien ?</h3>
+    <p>Oui, pour des tâches concrètes. Résumer une lettre administrative, reformuler un courrier, vérifier une information. L&#39;IA devient un complément utile, pas un remplacement de leur réflexion.</p>
+    <h2>Ce que je retiens</h2>
+    <p>Aider tes parents à utiliser l&#39;IA, ce n&#39;est pas leur imposer une nouvelle corvée technologique. C&#39;est leur donner un outil de plus pour rester autonomes. Je commence toujours par un seul assistant. Je verrouille les paramètres de confidentialité. Je répète le réflexe anti-arnaque : l&#39;urgence est suspecte. Et je reste à côté d&#39;eux pour les premiers pas.</p>
+    <p>Je ne suis pas développeur. Je ne suis pas expert en cybersécurité. Mais je suis fils et petit-fils. Et je préfère passer une heure à configurer un compte correctement que de passer une soirée à gérer une fraude bancaire. C&#39;est peut-être la meilleure définition de l&#39;accompagnement que je connaisse.</p>
+    
+  </div>
+</section>
+
+<div class="mini-marquee" aria-hidden="true"><div class="mini-marquee-track">
+  <span>Comprendre avant d'appliquer</span><span>À ton rythme</span><span>Pas de pub</span><span>Désinscription en 1 clic</span><span>Je lis toutes les réponses</span>
+  <span>Comprendre avant d'appliquer</span><span>À ton rythme</span><span>Pas de pub</span><span>Désinscription en 1 clic</span><span>Je lis toutes les réponses</span>
+</div></div>
+<!-- ARTICLE_BODY:END -->
+<!-- Final CTA -->
+<!-- ⚠️ ANCRE CRITIQUE : publish.js remplace tout le corps entre la fin du TL;DR et ce
+     commentaire « Final CTA ». NE PAS le supprimer/renommer, sinon les articles publiés
+     gardent le corps d'exemple du template (incident du 2026-07-02→06). -->
+<!-- Fin d'article : signature auteur -->
+<section class="article-end">
+  <div class="container">
+    <div class="article-end-card">
+      <picture><source srcset="../photos/jeremy-avatar.webp" type="image/webp"><img class="article-end-avatar" src="../photos/jeremy-avatar.jpg" width="72" height="72" alt="Jérémy Sagnier" loading="lazy" decoding="async"></picture>
+      <div class="article-end-body">
+        <span class="article-end-kicker">Merci d'avoir lu jusqu'ici 👋</span>
+        <h2 class="article-end-title">On continue ensemble ?</h2>
+        <p>Je teste l'IA pour de vrai et je partage ce qui marche, sans jargon ni hype. Si cet article t'a servi, le plus simple pour ne rien rater c'est ma lettre du vendredi. Et si tu as une question ou un doute : réponds-moi, je lis tout.</p>
+        <div class="article-end-actions">
+          <a href="#contact" class="article-end-btn primary">Recevoir la newsletter →</a>
+          <a href="../articles" class="article-end-btn ghost">Lire d'autres articles</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<!-- Footer (rich, unifié) -->
+<footer class="rv-pied" id="contact">
+  <div class="rv-pied-in">
+    <div class="rv-pied-lettre">
+      <div>
+        <h2>La lettre du <em>vendredi.</em></h2>
+        <p>Mes vrais usages de l'IA et mes articles dès qu'ils sortent. Gratuit, désinscription en 1 clic.</p>
+      </div>
+      <form class="rv-pied-form" data-source="footer">
+        <input type="email" name="email" placeholder="prenom@exemple.fr" required inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" aria-label="Ton adresse e-mail">
+        <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+        <button type="submit" data-ok="Inscrit ✓" data-ko="Réessaie">M'inscrire →</button>
+      </form>
+    </div>
+    <nav class="rv-pied-cols" aria-label="Plan du site">
+      <div><h3>Lire</h3><a href="/apprendre">Parcours débutant</a><a href="/articles">Tous les articles</a><a href="/lexique">Lexique de l'IA</a><a href="/modeles-ia">Guide des modèles IA</a></div>
+      <div><h3>Produits et outils</h3><a href="/precommande-photos-personal-branding">Générateur photos · 39 €</a><a href="/outils">Ma stack outils</a><a href="/claude-code">Guide Claude Code</a><a href="/podcast">Podcast Guerres d'IA</a><a href="/github">Mon GitHub</a></div>
+      <div><h3>Me suivre</h3><a href="https://www.linkedin.com/in/j%C3%A9r%C3%A9my-sagnier/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.youtube.com/@kevinetjeremysagnier" target="_blank" rel="noopener">YouTube · Frères Sagnier</a><a href="https://www.youtube.com/@jeremy-sagnier" target="_blank" rel="noopener">YouTube · Jérémy</a><a href="https://www.instagram.com/jeremy.sagnier/" target="_blank" rel="noopener">Instagram</a></div>
+      <div><h3>Direct et légal</h3><a href="/preferences">Préférences</a><a href="/mentions-legales">Mentions légales</a><a href="/politique-confidentialite">Confidentialité</a><a href="/cgv">CGV</a><a href="/suppression-donnees">Supprimer mes données</a></div>
+    </nav>
+    <div class="rv-pied-bas"><span>© 2026 Jérémy Sagnier · fait à Mougins</span><a href="mailto:jeremy.sagnier@jerwis.fr">Écris-moi, je lis tout</a></div>
+    <div class="rv-pied-mot" aria-hidden="true">jerwis<span>.</span></div>
+    <div class="rv-bandes" aria-hidden="true"><span></span><span></span><span></span></div>
+  </div>
+  <script>
+    document.querySelectorAll('.rv-pied .rv-pied-form').forEach(function(form) {
+      if (form.dataset.attached === '1') return;
+      form.dataset.attached = '1';
+      form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        if (form.querySelector('input[name="website"]').value) return;
+        var emailEl = form.querySelector('input[name="email"]');
+        var btn = form.querySelector('button[type="submit"]');
+        var email = (emailEl.value || '').trim();
+        var originalText = btn.textContent;
+        btn.disabled = true;
+        btn.textContent = '...';
+        try {
+          var res = await fetch('/api/subscribe', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ email: email, source: form.dataset.source || 'footer' }),
+          });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          btn.textContent = btn.dataset.ok;
+          setTimeout(function() { btn.textContent = originalText; btn.disabled = false; form.reset(); }, 2500);
+        } catch (err) {
+          btn.textContent = btn.dataset.ko;
+          setTimeout(function() { btn.textContent = originalText; btn.disabled = false; }, 2500);
+        }
+      });
+    });
+  </script>
+</footer>
+
+<script>
+  const themeToggle = document.getElementById('themeToggle');
+  const savedTheme = localStorage.getItem('theme');
+  const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  const initialTheme = savedTheme || (systemDark ? 'dark' : 'light');
+  document.documentElement.setAttribute('data-theme', initialTheme);
+  themeToggle.addEventListener('click', () => {
+    const current = document.documentElement.getAttribute('data-theme');
+    const next = current === 'light' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+  });
+</script>
+
+<script src="../assets/article-toc.js" defer></script>
+<!-- Barre « Résumer avec une IA » (auto-insérée après le TL;DR) -->
+<script src="../assets/ai-summarize.js" defer></script>
+<script src="../assets/bandeau-kzumi.js" defer></script>
+
+  <script src="../assets/lexique-tooltip.js" defer></script>
+  <script src="../assets/article-reading.js" defer></script>
+<script src="../assets/nav-v2.js" defer></script>
+<script src="../assets/nav-dropdown.js?v=20260520-dropdown" defer></script>
+<script src="/assets/lang-toggle.js" defer></script>
+</body>
+</html>

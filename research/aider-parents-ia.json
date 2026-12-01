@@ -1,0 +1,154 @@
+{
+  "topic": "aider ses parents ou grands-parents à utiliser l'IA sans se faire arnaquer : par où commencer, quels réglages, quels pièges",
+  "slug": "aider-parents-ia",
+  "type": "A",
+  "generated_at": "2026-12-01",
+  "angle": "Cet article offre un guide pratique et rassurant pour les aidants qui souhaitent initier leurs parents ou grands-parents à l'IA, en se concentrant sur les usages bénéfiques et les stratégies concrètes pour éviter les arnaques et protéger leur vie privée.",
+  "intent": "Le lecteur, un entrepreneur non-développeur, cherche des informations fiables et récentes pour aider des seniors à utiliser l'IA en toute sécurité, en comprenant les risques spécifiques (arnaques) et les réglages de confidentialité essentiels.",
+  "keywords": [
+    "IA seniors arnaques",
+    "protéger parents IA",
+    "sécurité IA personnes âgées",
+    "réglages confidentialité chatbots",
+    "pièges IA seniors 2026"
+  ],
+  "facts": [
+    {
+      "claim": "Les arnaques ciblant les personnes âgées se sont multipliées et sophistiquées en 2026, incluant les deepfakes vocaux et faciaux, les faux conseillers IA et les faux sites administratifs ultra-crédibles.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXZYfby6nMZ6Gg_zuHgmWWRoZD7Kdw2Fl4KamCvH_0u4y6HSzcUF-BAMUZZUrEZIoQRv8XVFiYacjqjfwLkKcVmhnII5sat3YMl4pdDB2BPPZ3LlmZd5JvBXhlqO5GtB1SWkrZQyLfVTtgEuAEOHUF7pc6PzoPDvK1tyAUludePReSABu6PLg_hcGpBFoswQK1CHxtaZeWIDVaR6lxSZn2hM97ocW22E5jujQK_daFXkBLURSUf3vPUp0oCAyu0zBdqbQc8W8Yfbqfu8=",
+      "date": "2026-04-30"
+    },
+    {
+      "claim": "La fraude au clonage vocal permet aux escrocs d'imiter la voix d'un proche (petit-fils, fille) pour demander de l'argent en urgence, exploitant l'émotion et la ressemblance pour déclencher des virements.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXZYfby6nMZ6Gg_zuHgmWWRoZD7Kdw2Fl4KamCvH_0u4y6HSzcUF-BAMUZZUrEZIoQRv8XVFiYacjqjfwLkKcVmhnII5sat3YMl4pdDB2BPPZ3LlmZd5JvBXhlqO5GtB1SWkrZQyLfVTtgEuAEOHUF7pc6PzoPDvK1tyAUludePReSABu6PLg_hcGpBFoswQK1CHxtaZeWIDVaR6lxSZn2hM97ocW22E5jujQK_daFXkBLURSUf3vUUp0oCAyu0zBdqbQc8W8Yfbqfu8=",
+      "date": "2026-04-30"
+    },
+    {
+      "claim": "Pour protéger la confidentialité des données, il est crucial de désactiver l'entraînement des modèles IA sur les conversations dans les paramètres de services comme ChatGPT ('Améliorer le modèle pour tous') et Claude ('Contribuez à améliorer nos modèles d'IA').",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp_yg4X_i0kQHHNldfF7eTEtqSZOKxpfCxVP9DXP2voji6VbFtU4LRkG6Lde4Rycjgva9qXU_OGkWwF7J_FEkWwiQj0G76D6fSZeB8wpuUUG1aTt7j27fh2dsYuDAXQ4Hg8-YByG6eyD_YLHAg8QnqHPQsmN-B",
+      "date": "2026-09-13"
+    },
+    {
+      "claim": "La version actuelle de ChatGPT pour les abonnés payants est GPT-6.2, déployée le 23 novembre 2026.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHigmCYEEmJovmtDbCOIv7ctt1Cwpzokk8FyEzNtPmNQcEkHQ5k-agywrym5f4ZbgLVwXhDnm_uovlDCwkvzKATDWGGb8nkSPLo1URON96jZoWPWodLIjUgkffwFjGCABJVaALIX4QPDmH4N_6A3KU=",
+      "date": "2026-11-23"
+    },
+    {
+      "claim": "La version gratuite de Gemini utilise le modèle Gemini 4 Hydrogen, lancé le 12 novembre 2026, tandis que les abonnés Google AI Pro et Ultra ont accès à Gemini 4 Neon (lancé le 18 novembre 2026) et Gemini 4 Carbon (lancé le 10 novembre 2026).",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-k-2C5hTJenVF8BaqrqTVS74ninnWHea4zgC-TWGHzFM3aZgxPjwfL_k7KakYR1Ksb7h61ecXJDbREEhYQljowYNNfj2KEaD4fuIVfsX1eGA0b9yPyHeRBLIjBFY2G6vU6xH2lKmPGhfpx3THP_alinnmvGo0eITNjL2fB3bi",
+      "date": "2026-11-30"
+    },
+    {
+      "claim": "Les dernières versions de Claude sont Claude Fable 5.2 et Claude Mythos 5.2, sorties le 9 novembre 2026. Claude Fable 5.2 est accessible au public, tandis que Mythos 5.2 est réservé à des organisations vérifiées.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbvUc5FFu0zctTui45yu9yI1XqlQWinN9mLaa7g2VPzqtAt1FAwdlUbjUzrprWGIKCZB8_xWmPhVw_aFWkFdMPA5JYJRZj4eg4n-EIqo42xhv8ghummYKWU8645kuNr5aJhTsbBFBthyXN-Tz_HL6PnGpJVj5NebQ=",
+      "date": "2026-11-09"
+    },
+    {
+      "claim": "Midjourney V8.2 est le modèle par défaut depuis le 24 juillet 2026, offrant des améliorations en matière de suivi des instructions détaillées et de cohérence des images.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLOm7vgUXZ1KEzH5YYmXz9xWSPODzcCRaXUuVhmF8XjVSXVWAHxSvGiVCcsYV8vR9xjXBYg78P1Na3VAJ4sivv0HtChH6Ifty-uBxQdQ9bZ51yfAz1vSq5oeI7e-pqv1kRUVGXw7f5btc=",
+      "date": "2026-07-24"
+    },
+    {
+      "claim": "Il est recommandé de choisir un seul assistant IA pour commencer, d'utiliser les sites ou applications officielles, et de demander à un proche de confiance de les accompagner pour les premières sessions.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1_K9NQ0IJ6RhC46TcLqiYm1SMKqTzbCnbU9lDHib1bvotwI1_kRAEAacAFBAwtlmBri5O2vp-Lq7STcMiq8UbdbqaG-rdR3p2dWS067OzEnM9cyD62zzrxbSmvnn0qJokRLHCogKM3EwqiUdYnyN6Bw==",
+      "date": "2026-09-27"
+    },
+    {
+      "claim": "Les organismes publics ne demandent jamais d'identifiants, de codes de carte ou de paiements pour verser une aide ; il faut toujours passer par l'espace personnel officiel ou demander l'avis d'un proche en cas de doute.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXZYfby6nMZ6Gg_zuHgmWWRoZD7Kdw2Fl4KamCvH_0u4y6HSzcUF-BAMUZZUrEZIoQRv8XVFiYacjqjfwLkKcVmhnII5sat3YMl4pdDB2BPPZ3LlmZd5JvBXhlqO5GtB1SWkrZQyLfVTtgEuAEOHUF7pc6PzoPDvK1tyAUludePReSABu6PLg_hcGpBFoswQK1CHxtaZeWIDVaR6lxSZn2hM97ocW22E5jujQK_daFXkBLURSUf3vUUp0oCAyu0zBdqbQc8W8Yfbqfu8=",
+      "date": "2026-04-30"
+    },
+    {
+      "claim": "Mistral AI a renommé son assistant 'Le Chat' en 'Vibe' au printemps 2026. Par défaut, les messages et réponses des comptes individuels sont utilisés pour l'entraînement, sauf opposition de l'utilisateur dans les paramètres de confidentialité.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkKLiQadEL_HbrvRmwOUr51EjnX9Sw47hmrtWv21Fh4RuEzS3nVv3s4LZz6EwoovcrH_XGWtDlR9ZOsQBu22PXh65Bf6T7I0tRvsKr436CACwwlUzPTDmYdDTHqStR3JUtUXrlQM-67OqriKcZ-O7jJ8va4Wl3RpygrsphpUDsUhoDJKerito8UmEkXGjvyWNPsg==",
+      "date": "2026-11-03"
+    }
+  ],
+  "stats": [
+    {
+      "stat": "En septembre 2026, ChatGPT comptait plus d'un milliard d'utilisateurs enregistrés, dont 2 millions d'entreprises, et était le 5e site web le plus visité.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzI6OJH_ZtpEwAWAsQLFL_tLu2d6quFh0L2dCmh7NOwDoutzfMbSECPy5J2UCZvwFZUuZt0MMYnt43s0jf2QXA3IHkW6ALvVF2CiiS_4QlMnYETOf6FHZDbTBycMPGtPQ=",
+      "date": "2026"
+    },
+    {
+      "stat": "Selon la Fédération Bancaire Française, 82% des seniors estiment que leur génération est ciblée en priorité par les fraudes en 2026.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrSZK2-AkdsBp9z6zPK6vVbpNOHhzkWPTvnTUNulbTMz1dkA4rlXGtZ0qP5-B0RthuXTG6sAEX2lz9KxzAPQ8O62B0aKPSlV_n2GBN-8bULBZ0d4QWVHy_KwE6odGvDZhl6YGi3jjz9doBDQ==",
+      "date": "2026-05-25"
+    }
+  ],
+  "internal_links": [
+    {
+      "url": "/articles/arnaque-faux-conseiller-voix-clonee",
+      "why": "Approfondir le risque spécifique des arnaques vocales par IA, très pertinent pour les seniors."
+    },
+    {
+      "url": "/articles/donnees-perso-ia-confidentialite",
+      "why": "Détailler les enjeux de confidentialité des données personnelles avec l'IA, en lien avec les réglages à effectuer."
+    },
+    {
+      "url": "/articles/ecrire-bon-prompt-non-dev",
+      "why": "Aider à la prise en main de l'IA en expliquant comment interagir efficacement, une étape clé pour les débutants."
+    },
+    {
+      "url": "/articles/reperer-contenu-ia-deepfake",
+      "why": "Fournir des outils pour identifier les contenus générés par IA, essentiel pour se prémunir des deepfakes visuels et sonores."
+    },
+    {
+      "url": "/articles/ia-sur-telephone",
+      "why": "Présenter l'utilisation de l'IA sur mobile, un support souvent privilégié par les seniors."
+    },
+    {
+      "url": "/lexique/bases",
+      "why": "Offrir un lexique pour comprendre les termes fondamentaux de l'IA, facilitant l'apprentissage des seniors."
+    }
+  ],
+  "outline": [
+    "Introduction : L'IA, une opportunité pour les seniors, des risques à maîtriser",
+    "Par où commencer : Choisir les bons outils et les premières étapes",
+    "Les arnaques à l'IA les plus courantes ciblant les seniors en 2026",
+    "Les réglages essentiels pour protéger la confidentialité et la sécurité des données",
+    "Conseils pratiques pour les aidants : Accompagner sans infantiliser",
+    "Usages utiles et sûrs de l'IA pour le quotidien des seniors",
+    "Que faire en cas de doute ou d'arnaque ?"
+  ],
+  "faq": [
+    "Quelle est la meilleure IA pour débuter quand on est senior ?",
+    "Comment savoir si un appel ou un message vient d'une IA frauduleuse ?",
+    "Dois-je payer pour utiliser une IA en toute sécurité ?",
+    "Quelles informations ne faut-il jamais donner à une IA ?",
+    "Comment désactiver l'utilisation de mes conversations pour l'entraînement des IA ?",
+    "L'IA peut-elle vraiment aider mes parents au quotidien ?"
+  ],
+  "pitfalls": [
+    "Croire aveuglément toutes les informations générées par l'IA sans vérification, car les IA peuvent 'halluciner' ou commettre des erreurs factuelles.",
+    "Partager des informations personnelles sensibles (codes bancaires, mots de passe, numéros de sécurité sociale, données de santé) avec une IA grand public.",
+    "Cliquer sur des liens suspects ou effectuer des virements urgents suite à des demandes reçues par téléphone ou message, même si la voix ou l'identité semble familière (risque de clonage vocal/deepfake).",
+    "Utiliser des applications ou services IA non officiels ou promus par des publicités douteuses promettant des 'solutions magiques pour seniors'.",
+    "Ne pas vérifier régulièrement les paramètres de confidentialité des outils IA, car les règles et interfaces peuvent évoluer."
+  ],
+  "grounding_sources": [
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXZYfby6nMZ6Gg_zuHgmWWRoZD7Kdw2Fl4KamCvH_0u4y6HSzcUF-BAMUZZUrEZIoQRv8XVFiYacjqjfwLkKcVmhnII5sat3YMl4pdDB2BPPZ3LlmZd5JvBXhlqO5GtB1SWkrZQyLfVTtgEuAEOHUwF7pc6PzoPDvK1tyAUludePReSABu6PLg_hcGpBFoswQK1CHxtaZeWIDVaR6lxSZn2hM97ocW22E5jujQK_daFXkBLURSUf3vPUp0oCAyu0zBdqbQc8W8Yfbqfu8=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvFKL1d_fn6_W_Qx093KZGtmrsRznbcs19fy0O7vPvHVN0bLGca5es8cmB2jLeKhzW889zdws73MH32VVt_PWpOkcstPXzxj2u67tU6XHSoozRhrSmIsWxNF9h9Hvk-p_dyV5mSMzCI8Olw8tN6LBn4R5ubFIv6-0p8mJPcWZvdp3moHC-Pskh",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1_K9NQ0IJ6RhC46TcLqiYm1SMKqTzbCnbU9lDHib1bvotwI1_kRAEAacAFBAwtlmBri5O2vp-Lq7STcMiq8UbdbqaG-rdR3p2dWS067OzEnM9cyD62zzrxbSmvnn0qJokRLHCogKM3EwqiUdYnyN6Bw==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrSZK2-AkdsBp9z6zPK6vVbpNOHhzkWPTvnTUNulbTMz1dkA4rlXGtZ0qP5-B0RthuXTG6sAEX2lz9KxzAPQ8O62B0aKPSlV_n2GBN-8bULBZ0d4QWVHy_KwE6odGvDZhl6YGi3jjz9doBDQ==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQoOMFl9zfUthvkKO4qiZKLD7Je9ttde4ugcDx8LNy5axwoTDOopnj_a12l9I6nhZdcycv4H-ZmMgXRmq0HaL_Q66vGB7vd2OEygRorWQK9S7XrmuZEX3yWIkAcp6E_nK8UpmXgfl-ACkytte8aQ==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp_yg4X_i0kQHHNldfF7eTEtqSZOKxpfCxVP9DXP2voji6VbFtU4LRkG6Lde4Rycjgva9qXU_OGkWwF7J_FEkWwiQj0G76D6fSZeB8wpuUUG1aTt7j27fh2dsYuDAXQ4Hg8-YByG6eyD_YLHAg8QnqHPQsmN-B",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDNvsWqAVQbyE9JsSFXk1TFeUq42vjrUQAL17T7_WQTeGXKojBawHbucuAhT0xeiVjMskzYA-MMJsO0cXDLF_GJRT-xgv14FQNE0qFNGrbGwqMEkRsDZKcD8xitW1j_pg1V-N5JVsxjw1Jier0ogQD-2oNddlF2IAktQ==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvhx8xBjhrRNyDo7BoQX8cyFsrvU6HIv44iFSxQnZsr5-pKsymuZqX5ux8v8eqfIXYiGopWE459sXPXgnrUix8p7gVrQD3wKwN6NE88hYkIWL70eXLsOzvSqHX6-HWiKIkVU4oyTfAPWL_xKY=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkKLiQadEL_HbrvRmwOUr51EjnX9Sw47hmrtWv21Fh4RuEzS3nVv3s4LZz6EwoovcrH_XGWtDlR9ZOsQBu22PXh65Bf6T7I0tRvsKr436CACwwlUzPTDmYdDTHqStR3JUtUXrlQM-67OqriKcZ-O7jJ8va4Wl3RpygrsphpUDsUhoDJKerito8UmEkXGjvyWNPsg==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHigmCYhEmJovmtDbCOIv7ctt1Cwpzokk8FyEzNtPmNQcEkHQ5k-agywrym5f4ZbgLVwXhDnm_uovlDCwkvzKATDWGGb8nkSPLo1URON96jZoWPWodLIjUgkffwFjGCABJVaALIX4QPDmH4N_6A3KU=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhdjFzH6WrRSwT83dZBs4YRhKR8swtg__G6cXy4tNNaNJw-tIMbs26BWutEwDJxrXIBLtW096bmzQFXlq5n9RWGIHd-akZBtmWCuztIVSHwHLbQdD4aUPj5b9GjlFbF6_tCO5xsuEZ2JbpxD9HDG_5S13z11SVcbqCd3peuW8=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-k-2C5hTJenVF8BaqrqTVS74ninnWHea4zgC-TWGHzFM3aZgxPjwfL_k7KakYR1Ksb7h61ecXJDbREEhYQljowYNNfj2KEaD4fuIVfsX1eGA0b9yPyHeRBLIjBFY2G6vU6xH2lKmPGhfpx3THP_alinnmvGo0eITNjL2fB6bi",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbvUc5FFu0zctTui45yu9yI1XqlQWinN9mLaa7g2VPzqtAt1FAwdlUbjUzrprWGIKCZB8_xWmPhVw_aFWkFdMPA5JYJRZj4eg4n-EIqo42xhv8ghummYKWU8645kuNr5aJhTsbBFBthyXN-Tz_HL6PnGpJVj5NebQ=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcifvmwZoPi2Nbm6l7cdO_Dt-Az5N8O9xYj-w4DRFnzrqeCdUFT2ylr3w_GT2eizuxuS7qdollB0lyGWlhtHsg_uF7G0zAgr2IIGVY95LUmbWMqazQszgWVXpAR-7rHFKan2qUBxUvZPgpx2HJAbzN_-_PrDWoqpjI-ZjE",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkv4zK76pTwNHqbZWPX-LA0bw_m0VsBwyF7RhxbCHnaCpEnngPPgzI6nMIKdT53_v1TgWuskt-0GB7_oCTky_i7IYnJ1trkX_QVcqRKY14iiEwb6Z4XcmvvPZiX-8lS-uFaKUvl4u2DG--ZWA=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdDW8mRmWDRnADm_tnysWGe3SeuuC6oWgU9s7DUcypyL7fOOBKC1mpDAAnhpddX6ijcTGcf_bGj6X2sW8LIznhA0uRWzQH76iVcyrhnxjXLuR8IfcycFWOSy4DZk3eVMbnmXULNMbWltVrUnT7zNnH0VCxCA==",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLOm7vgUXZ1KEzH5YYmXz9xWSPODzcCRaXUuVhmF8XjVSXVWAHxSvGiVCcsYV8vR9xjXBYg78P1Na3VAJ4sivv0HtChH6Ifty-uBxQdQ9bZ51yfAz1vSq5oeI7e-pqv1kRUVGXw7f5btc=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYKs4BdkvL5_wX3pFONMDR7tn9z9rnomx6Ps_V-yP-NO3yOkUg3ZzXjcRnosq8-lzl1SXrXZfz8hhVkbOLSw2QCTX5ge37Dkf07SDg-7d6bDfhXOAfMUXVScdmn5uIYorTD44=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzI6OJH_ZtpEwAWAsQLFL_tLu2d6quFh0L2dCmh7NOwDoutzfMbSECPy5J2UCZvwFZUuZt0MMYnt43s0jf2QXA3IHkW6ALvVF2CiiS_4QlMnYETOf6FHZDbTBycMPGtPQ=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXZYfby6nMZ6Gg_zuHgmWWRoZD7Kdw2Fl4KamCvH_0u4y6HSzcUF-BAMUZZUrEZIoQRv8XVFiYacjqjfwLkKcVmhnII5sat3YMl4pdDB2BPPZ3LlmZd5JvBXhlqO5GtB1SWkrZQyLfVTtgEuAEOHUF7pc6PzoPDvK1tyAUludePReSABu6PLg_hcGpBFoswQK1CHxtaZeWIDVaR6lxSZn2hM97ocW22E5jujQK_daFXkBLURSUf3vPUp0oCAyu0zBdqbQc8W8Yfbqfu8=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXZYfby6nMZ6Gg_zuHgmWWRoZD7Kdw2Fl4KamCvH_0u4y6HSzcUF-BAMUZZUrEZIoQRv8XVFiYacjqjfwLkKcVmhnII5sat3YMl4pdDB2BPPZ3LlmZd5JvBXhlqO5GtB1SWkrZQyLfVTtgEuAEOHUF7pc6PzoPDvK1tyAUludePReSABu6PLg_hcGpBFoswQK1CHxtaZeWIDVaR6lxSZn2hM97ocW22E5jujQK_daFXkBLURSUf3vUUp0oCAyu0zBdqbQc8W8Yfbqfu8=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHigmCYEEmJovmtDbCOIv7ctt1Cwpzokk8FyEzNtPmNQcEkHQ5k-agywrym5f4ZbgLVwXhDnm_uovlDCwkvzKATDWGGb8nkSPLo1URON96jZoWPWodLIjUgkffwFjGCABJVaALIX4QPDmH4N_6A3KU=",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-k-2C5hTJenVF8BaqrqTVS74ninnWHea4zgC-TWGHzFM3aZgxPjwfL_k7KakYR1Ksb7h61ecXJDbREEhYQljowYNNfj2KEaD4fuIVfsX1eGA0b9yPyHeRBLIjBFY2G6vU6xH2lKmPGhfpx3THP_alinnmvGo0eITNjL2fB3bi"
+  ]
+}

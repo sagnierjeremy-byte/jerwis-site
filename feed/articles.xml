@@ -6,7 +6,15 @@
     <atom:link href="https://jerwis.fr/feed/articles.xml" rel="self" type="application/rss+xml" />
     <description>Les tutos, opinions et making-of de Jérémy Sagnier sur l&apos;IA, Claude Code et les agents. Ce que je teste et ce qui m&apos;a servi.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Aider ses parents à utiliser l&apos;IA sans se faire arnaquer</title>
+      <link>https://jerwis.fr/articles/aider-parents-ia</link>
+      <guid isPermaLink="true">https://jerwis.fr/articles/aider-parents-ia</guid>
+      <description>Guide pratique pour initier tes parents à l&apos;IA sans risque : choix des outils, réglages anti-arnaque et conseils pour les accompagner sereinement.</description>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 GMT</pubDate>
+      <dc:creator>Jérémy Sagnier</dc:creator>
+    </item>
     <item>
       <title>Faire ses courses moins cher avec l&apos;IA en France</title>
       <link>https://jerwis.fr/articles/courses-moins-cher-ia</link>
