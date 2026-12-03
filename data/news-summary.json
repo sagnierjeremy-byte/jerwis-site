@@ -1,58 +1,70 @@
 {
-  "generated_at": "2026-12-01T23:25:06.299Z",
-  "day_label": "Mardi 1 décembre",
+  "generated_at": "2026-12-03T04:34:52.126Z",
+  "day_label": "Jeudi 3 décembre",
   "items": [
     {
-      "title": "Budget 2027 : le 49.3 envisagé avant Noël",
-      "why_it_matters": "Je retiens que l'instabilité politique freine la prévisibilité économique pour 2027.",
+      "title": "L'Europe lance son alliance industrielle pour l'IA",
+      "why_it_matters": "Je retiens que huit géants comme Airbus et Siemens s'allient. C'est un signal fort pour notre souveraineté technologique et nos futures opportunités de marché.",
       "sources": [
         {
-          "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html#xtor=RSS-3-%5Beconomie%5D"
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/macron-annonce-une-alliance-de-huit-geants-industriels-europeens-autour-de-projets-pour-gagner-la-course-a-l-ia-20261202"
         },
         {
-          "name": "Capital",
-          "url": "https://www.capital.fr/economie-politique/budget-2027-sebastien-lecornu-evoquera-le-493-mercredi-en-conseil-des-ministres-1532314"
+          "name": "Maddyness",
+          "url": "https://www.maddyness.com/2026/12/03/huit-geants-industriels-europeens-dont-mistral-sengagent-sur-des-projets-pour-gagner-la-course-a-lia/"
         }
       ]
     },
     {
-      "title": "Fin de l'exonération de cotisations sur les heures sup",
-      "why_it_matters": "Je note que le coût des heures sup va augmenter pour les employeurs dès 2027.",
+      "title": "Les agents IA autonomes d'OpenAI arrivent en France",
+      "why_it_matters": "Je note que ChatGPT Dots est disponible chez nous, et que Leboncoin l'intègre déjà. Ça va changer nos interactions clients et notre productivité au quotidien.",
       "sources": [
         {
-          "name": "Capital",
-          "url": "https://www.capital.fr/votre-carriere/mauvaise-nouvelle-si-vous-faites-des-heures-sup-les-deputes-votent-la-fin-de-l-exoneration-de-cotisations-1532316"
+          "name": "Presse-citron",
+          "url": "https://www.presse-citron.net/chatgpt-dots-disponible-france-openai/"
+        },
+        {
+          "name": "La Revue du Digital",
+          "url": "https://www.larevuedudigital.com/leboncoin-prepare-son-site-a-dots-lagent-ia-personnel-dopenai/"
+        },
+        {
+          "name": "Tech&Co",
+          "url": "https://www.bfmtv.com/tech/intelligence-artificielle/open-ai-lance-ses-dots-en-france-mignons-et-autonomes-ces-agents-ia-ne-sont-accessibles-qu-aux-utilisateurs-d-au-moins-18-ans-et-qui-paient-un-abonnement_AV-202612020824.html"
         }
       ]
     },
     {
-      "title": "L'État veut résilier 222 000 contrats solaires en 2027",
-      "why_it_matters": "Je retiens que les anciens contrats photovoltaïques risquent d'être coupés, ce qui menace la rentabilité de certains investissements.",
+      "title": "La Bred paralysée par une cyberattaque",
+      "why_it_matters": "Je retiens qu'une banque française a dû couper ses services. C'est un rappel brutal : notre sécurité informatique n'est pas négociable.",
       "sources": [
         {
-          "name": "Capital",
-          "url": "https://www.capital.fr/immobilier/panneaux-solaires-poses-entre-2006-et-2010-l-etat-veut-resilier-votre-contrat-de-rachat-d-electricite-en-2027-1532317"
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/societes/cyberattaque-touchee-par-une-fuite-de-donnees-la-bred-suspend-l-acces-a-son-site-internet-et-a-son-appli-20261202"
+        },
+        {
+          "name": "Journal du Net",
+          "url": "https://www.journaldunet.com/cybersecurite/1559651-la-bred-suspend-ses-services-en-ligne-apres-une-attaque-informatique/"
         }
       ]
     },
     {
-      "title": "Immobilier : 80 % des ventes se négocient à la baisse",
-      "why_it_matters": "Je note que le marché s'inverse enfin, c'est le moment d'acheter ou de renégocier des baux commerciaux.",
+      "title": "Google rend son assistant vocal quasi instantané",
+      "why_it_matters": "Je retiens que Gemini 4 Live répond en 0,39 seconde. Pour nous, ça veut dire des services clients et des prises de rendez-vous fluides par la voix.",
       "sources": [
         {
-          "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/immobilier-c-est-le-moment-de-negocier-les-prix-a-la-baisse_8310099.html#xtor=RSS-3-%5Beconomie%5D"
+          "name": "Frandroid IA",
+          "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/google-gemini/3351065_fini-les-blancs-genants-avec-gemini-live-google-fait-chuter-la-latence-vocale-a-039-seconde"
         }
       ]
     },
     {
-      "title": "Les voitures électriques dominent le marché du neuf",
-      "why_it_matters": "Je retiens qu'il devient urgent de penser flottes électriques et bornes de recharge pour les entreprises.",
+      "title": "Un hacker autonome piloté par IA attaque Perplexity",
+      "why_it_matters": "Je note qu'une IA a tenté de voler des identifiants seule. Nos systèmes vont devoir apprendre à se défendre contre des machines, pas juste des humains.",
       "sources": [
         {
-          "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/economie/automobile/les-voitures-electriques-pour-la-premiere-fois-tete-du-marche-du-neuf-en-france_8310006.html#xtor=RSS-3-%5Beconomie%5D"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
         }
       ]
     }
