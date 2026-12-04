@@ -1,70 +1,66 @@
 {
-  "generated_at": "2026-12-03T04:34:52.126Z",
-  "day_label": "Jeudi 3 décembre",
+  "generated_at": "2026-12-04T05:42:27.519Z",
+  "day_label": "Vendredi 4 décembre",
   "items": [
     {
-      "title": "L'Europe lance son alliance industrielle pour l'IA",
-      "why_it_matters": "Je retiens que huit géants comme Airbus et Siemens s'allient. C'est un signal fort pour notre souveraineté technologique et nos futures opportunités de marché.",
-      "sources": [
-        {
-          "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/macron-annonce-une-alliance-de-huit-geants-industriels-europeens-autour-de-projets-pour-gagner-la-course-a-l-ia-20261202"
-        },
-        {
-          "name": "Maddyness",
-          "url": "https://www.maddyness.com/2026/12/03/huit-geants-industriels-europeens-dont-mistral-sengagent-sur-des-projets-pour-gagner-la-course-a-lia/"
-        }
-      ]
-    },
-    {
-      "title": "Les agents IA autonomes d'OpenAI arrivent en France",
-      "why_it_matters": "Je note que ChatGPT Dots est disponible chez nous, et que Leboncoin l'intègre déjà. Ça va changer nos interactions clients et notre productivité au quotidien.",
-      "sources": [
-        {
-          "name": "Presse-citron",
-          "url": "https://www.presse-citron.net/chatgpt-dots-disponible-france-openai/"
-        },
-        {
-          "name": "La Revue du Digital",
-          "url": "https://www.larevuedudigital.com/leboncoin-prepare-son-site-a-dots-lagent-ia-personnel-dopenai/"
-        },
-        {
-          "name": "Tech&Co",
-          "url": "https://www.bfmtv.com/tech/intelligence-artificielle/open-ai-lance-ses-dots-en-france-mignons-et-autonomes-ces-agents-ia-ne-sont-accessibles-qu-aux-utilisateurs-d-au-moins-18-ans-et-qui-paient-un-abonnement_AV-202612020824.html"
-        }
-      ]
-    },
-    {
-      "title": "La Bred paralysée par une cyberattaque",
-      "why_it_matters": "Je retiens qu'une banque française a dû couper ses services. C'est un rappel brutal : notre sécurité informatique n'est pas négociable.",
-      "sources": [
-        {
-          "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/societes/cyberattaque-touchee-par-une-fuite-de-donnees-la-bred-suspend-l-acces-a-son-site-internet-et-a-son-appli-20261202"
-        },
-        {
-          "name": "Journal du Net",
-          "url": "https://www.journaldunet.com/cybersecurite/1559651-la-bred-suspend-ses-services-en-ligne-apres-une-attaque-informatique/"
-        }
-      ]
-    },
-    {
-      "title": "Google rend son assistant vocal quasi instantané",
-      "why_it_matters": "Je retiens que Gemini 4 Live répond en 0,39 seconde. Pour nous, ça veut dire des services clients et des prises de rendez-vous fluides par la voix.",
+      "title": "Free récupère vos données pour entraîner ses IA",
+      "why_it_matters": "Je retiens que Free change ses conditions en douce. Ça me rappelle de relire les nouvelles conditions de mes outils avant qu'ils utilisent mes données.",
       "sources": [
         {
           "name": "Frandroid IA",
-          "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/google-gemini/3351065_fini-les-blancs-genants-avec-gemini-live-google-fait-chuter-la-latence-vocale-a-039-seconde"
+          "url": "https://www.frandroid.com/marques/free/3352723_free-entraine-ses-ia-avec-vos-donnees-sans-votre-accord-et-glisse-linfo-avec-votre-facture-voici-comment-sy-opposer"
         }
       ]
     },
     {
-      "title": "Un hacker autonome piloté par IA attaque Perplexity",
-      "why_it_matters": "Je note qu'une IA a tenté de voler des identifiants seule. Nos systèmes vont devoir apprendre à se défendre contre des machines, pas juste des humains.",
+      "title": "La dette française va faire remonter les taux",
+      "why_it_matters": "Je note que le répit sur les taux sera court. Pour mon entreprise, ça veut dire que les emprunts vont vite revenir plus chers.",
       "sources": [
         {
+          "name": "L'Express Économie",
+          "url": "https://www.lexpress.fr/economie/politique-economique/dette-de-la-france-pourquoi-le-repit-sur-les-taux-sera-de-courte-duree-BXJ6YM42LJB7NP23GSQ5DHIKPM/"
+        }
+      ]
+    },
+    {
+      "title": "Le patron de Nvidia avoue des ventes de puces à la Chine",
+      "why_it_matters": "Je retiens que les sanctions sur les puces IA ne tiennent pas. Pour nous en Europe, l'accès à ces technologies reste incertain.",
+      "sources": [
+        {
+          "name": "Le Monde Pixels",
+          "url": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html"
+        },
+        {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+        },
+        {
+          "name": "La Tribune",
+          "url": "https://www.latribune.fr/article/tech/75569644329745/vous-etes-a-ce-point-naif-jensen-huang-sur-le-gril-des-senateurs-abandonne-son-image-de-patron-omniscient"
+        }
+      ]
+    },
+    {
+      "title": "Trois nouveaux projets de petits réacteurs nucléaires",
+      "why_it_matters": "Je note que la France mise sur les SMR pour l'énergie. Pour mon entreprise, c'est la promesse d'une électricité plus stable et moins chère à terme.",
+      "sources": [
+        {
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/conjoncture/macron-annonce-le-lancement-de-trois-projets-de-petits-reacteurs-nucleaires-modulaires-20261203"
+        },
+        {
+          "name": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/entreprises/energie/emmanuel-macron-annonce-trois-nouveaux-projets-de-smr-ces-petits-reacteurs-nucleaires-modulaires_AD-202612030821.html"
+        }
+      ]
+    },
+    {
+      "title": "Une alliance européenne pour rivaliser en IA",
+      "why_it_matters": "Je retiens que Mistral, Airbus et d'autres s'allient. C'est une piste pour ne plus dépendre totalement des américains sur l'intelligence artificielle.",
+      "sources": [
+        {
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/asml-mistral-airbus-bmw-que-vaut-la-grande-alliance-d-industriels-pour-developper-l-ia-en-europe-20261203"
         }
       ]
     }
