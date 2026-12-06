@@ -1,54 +1,62 @@
 {
-  "generated_at": "2026-12-05T13:59:11.436Z",
-  "day_label": "Samedi 5 décembre",
+  "generated_at": "2026-12-06T14:10:07.115Z",
+  "day_label": "Dimanche 6 décembre",
   "items": [
     {
-      "title": "Mistral AI a 6 à 8 mois de retard sur les Américains selon les chiffres",
-      "why_it_matters": "Je retiens que l'IA française peine à suivre le rythme. Cela impacte la productivité si je veux intégrer des outils fiables dans mon entreprise.",
-      "sources": [
-        {
-          "name": "Frandroid IA",
-          "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3354511_mistral-ai-face-a-openai-google-et-anthropic-marine-le-pen-parle-de-6-a-8-mois-de-retard-voici-ce-que-disent-vraiment-les-chiffres"
-        }
-      ]
-    },
-    {
-      "title": "La France et les Pays-Bas lancent un serveur d'IA sans Nvidia",
-      "why_it_matters": "Je note qu'on peut bientôt traiter nos données sensibles sans dépendre des puces américaines. C'est une vraie question de souveraineté pour mon entreprise.",
-      "sources": [
-        {
-          "name": "01net",
-          "url": "https://www.01net.com/actualites/face-a-nvidia-la-france-et-les-pays-bas-degainent-leur-serveur-dia-souverain.html"
-        }
-      ]
-    },
-    {
-      "title": "OpenAI va brûler 45 milliards et presse ses salariés sur les revenus",
-      "why_it_matters": "Je retiens que même le leader de l'IA galère à rentabiliser ses modèles. Cela signifie que les prix des outils IA vont probablement augmenter.",
-      "sources": [
-        {
-          "name": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/entreprises/open-ai-va-bruler-45-milliards-de-dollars-de-tresorerie-en-2026-depasse-par-anthropic-le-createur-de-chat-gpt-presse-ses-salaries-de-faire-grossir-les-revenus_AD-202612050218.html"
-        }
-      ]
-    },
-    {
-      "title": "L'emballement de l'IA menace une double crise financière selon Artus",
-      "why_it_matters": "Je note que les investissements massifs en IA font trembler la Bourse et la dette publique. Un risque à surveiller pour la santé de mon entreprise.",
-      "sources": [
-        {
-          "name": "Le Monde Économie",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/05/patrick-artus-c-est-une-double-crise-financiere-qu-il-faut-aujourd-hui-redouter-dans-les-pays-de-l-ocde_6818537_3232.html"
-        }
-      ]
-    },
-    {
-      "title": "Les patrons de CroissancePlus veulent alléger les charges pour 2027",
-      "why_it_matters": "Je retiens que les chefs d'entreprise réclament moins de CSG et de TVA. Si cela passe, cela change directement mes coûts fixes dès 2027.",
+      "title": "Les crédits à taux fixes risquent de disparaître en France",
+      "why_it_matters": "Je retiens que la nouvelle réglementation bancaire pourrait tuer cette spécificité française. Ça change tout pour qui veut emprunter en toute sérénité.",
       "sources": [
         {
           "name": "Capital",
-          "url": "https://www.capital.fr/economie-politique/csg-tva-fonctionnaires-les-34-propositions-des-patrons-de-croissanceplus-pour-2027-1532431"
+          "url": "https://www.capital.fr/immobilier/les-credits-a-taux-fixes-pourraient-disparaitre-alerte-olivier-gavalda-le-patron-du-credit-agricole-1532450"
+        },
+        {
+          "name": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/entreprises/assurance-banque/une-menace-tres-serieuse-pour-cette-particularite-francaise-le-patron-du-credit-agricole-previent-que-les-credits-a-taux-fixes-pourraient-disparaitre-a-cause-d-une-nouvelle-reglementation-bancaire_AD-202612060145.html"
+        }
+      ]
+    },
+    {
+      "title": "L'IA trouve des failles dans la sécurité d'Internet",
+      "why_it_matters": "Je note qu'OpenAI et Anthropic ont trouvé des failles dans les codes qui sécurisent Internet. Même sans danger immédiat, je préfère anticiper.",
+      "sources": [
+        {
+          "name": "France Info Éco",
+          "url": "https://www.franceinfo.fr/replay-radio/nouveau-monde/la-cryptographie-sur-un-fil-est-elle-menacee-par-l-ia_8272829.html#xtor=RSS-3-%5Beconomie%5D"
+        },
+        {
+          "name": "Tech&Co",
+          "url": "https://www.bfmtv.com/tech/actualites/ils-ont-trouve-des-faiblesses-dans-la-cryptographie-qui-securise-internet-open-ai-et-anthropic-ecartent-une-menace-immediate-mais-appellent-a-agir-rapidement_AV-202612060211.html"
+        }
+      ]
+    },
+    {
+      "title": "Le cri d'alarme d'une petite entreprise étouffée par les taxes",
+      "why_it_matters": "Je retiens ce témoignage d'un traiteur qui explique comment les taxes le broient. C'est le quotidien de trop de chefs d'entreprise en France.",
+      "sources": [
+        {
+          "name": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/entreprises/video-on-est-aspire-par-ces-taxes-qui-nous-broient-au-quotidien-le-cri-d-alarme-d-une-petite-entreprise_VN-202612060174.html"
+        }
+      ]
+    },
+    {
+      "title": "Michel-Édouard Leclerc veut faire cotiser les robots",
+      "why_it_matters": "Je note cette idée de déplacer les cotisations du salarié vers la machine pour baisser le coût du travail. Le débat sur l'automatisation démarre en France.",
+      "sources": [
+        {
+          "name": "Capital",
+          "url": "https://www.capital.fr/economie-politique/il-faut-que-les-robots-travaillent-pour-les-francais-et-non-l-inverse-michel-edouard-leclerc-veut-les-faire-cotiser-1532451"
+        }
+      ]
+    },
+    {
+      "title": "L'astuce qui fait baisser la facture des IA géantes",
+      "why_it_matters": "Je retiens cette astuce qui fait tourner de grosses IA sans exploser la facture. Mistral et DeepSeek l'utilisent déjà. Nos outils IA vont coûter moins cher.",
+      "sources": [
+        {
+          "name": "Numerama",
+          "url": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html"
         }
       ]
     }
