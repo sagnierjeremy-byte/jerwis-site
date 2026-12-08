@@ -1,62 +1,74 @@
 {
-  "generated_at": "2026-12-07T16:37:02.411Z",
-  "day_label": "Lundi 7 décembre",
+  "generated_at": "2026-12-08T16:11:12.586Z",
+  "day_label": "Mardi 8 décembre",
   "items": [
     {
-      "title": "L'agent IA Muse de Meta débarque gratuitement en France",
-      "why_it_matters": "Je peux désormais utiliser un agent IA gratuit pour comparer des prix ou gérer mes rendez-vous. Cela change mon quotidien sans dépenser un centime.",
-      "sources": [
-        {
-          "name": "Blog du Modérateur",
-          "url": "https://www.blogdumoderateur.com/muse-agent-ia-meta-disponible-gratuitement-france/"
-        },
-        {
-          "name": "Frandroid IA",
-          "url": "https://www.frandroid.com/marques/meta/3355663_muse-de-meta-prix-quotas-et-modele-muse-wonder-ce-quil-faut-savoir-sur-les-abonnements"
-        },
-        {
-          "name": "Next",
-          "url": "https://next.ink/272591/meta-lance-son-agent-ia-muse-en-europe/"
-        }
-      ]
-    },
-    {
-      "title": "MiniMax divise par 176 le coût de la mémoire IA avec des SSD",
-      "why_it_matters": "La mémoire vive pour l'IA coûte une fortune. Cette astuce simple avec des SSD pourrait faire baisser les prix des outils que j'utilise.",
-      "sources": [
-        {
-          "name": "Frandroid IA",
-          "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3355837_memoire-ia-176-fois-moins-chere-lastuce-folle-de-minimax-qui-remplace-la-ram-hors-de-prix-par-de-simples-ssd"
-        }
-      ]
-    },
-    {
-      "title": "WhatsApp s'ouvre un peu plus à la concurrence en Europe",
-      "why_it_matters": "Je pourrai bientôt contacter mes clients WhatsApp depuis d'autres apps. La régulation européenne m'ouvre de nouvelles possibilités.",
-      "sources": [
-        {
-          "name": "Siècle Digital",
-          "url": "https://siecledigital.fr/2026/12/07/whatsapp-ouvre-un-peu-plus-son-ecosysteme-a-la-concurrence-sous-la-pression-de-la-reglementation-europeenne/"
-        }
-      ]
-    },
-    {
-      "title": "Un premier serveur IA souverain européen voit le jour",
-      "why_it_matters": "Les Français SiPearl et Axelera s'allient pour créer un serveur IA made in Europe. Je retiens que l'on peut enfin héberger mes données chez nous.",
-      "sources": [
-        {
-          "name": "IT for Business",
-          "url": "https://www.itforbusiness.fr/sipearl-axelera-ai-serveur-ia-europeen-110831"
-        }
-      ]
-    },
-    {
-      "title": "La trésorerie des entreprises s'accélère grâce à l'IA",
-      "why_it_matters": "Cash forecasting et détection de fraude automatisés : l'IA rentre enfin dans la gestion financière concrète de mon entreprise.",
+      "title": "L'UE impose de nouvelles règles à AWS et Azure",
+      "why_it_matters": "Je retiens que Bruxelles force les géants du cloud à faciliter le changement de fournisseur. Pour nous, ça veut dire plus de liberté et moins de verrouillage.",
       "sources": [
         {
           "name": "Journal du Net",
-          "url": "https://www.journaldunet.com/fintech/1547863-alex/"
+          "url": "https://www.journaldunet.com/cloud/1560001-l-ue-impose-des-obligations-renforcees-a-amazon-web-services-et-microsoft-azure/"
+        },
+        {
+          "name": "Tech&Co",
+          "url": "https://www.bfmtv.com/tech/innovation/les-activites-cloud-d-amazon-et-de-microsoft-dans-la-ligne-de-mire-de-la-commission-europeenne-et-du-dma-les-deux-geants-ont-six-mois-pour-se-mettre-en-conformite-avec-les-obligations-applicables_AD-202612080579.html"
+        },
+        {
+          "name": "Silicon.fr",
+          "url": "https://www.silicon.fr/cloud-1370/cloud-lue-soumet-aws-et-azure-au-dma-230963"
+        }
+      ]
+    },
+    {
+      "title": "La France relance le nucléaire pour alimenter l'IA",
+      "why_it_matters": "Je note que Macron annonce 8 réacteurs EPR2. Pour les entrepreneurs, une énergie stable et française est une assurance sur le long terme.",
+      "sources": [
+        {
+          "name": "Presse-citron",
+          "url": "https://www.presse-citron.net/emmanuel-macron-annonce-la-construction-de-8-nouveaux-reacteurs-nucleaires-en-france-voici-les-sites-retenus/"
+        },
+        {
+          "name": "Next",
+          "url": "https://next.ink/272948/le-gouvernement-officialise-huit-nouveaux-reacteurs-nucleaires-epr2-et-quatre-sites/"
+        },
+        {
+          "name": "Numerama",
+          "url": "https://www.numerama.com/sciences/2395725-jusqua-20-reacteurs-epr2-emmanuel-macron-actionne-deja-une-3e-phase-de-nuclearisation-de-la-france.html"
+        }
+      ]
+    },
+    {
+      "title": "Meta attaque la start-up française Twin sur WhatsApp",
+      "why_it_matters": "Je retiens que Meta bloque une start-up française sur WhatsApp. Ça montre le risque de construire son business sur les plateformes des géants.",
+      "sources": [
+        {
+          "name": "La Tribune",
+          "url": "https://www.latribune.fr/article/tech/1503336090072914/pourquoi-meta-s-en-prend-a-la-start-up-parisienne-twin-apres-le-lancement-de-muse"
+        },
+        {
+          "name": "Maddyness",
+          "url": "https://www.maddyness.com/2026/12/08/hugo-mercier-co-fondateur-de-lagent-ia-twin-engage-dans-un-bras-de-fer-avec-meta-on-va-gagner/"
+        }
+      ]
+    },
+    {
+      "title": "Les agents IA de prospection : la précision prime",
+      "why_it_matters": "Je note qu'un email IA mal ciblé coûte plus cher qu'il ne rapporte. Mieux vaut un message juste que mille messages envoyés en masse.",
+      "sources": [
+        {
+          "name": "Journal du Net",
+          "url": "https://www.journaldunet.com/management/commercial/1559971-agent-ia-de-prospection-la-precision-bat-le-volume/"
+        }
+      ]
+    },
+    {
+      "title": "La CNIL publie un outil pour sécuriser les modèles IA",
+      "why_it_matters": "Je retiens que PANAME aide à tester les fuites de données personnelles. Utile si on veut sortir un modèle sans prendre une amende RGPD.",
+      "sources": [
+        {
+          "name": "Silicon.fr",
+          "url": "https://www.silicon.fr/data-ia-1372/fuites-de-donnees-des-ia-la-cnil-et-l-anssi-publient-paname-230970"
         }
       ]
     }
