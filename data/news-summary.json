@@ -1,74 +1,62 @@
 {
-  "generated_at": "2026-12-08T16:11:12.586Z",
-  "day_label": "Mardi 8 décembre",
+  "generated_at": "2026-12-09T18:40:54.095Z",
+  "day_label": "Mercredi 9 décembre",
   "items": [
     {
-      "title": "L'UE impose de nouvelles règles à AWS et Azure",
-      "why_it_matters": "Je retiens que Bruxelles force les géants du cloud à faciliter le changement de fournisseur. Pour nous, ça veut dire plus de liberté et moins de verrouillage.",
+      "title": "Budget 2027 : LMNP, plus-values, ce que le Sénat change",
+      "why_it_matters": "Je retiens que le Sénat a voté des changements sur les plus-values et le LMNP. Si vous investissez dans la pierre, vos calculs changent.",
+      "sources": [
+        {
+          "name": "Capital",
+          "url": "https://www.capital.fr/immobilier/budget-2027-lmnp-jeanbrun-plus-values-immobilieres-ce-que-le-vote-final-du-senat-laisse-en-suspens-1532549"
+        }
+      ]
+    },
+    {
+      "title": "MaPrimeRénov' : fini les petits travaux financés",
+      "why_it_matters": "Je note que l'aide ne finance plus que les rénovations globales. Si vous êtes dans le bâtiment, le marché des petits gestes s'effondre.",
+      "sources": [
+        {
+          "name": "Capital",
+          "url": "https://www.capital.fr/immobilier/maprimerenov-la-pompe-a-chaleur-seule-n-est-plus-financee-annonce-vincent-jeanbrun-1532547"
+        },
+        {
+          "name": "Le Monde Économie",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/09/maprimerenov-n-aidera-plus-les-petits-travaux-d-economie-d-energie-annonce-le-ministre-du-logement_6819827_3224.html"
+        },
+        {
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/conjoncture/logement-maprimerenov-ne-financera-plus-les-petits-travaux-d-economie-d-energie-annonce-le-ministre-du-logement-20261209"
+        }
+      ]
+    },
+    {
+      "title": "Croissance 2026-2027 : le gouvernement rabote ses prévisions",
+      "why_it_matters": "Je retiens que l'exécutif voit la croissance plus faible mais maintient les économies. Moins de commandes, pas d'allègement fiscal.",
       "sources": [
         {
           "name": "Journal du Net",
-          "url": "https://www.journaldunet.com/cloud/1560001-l-ue-impose-des-obligations-renforcees-a-amazon-web-services-et-microsoft-azure/"
-        },
-        {
-          "name": "Tech&Co",
-          "url": "https://www.bfmtv.com/tech/innovation/les-activites-cloud-d-amazon-et-de-microsoft-dans-la-ligne-de-mire-de-la-commission-europeenne-et-du-dma-les-deux-geants-ont-six-mois-pour-se-mettre-en-conformite-avec-les-obligations-applicables_AD-202612080579.html"
-        },
-        {
-          "name": "Silicon.fr",
-          "url": "https://www.silicon.fr/cloud-1370/cloud-lue-soumet-aws-et-azure-au-dma-230963"
+          "url": "https://www.journaldunet.com/business/action-publique/1560061-le-gouvernement-abaisse-ses-previsions-de-croissance-pour-2026-et-2027/"
         }
       ]
     },
     {
-      "title": "La France relance le nucléaire pour alimenter l'IA",
-      "why_it_matters": "Je note que Macron annonce 8 réacteurs EPR2. Pour les entrepreneurs, une énergie stable et française est une assurance sur le long terme.",
-      "sources": [
-        {
-          "name": "Presse-citron",
-          "url": "https://www.presse-citron.net/emmanuel-macron-annonce-la-construction-de-8-nouveaux-reacteurs-nucleaires-en-france-voici-les-sites-retenus/"
-        },
-        {
-          "name": "Next",
-          "url": "https://next.ink/272948/le-gouvernement-officialise-huit-nouveaux-reacteurs-nucleaires-epr2-et-quatre-sites/"
-        },
-        {
-          "name": "Numerama",
-          "url": "https://www.numerama.com/sciences/2395725-jusqua-20-reacteurs-epr2-emmanuel-macron-actionne-deja-une-3e-phase-de-nuclearisation-de-la-france.html"
-        }
-      ]
-    },
-    {
-      "title": "Meta attaque la start-up française Twin sur WhatsApp",
-      "why_it_matters": "Je retiens que Meta bloque une start-up française sur WhatsApp. Ça montre le risque de construire son business sur les plateformes des géants.",
-      "sources": [
-        {
-          "name": "La Tribune",
-          "url": "https://www.latribune.fr/article/tech/1503336090072914/pourquoi-meta-s-en-prend-a-la-start-up-parisienne-twin-apres-le-lancement-de-muse"
-        },
-        {
-          "name": "Maddyness",
-          "url": "https://www.maddyness.com/2026/12/08/hugo-mercier-co-fondateur-de-lagent-ia-twin-engage-dans-un-bras-de-fer-avec-meta-on-va-gagner/"
-        }
-      ]
-    },
-    {
-      "title": "Les agents IA de prospection : la précision prime",
-      "why_it_matters": "Je note qu'un email IA mal ciblé coûte plus cher qu'il ne rapporte. Mieux vaut un message juste que mille messages envoyés en masse.",
+      "title": "Fintechs : les TPE-PME se tournent vers une nouvelle banque",
+      "why_it_matters": "Je note que les fintechs gèrent maintenant toute la trésorerie des petites boîtes. Avec la facture électronique, c'est le moment de changer.",
       "sources": [
         {
           "name": "Journal du Net",
-          "url": "https://www.journaldunet.com/management/commercial/1559971-agent-ia-de-prospection-la-precision-bat-le-volume/"
+          "url": "https://www.journaldunet.com/fintech/1560013-de-l-encaissement-a-la-banque-du-quotidien-les-fintechs-redessinent-les-services-aux-tpe-pme/"
         }
       ]
     },
     {
-      "title": "La CNIL publie un outil pour sécuriser les modèles IA",
-      "why_it_matters": "Je retiens que PANAME aide à tester les fuites de données personnelles. Utile si on veut sortir un modèle sans prendre une amende RGPD.",
+      "title": "Intermarché dénonce la shrinkflation au Sénat",
+      "why_it_matters": "Je retiens que les industriels réduisent les emballages tout en augmentant les prix. Si vous vendez en grande surface, la pression monte.",
       "sources": [
         {
-          "name": "Silicon.fr",
-          "url": "https://www.silicon.fr/data-ia-1372/fuites-de-donnees-des-ia-la-cnil-et-l-anssi-publient-paname-230970"
+          "name": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/entreprises/du-metal-remplace-par-du-carton-et-40-de-hausse-de-prix-le-patron-d-intermarche-sort-une-boite-de-biscuits-bien-connue-devant-les-senateurs-pour-s-insurger-contre-les-industriels_AV-202612090744.html"
         }
       ]
     }
