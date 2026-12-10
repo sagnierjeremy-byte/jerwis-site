@@ -1,62 +1,54 @@
 {
-  "generated_at": "2026-12-09T18:40:54.095Z",
-  "day_label": "Mercredi 9 décembre",
+  "generated_at": "2026-12-10T20:32:03.836Z",
+  "day_label": "Jeudi 10 décembre",
   "items": [
     {
-      "title": "Budget 2027 : LMNP, plus-values, ce que le Sénat change",
-      "why_it_matters": "Je retiens que le Sénat a voté des changements sur les plus-values et le LMNP. Si vous investissez dans la pierre, vos calculs changent.",
-      "sources": [
-        {
-          "name": "Capital",
-          "url": "https://www.capital.fr/immobilier/budget-2027-lmnp-jeanbrun-plus-values-immobilieres-ce-que-le-vote-final-du-senat-laisse-en-suspens-1532549"
-        }
-      ]
-    },
-    {
-      "title": "MaPrimeRénov' : fini les petits travaux financés",
-      "why_it_matters": "Je note que l'aide ne finance plus que les rénovations globales. Si vous êtes dans le bâtiment, le marché des petits gestes s'effondre.",
-      "sources": [
-        {
-          "name": "Capital",
-          "url": "https://www.capital.fr/immobilier/maprimerenov-la-pompe-a-chaleur-seule-n-est-plus-financee-annonce-vincent-jeanbrun-1532547"
-        },
-        {
-          "name": "Le Monde Économie",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/09/maprimerenov-n-aidera-plus-les-petits-travaux-d-economie-d-energie-annonce-le-ministre-du-logement_6819827_3224.html"
-        },
-        {
-          "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/conjoncture/logement-maprimerenov-ne-financera-plus-les-petits-travaux-d-economie-d-energie-annonce-le-ministre-du-logement-20261209"
-        }
-      ]
-    },
-    {
-      "title": "Croissance 2026-2027 : le gouvernement rabote ses prévisions",
-      "why_it_matters": "Je retiens que l'exécutif voit la croissance plus faible mais maintient les économies. Moins de commandes, pas d'allègement fiscal.",
-      "sources": [
-        {
-          "name": "Journal du Net",
-          "url": "https://www.journaldunet.com/business/action-publique/1560061-le-gouvernement-abaisse-ses-previsions-de-croissance-pour-2026-et-2027/"
-        }
-      ]
-    },
-    {
-      "title": "Fintechs : les TPE-PME se tournent vers une nouvelle banque",
-      "why_it_matters": "Je note que les fintechs gèrent maintenant toute la trésorerie des petites boîtes. Avec la facture électronique, c'est le moment de changer.",
-      "sources": [
-        {
-          "name": "Journal du Net",
-          "url": "https://www.journaldunet.com/fintech/1560013-de-l-encaissement-a-la-banque-du-quotidien-les-fintechs-redessinent-les-services-aux-tpe-pme/"
-        }
-      ]
-    },
-    {
-      "title": "Intermarché dénonce la shrinkflation au Sénat",
-      "why_it_matters": "Je retiens que les industriels réduisent les emballages tout en augmentant les prix. Si vous vendez en grande surface, la pression monte.",
+      "title": "Transmission : le budget 2027 inquiète le patronat",
+      "why_it_matters": "Je retiens que l'article 5 du budget change les règles de l'apport-cession. Si vous prévoyez de transmettre votre entreprise, votre facture fiscale pourrait exploser.",
       "sources": [
         {
           "name": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/entreprises/du-metal-remplace-par-du-carton-et-40-de-hausse-de-prix-le-patron-d-intermarche-sort-une-boite-de-biscuits-bien-connue-devant-les-senateurs-pour-s-insurger-contre-les-industriels_AV-202612090744.html"
+          "url": "https://www.bfmtv.com/economie/entreprises/des-risques-majeurs-a-l-heure-ou-une-generation-entiere-de-dirigeants-doit-passer-la-main-le-patronat-demande-a-sebastien-lecornu-le-retrait-d-un-article-du-budget-sur-la-fiscalite-des-transmissions-d-entreprise_AD-202612100817.html"
+        }
+      ]
+    },
+    {
+      "title": "Budget 2027 : 58 milliards d'économies demandées",
+      "why_it_matters": "Je note que l'effort budgétaire passe à 58 milliards. Moins d'investissements publics et peut-être moins de soutien pour les entreprises dans les années qui viennent.",
+      "sources": [
+        {
+          "name": "France Info Éco",
+          "url": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html#xtor=RSS-3-%5Beconomie%5D"
+        }
+      ]
+    },
+    {
+      "title": "IA en PME : trois chantiers maximum, pas trente",
+      "why_it_matters": "Je retiens que les projets d'IA échouent à cause de l'humain, pas de la technique. En PME, il faut choisir trois chantiers max et que le patron les porte lui-même.",
+      "sources": [
+        {
+          "name": "Journal du Net",
+          "url": "https://www.journaldunet.com/management/direction-generale/1560089-ia-en-pme-trois-chantiers-pas-trente/"
+        }
+      ]
+    },
+    {
+      "title": "Europe : fini les licenciements par algorithme seul",
+      "why_it_matters": "Je note que l'UE veut interdire les décisions de licenciement prises uniquement par IA. Si vous utilisez des outils RH automatisés, il vous faudra un contrôle humain.",
+      "sources": [
+        {
+          "name": "Presse-citron",
+          "url": "https://www.presse-citron.net/si-vous-avez-peur-detre-licencie-par-un-algorithme-cette-nouvelle-loi-europeenne-devrait-vous-rassurer/"
+        }
+      ]
+    },
+    {
+      "title": "Cotisations : le patron de Carrefour veut alléger la paie",
+      "why_it_matters": "Je retiens que verser 100 à un salarié ne lui en laisse que 50. Le débat sur la baisse des cotisations salariales est relancé, ce qui changerait vos coûts de main-d'œuvre.",
+      "sources": [
+        {
+          "name": "Capital",
+          "url": "https://www.capital.fr/economie-politique/quand-je-verse-100-il-recoit-50-le-patron-de-carrefour-plaide-pour-la-baisse-des-cotisations-salariales-1532574"
         }
       ]
     }
