@@ -1,54 +1,58 @@
 {
-  "generated_at": "2026-12-10T20:32:03.836Z",
-  "day_label": "Jeudi 10 décembre",
+  "generated_at": "2026-12-11T21:41:06.237Z",
+  "day_label": "Vendredi 11 décembre",
   "items": [
     {
-      "title": "Transmission : le budget 2027 inquiète le patronat",
-      "why_it_matters": "Je retiens que l'article 5 du budget change les règles de l'apport-cession. Si vous prévoyez de transmettre votre entreprise, votre facture fiscale pourrait exploser.",
+      "title": "Budget 2027 : les grandes entreprises vont payer plus",
+      "why_it_matters": "Je note que les grandes entreprises paieront une contribution exceptionnelle plus lourde. Je vérifie si mes seuils de taille sont concernés.",
       "sources": [
         {
-          "name": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/entreprises/des-risques-majeurs-a-l-heure-ou-une-generation-entiere-de-dirigeants-doit-passer-la-main-le-patronat-demande-a-sebastien-lecornu-le-retrait-d-un-article-du-budget-sur-la-fiscalite-des-transmissions-d-entreprise_AD-202612100817.html"
+          "name": "La Tribune",
+          "url": "https://www.latribune.fr/article/economie/61154684691349/budget-2027-les-grandes-entreprises-mises-a-contribution-pour-reduire-le-deficit"
         }
       ]
     },
     {
-      "title": "Budget 2027 : 58 milliards d'économies demandées",
-      "why_it_matters": "Je note que l'effort budgétaire passe à 58 milliards. Moins d'investissements publics et peut-être moins de soutien pour les entreprises dans les années qui viennent.",
+      "title": "Bercy prévoit moins de croissance et des taux hauts",
+      "why_it_matters": "Je retiens que Bercy table sur 0,5% de croissance et des prix de l'énergie élevés. J'adapte mon business plan et ma trésorerie.",
       "sources": [
         {
-          "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html#xtor=RSS-3-%5Beconomie%5D"
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/conjoncture/inflation-taux-d-interet-prix-de-l-energie-bercy-etaye-ses-nouvelles-previsions-pour-l-annee-2027-20261211"
         }
       ]
     },
     {
-      "title": "IA en PME : trois chantiers maximum, pas trente",
-      "why_it_matters": "Je retiens que les projets d'IA échouent à cause de l'humain, pas de la technique. En PME, il faut choisir trois chantiers max et que le patron les porte lui-même.",
-      "sources": [
-        {
-          "name": "Journal du Net",
-          "url": "https://www.journaldunet.com/management/direction-generale/1560089-ia-en-pme-trois-chantiers-pas-trente/"
-        }
-      ]
-    },
-    {
-      "title": "Europe : fini les licenciements par algorithme seul",
-      "why_it_matters": "Je note que l'UE veut interdire les décisions de licenciement prises uniquement par IA. Si vous utilisez des outils RH automatisés, il vous faudra un contrôle humain.",
-      "sources": [
-        {
-          "name": "Presse-citron",
-          "url": "https://www.presse-citron.net/si-vous-avez-peur-detre-licencie-par-un-algorithme-cette-nouvelle-loi-europeenne-devrait-vous-rassurer/"
-        }
-      ]
-    },
-    {
-      "title": "Cotisations : le patron de Carrefour veut alléger la paie",
-      "why_it_matters": "Je retiens que verser 100 à un salarié ne lui en laisse que 50. Le débat sur la baisse des cotisations salariales est relancé, ce qui changerait vos coûts de main-d'œuvre.",
+      "title": "Assurance-vie : 152 500 € transmis sans impôt sauvés",
+      "why_it_matters": "Je retiens que les 152 500 euros transmis par assurance-vie restent sans impôt. Ça protège mon patrimoine familial.",
       "sources": [
         {
           "name": "Capital",
-          "url": "https://www.capital.fr/economie-politique/quand-je-verse-100-il-recoit-50-le-patron-de-carrefour-plaide-pour-la-baisse-des-cotisations-salariales-1532574"
+          "url": "https://www.capital.fr/votre-argent/assurance-vie-les-152-500-euros-transmis-sans-impot-finalement-sauves-le-gouvernement-enterre-le-rabot-du-senat-1532608"
+        },
+        {
+          "name": "Capital",
+          "url": "https://www.capital.fr/votre-argent/assurance-vie-le-rapporteur-du-budget-veut-sauver-les-152-500-euros-transmis-sans-impot-rabotes-par-le-senat-1532604"
+        }
+      ]
+    },
+    {
+      "title": "Budget 2027 : le PTZ et la location meublée conservés",
+      "why_it_matters": "Je note que le gouvernement garde le prêt à taux zéro et le statut de loueur meublé. Mes projets immobiliers ne sont pas menacés.",
+      "sources": [
+        {
+          "name": "Capital",
+          "url": "https://www.capital.fr/immobilier/lmnp-jeanbrun-ptz-ce-que-le-gouvernement-retient-dans-le-budget-2027-apres-le-493-1532600"
+        }
+      ]
+    },
+    {
+      "title": "L'IA inonde les acheteurs : il faut viser juste",
+      "why_it_matters": "Je retiens que l'IA envoie trop de messages aux acheteurs. Je dois chercher des signaux publics pour appeler au bon moment.",
+      "sources": [
+        {
+          "name": "Journal du Net",
+          "url": "https://www.journaldunet.com/management/commercial/1560143-marre-de-prospecter-dans-le-vent-devenez-detective/"
         }
       ]
     }
