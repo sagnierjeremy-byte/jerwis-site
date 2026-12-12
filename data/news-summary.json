@@ -1,58 +1,62 @@
 {
-  "generated_at": "2026-12-11T21:41:06.237Z",
-  "day_label": "Vendredi 11 décembre",
+  "generated_at": "2026-12-12T20:22:53.791Z",
+  "day_label": "Samedi 12 décembre",
   "items": [
     {
-      "title": "Budget 2027 : les grandes entreprises vont payer plus",
-      "why_it_matters": "Je note que les grandes entreprises paieront une contribution exceptionnelle plus lourde. Je vérifie si mes seuils de taille sont concernés.",
+      "title": "Cyberattaque au Trésor via une faille Microsoft",
+      "why_it_matters": "Je retiens que même Bercy se fait pirater. Ça prouve qu'aucune entreprise n'est à l'abri et qu'il faut mettre à jour ses logiciels sans délai.",
       "sources": [
         {
-          "name": "La Tribune",
-          "url": "https://www.latribune.fr/article/economie/61154684691349/budget-2027-les-grandes-entreprises-mises-a-contribution-pour-reduire-le-deficit"
-        }
-      ]
-    },
-    {
-      "title": "Bercy prévoit moins de croissance et des taux hauts",
-      "why_it_matters": "Je retiens que Bercy table sur 0,5% de croissance et des prix de l'énergie élevés. J'adapte mon business plan et ma trésorerie.",
-      "sources": [
-        {
-          "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/conjoncture/inflation-taux-d-interet-prix-de-l-energie-bercy-etaye-ses-nouvelles-previsions-pour-l-annee-2027-20261211"
-        }
-      ]
-    },
-    {
-      "title": "Assurance-vie : 152 500 € transmis sans impôt sauvés",
-      "why_it_matters": "Je retiens que les 152 500 euros transmis par assurance-vie restent sans impôt. Ça protège mon patrimoine familial.",
-      "sources": [
-        {
-          "name": "Capital",
-          "url": "https://www.capital.fr/votre-argent/assurance-vie-les-152-500-euros-transmis-sans-impot-finalement-sauves-le-gouvernement-enterre-le-rabot-du-senat-1532608"
+          "name": "Next",
+          "url": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/"
         },
         {
-          "name": "Capital",
-          "url": "https://www.capital.fr/votre-argent/assurance-vie-le-rapporteur-du-budget-veut-sauver-les-152-500-euros-transmis-sans-impot-rabotes-par-le-senat-1532604"
+          "name": "Le Monde Pixels",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html"
+        },
+        {
+          "name": "La Tribune",
+          "url": "https://www.latribune.fr/article/economie/12620250159842/des-cyberattaquants-visent-la-direction-generale-du-tresor-exploitant-une-faille-microsoft"
         }
       ]
     },
     {
-      "title": "Budget 2027 : le PTZ et la location meublée conservés",
-      "why_it_matters": "Je note que le gouvernement garde le prêt à taux zéro et le statut de loueur meublé. Mes projets immobiliers ne sont pas menacés.",
+      "title": "OpenAI peine à convertir l'IA en profits",
+      "why_it_matters": "Je note que le leader mondial de l'IA manque ses cibles. La croissance du marché n'est peut-être pas aussi forte qu'on le dit.",
       "sources": [
         {
-          "name": "Capital",
-          "url": "https://www.capital.fr/immobilier/lmnp-jeanbrun-ptz-ce-que-le-gouvernement-retient-dans-le-budget-2027-apres-le-493-1532600"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
         }
       ]
     },
     {
-      "title": "L'IA inonde les acheteurs : il faut viser juste",
-      "why_it_matters": "Je retiens que l'IA envoie trop de messages aux acheteurs. Je dois chercher des signaux publics pour appeler au bon moment.",
+      "title": "France Info vérifie : le Code du travail freine-t-il ?",
+      "why_it_matters": "Je retiens que l'idée reçue sur le Code du travail est examinée de près. Ça aide à y voir clair avant d'embaucher.",
       "sources": [
         {
-          "name": "Journal du Net",
-          "url": "https://www.journaldunet.com/management/commercial/1560143-marre-de-prospecter-dans-le-vent-devenez-detective/"
+          "name": "France Info Éco",
+          "url": "https://www.franceinfo.fr/vrai-ou-fake/le-code-du-travail-est-il-un-boulet-pour-les-entreprises_8326794.html#xtor=RSS-3-%5Beconomie%5D"
+        }
+      ]
+    },
+    {
+      "title": "Taxe foncière : +3 % en moyenne prévus en 2027",
+      "why_it_matters": "Je note que la taxe foncière va grimper. Il faut prévoir ce surcoût si vous possédez des locaux professionnels ou des bureaux.",
+      "sources": [
+        {
+          "name": "France Info Éco",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-fonciere-qui-va-payer-davantage_8326650.html#xtor=RSS-3-%5Beconomie%5D"
+        }
+      ]
+    },
+    {
+      "title": "EDF et Air Liquide testent l'IA en milieu industriel",
+      "why_it_matters": "Je retiens que l'IA arrive dans les usines françaises pour gagner en productivité sans toucher à la sécurité.",
+      "sources": [
+        {
+          "name": "La Revue du Digital",
+          "url": "https://www.larevuedudigital.com/edf-et-air-liquide-sous-pression-pour-conjuguer-performance-ia-et-surete-industrielle/"
         }
       ]
     }
