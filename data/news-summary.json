@@ -1,62 +1,54 @@
 {
-  "generated_at": "2026-12-12T20:22:53.791Z",
-  "day_label": "Samedi 12 décembre",
+  "generated_at": "2026-12-13T19:42:18.602Z",
+  "day_label": "Dimanche 13 décembre",
   "items": [
     {
-      "title": "Cyberattaque au Trésor via une faille Microsoft",
-      "why_it_matters": "Je retiens que même Bercy se fait pirater. Ça prouve qu'aucune entreprise n'est à l'abri et qu'il faut mettre à jour ses logiciels sans délai.",
+      "title": "La facture de l'IA explose pour les entreprises",
+      "why_it_matters": "Je retiens que déployer l'IA à grande échelle coûte désormais très cher. Je vérifie mes budgets avant de lancer de nouveaux projets avec cette techno.",
       "sources": [
         {
-          "name": "Next",
-          "url": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/"
-        },
-        {
-          "name": "Le Monde Pixels",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html"
-        },
-        {
-          "name": "La Tribune",
-          "url": "https://www.latribune.fr/article/economie/12620250159842/des-cyberattaquants-visent-la-direction-generale-du-tresor-exploitant-une-faille-microsoft"
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/c-est-la-fin-d-un-monde-ou-cette-technologie-etait-subventionnee-la-flambee-de-la-facture-de-l-ia-preoccupe-les-entreprises-20261213"
         }
       ]
     },
     {
-      "title": "OpenAI peine à convertir l'IA en profits",
-      "why_it_matters": "Je note que le leader mondial de l'IA manque ses cibles. La croissance du marché n'est peut-être pas aussi forte qu'on le dit.",
+      "title": "Trois ministères français piratés en une semaine",
+      "why_it_matters": "Je note que même l'État est vulnérable. Cela me rappelle de vérifier la sécurité de mes propres outils et de sensibiliser mes équipes.",
       "sources": [
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+          "name": "01net",
+          "url": "https://www.01net.com/actualites/cyberattaques-en-serie-en-france-trois-ministeres-ont-ete-pirates-en-une-semaine.html"
         }
       ]
     },
     {
-      "title": "France Info vérifie : le Code du travail freine-t-il ?",
-      "why_it_matters": "Je retiens que l'idée reçue sur le Code du travail est examinée de près. Ça aide à y voir clair avant d'embaucher.",
+      "title": "500 000 clients Ryanair victimes d'une fuite",
+      "why_it_matters": "Je retiens qu'un piratage chez un prestataire de paiement expose mes données. Je relis les contrats avec mes fournisseurs critiques.",
+      "sources": [
+        {
+          "name": "01net",
+          "url": "https://www.01net.com/actualites/fuite-chez-ryanair-les-donnees-de-500-000-voyageurs-ont-ete-volees-apres-une-cyberattaque.html"
+        }
+      ]
+    },
+    {
+      "title": "Attention aux agents IA piégés sur GitHub",
+      "why_it_matters": "Je note que des faux outils piègent les assistants IA. Si mes équipes utilisent ces outils, je prends le risque d'installer des virus.",
+      "sources": [
+        {
+          "name": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html"
+        }
+      ]
+    },
+    {
+      "title": "L'UE veut protéger ses industriels face à la Chine",
+      "why_it_matters": "Je retiens que l'Europe renforce la défense de ses marchés. Si je suis dans l'industrie, je regarde si je peux bénéficier de ce soutien.",
       "sources": [
         {
           "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/vrai-ou-fake/le-code-du-travail-est-il-un-boulet-pour-les-entreprises_8326794.html#xtor=RSS-3-%5Beconomie%5D"
-        }
-      ]
-    },
-    {
-      "title": "Taxe foncière : +3 % en moyenne prévus en 2027",
-      "why_it_matters": "Je note que la taxe foncière va grimper. Il faut prévoir ce surcoût si vous possédez des locaux professionnels ou des bureaux.",
-      "sources": [
-        {
-          "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-fonciere-qui-va-payer-davantage_8326650.html#xtor=RSS-3-%5Beconomie%5D"
-        }
-      ]
-    },
-    {
-      "title": "EDF et Air Liquide testent l'IA en milieu industriel",
-      "why_it_matters": "Je retiens que l'IA arrive dans les usines françaises pour gagner en productivité sans toucher à la sécurité.",
-      "sources": [
-        {
-          "name": "La Revue du Digital",
-          "url": "https://www.larevuedudigital.com/edf-et-air-liquide-sous-pression-pour-conjuguer-performance-ia-et-surete-industrielle/"
+          "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/le-made-in-europe-a-l-epreuve-pour-contrer-la-concurrence-des-voitures-electriques-chinoises_8282981.html#xtor=RSS-3-%5Beconomie%5D"
         }
       ]
     }
