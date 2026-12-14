@@ -1,54 +1,74 @@
 {
-  "generated_at": "2026-12-13T19:42:18.602Z",
-  "day_label": "Dimanche 13 décembre",
+  "generated_at": "2026-12-14T21:56:48.620Z",
+  "day_label": "Lundi 14 décembre",
   "items": [
     {
-      "title": "La facture de l'IA explose pour les entreprises",
-      "why_it_matters": "Je retiens que déployer l'IA à grande échelle coûte désormais très cher. Je vérifie mes budgets avant de lancer de nouveaux projets avec cette techno.",
-      "sources": [
-        {
-          "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/c-est-la-fin-d-un-monde-ou-cette-technologie-etait-subventionnee-la-flambee-de-la-facture-de-l-ia-preoccupe-les-entreprises-20261213"
-        }
-      ]
-    },
-    {
-      "title": "Trois ministères français piratés en une semaine",
-      "why_it_matters": "Je note que même l'État est vulnérable. Cela me rappelle de vérifier la sécurité de mes propres outils et de sensibiliser mes équipes.",
-      "sources": [
-        {
-          "name": "01net",
-          "url": "https://www.01net.com/actualites/cyberattaques-en-serie-en-france-trois-ministeres-ont-ete-pirates-en-une-semaine.html"
-        }
-      ]
-    },
-    {
-      "title": "500 000 clients Ryanair victimes d'une fuite",
-      "why_it_matters": "Je retiens qu'un piratage chez un prestataire de paiement expose mes données. Je relis les contrats avec mes fournisseurs critiques.",
-      "sources": [
-        {
-          "name": "01net",
-          "url": "https://www.01net.com/actualites/fuite-chez-ryanair-les-donnees-de-500-000-voyageurs-ont-ete-volees-apres-une-cyberattaque.html"
-        }
-      ]
-    },
-    {
-      "title": "Attention aux agents IA piégés sur GitHub",
-      "why_it_matters": "Je note que des faux outils piègent les assistants IA. Si mes équipes utilisent ces outils, je prends le risque d'installer des virus.",
-      "sources": [
-        {
-          "name": "Numerama",
-          "url": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html"
-        }
-      ]
-    },
-    {
-      "title": "L'UE veut protéger ses industriels face à la Chine",
-      "why_it_matters": "Je retiens que l'Europe renforce la défense de ses marchés. Si je suis dans l'industrie, je regarde si je peux bénéficier de ce soutien.",
+      "title": "Budget 2027 : les prélèvements obligatoires encore en hausse",
+      "why_it_matters": "Je retiens que la France reste championne d'Europe des prélèvements. Cela pèse sur nos marges et notre pouvoir d'investissement.",
       "sources": [
         {
           "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/le-made-in-europe-a-l-epreuve-pour-contrer-la-concurrence-des-voitures-electriques-chinoises_8282981.html#xtor=RSS-3-%5Beconomie%5D"
+          "url": "https://www.franceinfo.fr/economie/impots/comment-la-france-est-elle-devenue-la-championne-d-europe-des-prelevements-obligatoires_8329413.html#xtor=RSS-3-%5Beconomie%5D"
+        },
+        {
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/economie/budget-2027-ces-impots-qui-vont-continuer-de-grimper-l-annee-prochaine-20261214"
+        },
+        {
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/conjoncture/impots-retraites-mutuelle-donations-ce-que-le-budget-2027-pourrait-changer-concretement-pour-les-francais-des-le-1er-janvier-20261214"
+        }
+      ]
+    },
+    {
+      "title": "Vinci menace d'augmenter les péages de 30 à 60 %",
+      "why_it_matters": "Si vous avez des camions ou faites beaucoup de route, votre budget transport risque d'exploser dès 2027.",
+      "sources": [
+        {
+          "name": "France Info Éco",
+          "url": "https://www.franceinfo.fr/economie/automobile/le-prix-des-peages-en-forte-hausse-en-2027_8329290.html#xtor=RSS-3-%5Beconomie%5D"
+        },
+        {
+          "name": "France Info Éco",
+          "url": "https://www.franceinfo.fr/economie/vinci-voulait-augmenter-le-prix-des-peages-de-30-a-60_8329329.html#xtor=RSS-3-%5Beconomie%5D"
+        },
+        {
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/societes/apres-la-hausse-d-une-taxe-vinci-se-lance-dans-un-bras-de-fer-avec-l-etat-sur-les-autoroutes-20261214"
+        }
+      ]
+    },
+    {
+      "title": "Arrêt maladie : un jour de carence jamais payé",
+      "why_it_matters": "Le gouvernement veut réduire les indemnités et instaurer un jour de carence non payé. Cela change la gestion RH et le coût des absences.",
+      "sources": [
+        {
+          "name": "Capital",
+          "url": "https://www.capital.fr/votre-carriere/arret-maladie-un-jour-de-carence-jamais-paye-des-indemnites-plafonnees-ce-qui-pourrait-changer-pour-vous-1532659"
+        }
+      ]
+    },
+    {
+      "title": "Canal+ dénonce la hausse de sa TVA de 10 à 20 %",
+      "why_it_matters": "Le gouvernement force la hausse malgré le rejet du Parlement. La TVA sur la télé payante passe à 20 %. La pression fiscale s'étend encore.",
+      "sources": [
+        {
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/medias/budget-2027-canal-denonce-l-hostilite-persistante-du-gouvernement-qui-veut-relever-sa-tva-20261214"
+        },
+        {
+          "name": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/entreprises/culture-loisirs/sebastien-lecornu-a-maintenu-la-mesure-dans-le-budget-malgre-son-rejet-par-le-parlement-canal-denonce-l-hostilite-persistante-du-gouvernement-qui-veut-relever-la-tva-de-10-a-20-sur-la-television-payante_AD-202612140729.html"
+        }
+      ]
+    },
+    {
+      "title": "Nexity supprime 475 postes, la construction en crise",
+      "why_it_matters": "Le promoteur immobilier restructure massivement. Je vois là un signe que le secteur de la construction reste sous tension.",
+      "sources": [
+        {
+          "name": "France Info Éco",
+          "url": "https://www.franceinfo.fr/economie/immobilier/le-promoteur-immobilier-nexity-va-supprimer-475-postes-face-a-la-crise-de-la-construction_8329320.html#xtor=RSS-3-%5Beconomie%5D"
         }
       ]
     }
