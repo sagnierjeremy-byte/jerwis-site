@@ -1,74 +1,66 @@
 {
-  "generated_at": "2026-12-14T21:56:48.620Z",
-  "day_label": "Lundi 14 décembre",
+  "generated_at": "2026-12-16T00:54:14.664Z",
+  "day_label": "Mercredi 16 décembre",
   "items": [
     {
-      "title": "Budget 2027 : les prélèvements obligatoires encore en hausse",
-      "why_it_matters": "Je retiens que la France reste championne d'Europe des prélèvements. Cela pèse sur nos marges et notre pouvoir d'investissement.",
+      "title": "Trump refuse toute régulation mondiale de l'IA au G20",
+      "why_it_matters": "Je retiens que Trump veut imposer ses règles avec la Chine. Cela exclut l'Europe du dialogue et menace notre cadre réglementaire.",
       "sources": [
         {
-          "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/economie/impots/comment-la-france-est-elle-devenue-la-championne-d-europe-des-prelevements-obligatoires_8329413.html#xtor=RSS-3-%5Beconomie%5D"
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/au-g20-trump-rejette-categoriquement-tout-systeme-international-de-regulation-de-l-ia-20261215"
         },
         {
-          "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/economie/budget-2027-ces-impots-qui-vont-continuer-de-grimper-l-annee-prochaine-20261214"
-        },
-        {
-          "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/conjoncture/impots-retraites-mutuelle-donations-ce-que-le-budget-2027-pourrait-changer-concretement-pour-les-francais-des-le-1er-janvier-20261214"
+          "name": "Frandroid IA",
+          "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3366633_au-g20-donald-trump-refuse-toute-regulation-mondiale-de-lia-et-veut-en-ecrire-les-regles-seul-avec-la-chine"
         }
       ]
     },
     {
-      "title": "Vinci menace d'augmenter les péages de 30 à 60 %",
-      "why_it_matters": "Si vous avez des camions ou faites beaucoup de route, votre budget transport risque d'exploser dès 2027.",
+      "title": "Mistral lève 229 millions pour l'IA souveraine en France",
+      "why_it_matters": "Je note que l'État soutient un centre de calcul en Essonne. Cela renforce notre indépendance technologique face aux géants américains.",
       "sources": [
-        {
-          "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/economie/automobile/le-prix-des-peages-en-forte-hausse-en-2027_8329290.html#xtor=RSS-3-%5Beconomie%5D"
-        },
-        {
-          "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/economie/vinci-voulait-augmenter-le-prix-des-peages-de-30-a-60_8329329.html#xtor=RSS-3-%5Beconomie%5D"
-        },
-        {
-          "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/societes/apres-la-hausse-d-une-taxe-vinci-se-lance-dans-un-bras-de-fer-avec-l-etat-sur-les-autoroutes-20261214"
-        }
-      ]
-    },
-    {
-      "title": "Arrêt maladie : un jour de carence jamais payé",
-      "why_it_matters": "Le gouvernement veut réduire les indemnités et instaurer un jour de carence non payé. Cela change la gestion RH et le coût des absences.",
-      "sources": [
-        {
-          "name": "Capital",
-          "url": "https://www.capital.fr/votre-carriere/arret-maladie-un-jour-de-carence-jamais-paye-des-indemnites-plafonnees-ce-qui-pourrait-changer-pour-vous-1532659"
-        }
-      ]
-    },
-    {
-      "title": "Canal+ dénonce la hausse de sa TVA de 10 à 20 %",
-      "why_it_matters": "Le gouvernement force la hausse malgré le rejet du Parlement. La TVA sur la télé payante passe à 20 %. La pression fiscale s'étend encore.",
-      "sources": [
-        {
-          "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/medias/budget-2027-canal-denonce-l-hostilite-persistante-du-gouvernement-qui-veut-relever-sa-tva-20261214"
-        },
         {
           "name": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/entreprises/culture-loisirs/sebastien-lecornu-a-maintenu-la-mesure-dans-le-budget-malgre-son-rejet-par-le-parlement-canal-denonce-l-hostilite-persistante-du-gouvernement-qui-veut-relever-la-tva-de-10-a-20-sur-la-television-payante_AD-202612140729.html"
+          "url": "https://www.bfmtv.com/economie/entreprises/pour-renforcer-les-capacites-de-calcul-souveraines-en-europe-mistral-annonce-un-financement-de-229-millions-d-euros-grace-a-un-soutien-de-l-etat_AD-202612150822.html"
+        },
+        {
+          "name": "Maddyness",
+          "url": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/"
         }
       ]
     },
     {
-      "title": "Nexity supprime 475 postes, la construction en crise",
-      "why_it_matters": "Le promoteur immobilier restructure massivement. Je vois là un signe que le secteur de la construction reste sous tension.",
+      "title": "Meta condamné à 275 millions d'euros d'amende en France",
+      "why_it_matters": "Je retiens que Meta a bloqué la vérification de ses publicités. Pour nous, cela signifie plus de transparence et moins d'arbitraire.",
+      "sources": [
+        {
+          "name": "La Revue du Digital",
+          "url": "https://www.larevuedudigital.com/lourde-amende-contre-meta-de-275-millions-e-pour-pratiques-abusives-dans-la-publicite-en-france/"
+        }
+      ]
+    },
+    {
+      "title": "La loi cybersécurité enfin adoptée après deux ans de retard",
+      "why_it_matters": "Je note que 15 000 entreprises doivent renforcer leur sécurité. Cela crée des obligations nouvelles mais aussi un marché pour les prestataires.",
+      "sources": [
+        {
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/avec-plus-de-deux-ans-de-retard-le-parlement-adopte-enfin-le-projet-de-loi-sur-la-cybersecurite-20261215"
+        }
+      ]
+    },
+    {
+      "title": "Budget 2027 : hausses d'impôts et taxes confirmées",
+      "why_it_matters": "Je retiens que retraités, familles et entreprises vont payer plus. Il faut anticiper la trésorerie et vérifier les nouvelles règles.",
       "sources": [
         {
           "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/economie/immobilier/le-promoteur-immobilier-nexity-va-supprimer-475-postes-face-a-la-crise-de-la-construction_8329320.html#xtor=RSS-3-%5Beconomie%5D"
+          "url": "https://www.franceinfo.fr/economie/budget/budget-2027-impots-taxes-qui-va-payer-le-plus_8330844.html#xtor=RSS-3-%5Beconomie%5D"
+        },
+        {
+          "name": "Capital",
+          "url": "https://www.capital.fr/votre-argent/le-gouvernement-veut-prelever-40-sur-cet-argent-que-vous-avez-peut-etre-oublie-1532696"
         }
       ]
     }
