@@ -1,66 +1,58 @@
 {
-  "generated_at": "2026-12-16T00:54:14.664Z",
+  "generated_at": "2026-12-16T15:46:52.808Z",
   "day_label": "Mercredi 16 décembre",
   "items": [
     {
-      "title": "Trump refuse toute régulation mondiale de l'IA au G20",
-      "why_it_matters": "Je retiens que Trump veut imposer ses règles avec la Chine. Cela exclut l'Europe du dialogue et menace notre cadre réglementaire.",
+      "title": "Plaine Commune bloque les nouveaux data centers",
+      "why_it_matters": "Je retiens que la Seine-Saint-Denis interdit temporairement les data centers. L'infrastructure cloud en France risque de ralentir.",
+      "sources": [
+        {
+          "name": "Journal du Net",
+          "url": "https://www.journaldunet.com/cloud/1560547-plaine-commune-annonce-un-moratoire-sur-les-nouveaux-centres-de-donnees/"
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/16/data-centers-plaine-commune-l-intercommunalite-presidee-par-bally-bagayoko-en-seine-saint-denis-vote-un-moratoire-sur-leur-installation_6822210_3234.html"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia a perdu la moitié de sa valeur en bourse",
+      "why_it_matters": "Je note que le leader des puces IA s'effondre. C'est peut-être le signe que la bulle IA dégonfle enfin.",
       "sources": [
         {
           "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/au-g20-trump-rejette-categoriquement-tout-systeme-international-de-regulation-de-l-ia-20261215"
-        },
-        {
-          "name": "Frandroid IA",
-          "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3366633_au-g20-donald-trump-refuse-toute-regulation-mondiale-de-lia-et-veut-en-ecrire-les-regles-seul-avec-la-chine"
+          "url": "https://www.lefigaro.fr/secteur/high-tech/l-action-nvidia-a-perdu-50-de-sa-valeur-depuis-son-record-des-milliers-de-milliards-de-dollars-envoles-20261215"
         }
       ]
     },
     {
-      "title": "Mistral lève 229 millions pour l'IA souveraine en France",
-      "why_it_matters": "Je note que l'État soutient un centre de calcul en Essonne. Cela renforce notre indépendance technologique face aux géants américains.",
+      "title": "Meta ne peut plus utiliser nos données pour la pub",
+      "why_it_matters": "Je retiens que la justice européenne interdit à Meta d'exploiter nos données personnelles à des fins publicitaires.",
       "sources": [
         {
-          "name": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/entreprises/pour-renforcer-les-capacites-de-calcul-souveraines-en-europe-mistral-annonce-un-financement-de-229-millions-d-euros-grace-a-un-soutien-de-l-etat_AD-202612150822.html"
-        },
-        {
-          "name": "Maddyness",
-          "url": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/"
+          "name": "Siècle Digital",
+          "url": "https://siecledigital.fr/2026/12/16/facebook-et-instagram-ne-peuvent-pas-exploiter-librement-vos-donnees-a-des-fins-publicitaires/"
         }
       ]
     },
     {
-      "title": "Meta condamné à 275 millions d'euros d'amende en France",
-      "why_it_matters": "Je retiens que Meta a bloqué la vérification de ses publicités. Pour nous, cela signifie plus de transparence et moins d'arbitraire.",
+      "title": "Nouvelle loi cybersécurité pour les entreprises",
+      "why_it_matters": "Je note que le Sénat a voté la loi Résilience. Les obligations de sécurité informatique vont se renforcer pour certaines boîtes.",
       "sources": [
         {
-          "name": "La Revue du Digital",
-          "url": "https://www.larevuedudigital.com/lourde-amende-contre-meta-de-275-millions-e-pour-pratiques-abusives-dans-la-publicite-en-france/"
+          "name": "Siècle Digital",
+          "url": "https://siecledigital.fr/2026/12/16/une-nouvelle-loi-renforce-les-obligations-de-cybersecurite-en-france-votre-entreprise-est-elle-concernee/"
         }
       ]
     },
     {
-      "title": "La loi cybersécurité enfin adoptée après deux ans de retard",
-      "why_it_matters": "Je note que 15 000 entreprises doivent renforcer leur sécurité. Cela crée des obligations nouvelles mais aussi un marché pour les prestataires.",
+      "title": "Un modèle IA de 35 milliards tient dans 12 Go",
+      "why_it_matters": "Je note qu'on peut désormais faire tourner une grosse IA sur un PC standard. Les coûts d'accès à l'IA vont baisser.",
       "sources": [
         {
-          "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/avec-plus-de-deux-ans-de-retard-le-parlement-adopte-enfin-le-projet-de-loi-sur-la-cybersecurite-20261215"
-        }
-      ]
-    },
-    {
-      "title": "Budget 2027 : hausses d'impôts et taxes confirmées",
-      "why_it_matters": "Je retiens que retraités, familles et entreprises vont payer plus. Il faut anticiper la trésorerie et vérifier les nouvelles règles.",
-      "sources": [
-        {
-          "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/economie/budget/budget-2027-impots-taxes-qui-va-payer-le-plus_8330844.html#xtor=RSS-3-%5Beconomie%5D"
-        },
-        {
-          "name": "Capital",
-          "url": "https://www.capital.fr/votre-argent/le-gouvernement-veut-prelever-40-sur-cet-argent-que-vous-avez-peut-etre-oublie-1532696"
+          "name": "Actu IA",
+          "url": "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/"
         }
       ]
     }
