@@ -1,58 +1,62 @@
 {
-  "generated_at": "2026-12-16T15:46:52.808Z",
-  "day_label": "Mercredi 16 décembre",
+  "generated_at": "2026-12-17T11:26:55.508Z",
+  "day_label": "Jeudi 17 décembre",
   "items": [
     {
-      "title": "Plaine Commune bloque les nouveaux data centers",
-      "why_it_matters": "Je retiens que la Seine-Saint-Denis interdit temporairement les data centers. L'infrastructure cloud en France risque de ralentir.",
-      "sources": [
-        {
-          "name": "Journal du Net",
-          "url": "https://www.journaldunet.com/cloud/1560547-plaine-commune-annonce-un-moratoire-sur-les-nouveaux-centres-de-donnees/"
-        },
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/16/data-centers-plaine-commune-l-intercommunalite-presidee-par-bally-bagayoko-en-seine-saint-denis-vote-un-moratoire-sur-leur-installation_6822210_3234.html"
-        }
-      ]
-    },
-    {
-      "title": "Nvidia a perdu la moitié de sa valeur en bourse",
-      "why_it_matters": "Je note que le leader des puces IA s'effondre. C'est peut-être le signe que la bulle IA dégonfle enfin.",
+      "title": "L'UE inflige une amende record de 1,9 milliard à TikTok",
+      "why_it_matters": "La régulation serrée sur les réseaux sociaux change les règles de la publicité en ligne. Je retiens que le modèle addictif est désormais un risque juridique.",
       "sources": [
         {
           "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/l-action-nvidia-a-perdu-50-de-sa-valeur-depuis-son-record-des-milliers-de-milliards-de-dollars-envoles-20261215"
+          "url": "https://www.lefigaro.fr/economie/l-ue-condamne-tiktok-a-2-milliards-d-euros-d-amende-pour-avoir-expose-ses-utilisateurs-a-des-fonctionnalites-addictives-20261217"
+        },
+        {
+          "name": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/entreprises/une-amende-de-1-9-milliard-d-euros-l-union-europeenne-sanctionne-tres-lourdement-tik-tok-pour-atteinte-au-bien-etre-de-ses-utilisateurs_AD-202612170432.html"
+        },
+        {
+          "name": "Le Monde Pixels",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html"
         }
       ]
     },
     {
-      "title": "Meta ne peut plus utiliser nos données pour la pub",
-      "why_it_matters": "Je retiens que la justice européenne interdit à Meta d'exploiter nos données personnelles à des fins publicitaires.",
+      "title": "Le web est désormais dominé à 60% par des bots IA",
+      "why_it_matters": "Si vous comptez sur le trafic web naturel, sachez que les vrais humains sont minoritaires. Je révise ma stratégie SEO et analytics en conséquence.",
       "sources": [
         {
-          "name": "Siècle Digital",
-          "url": "https://siecledigital.fr/2026/12/16/facebook-et-instagram-ne-peuvent-pas-exploiter-librement-vos-donnees-a-des-fins-publicitaires/"
+          "name": "ZDNet France",
+          "url": "https://www.zdnet.fr/actualites/agents-ia-claude-depasse-chatgpt-dans-un-web-desormais-domine-a-60-par-les-bots-510389.htm#xtor=RSS-1"
         }
       ]
     },
     {
-      "title": "Nouvelle loi cybersécurité pour les entreprises",
-      "why_it_matters": "Je note que le Sénat a voté la loi Résilience. Les obligations de sécurité informatique vont se renforcer pour certaines boîtes.",
+      "title": "L'Europe perd 125 milliards d'euros de TVA chaque année",
+      "why_it_matters": "La complexité fiscale européenne coûte cher à tout le monde. Je me prépare à plus de contrôles et je rêve d'une simplification administrative.",
       "sources": [
         {
-          "name": "Siècle Digital",
-          "url": "https://siecledigital.fr/2026/12/16/une-nouvelle-loi-renforce-les-obligations-de-cybersecurite-en-france-votre-entreprise-est-elle-concernee/"
+          "name": "Journal du Net",
+          "url": "https://www.journaldunet.com/fintech/1560587-pourquoi-les-etats-europeens-perdent-125-milliards-d-euros-de-tva-chaque-annee/"
         }
       ]
     },
     {
-      "title": "Un modèle IA de 35 milliards tient dans 12 Go",
-      "why_it_matters": "Je note qu'on peut désormais faire tourner une grosse IA sur un PC standard. Les coûts d'accès à l'IA vont baisser.",
+      "title": "400 000 IBAN français piratés via une app bancaire",
+      "why_it_matters": "La cybersécurité des outils financiers que j'utilise n'est pas garantie. Je vérifie mes accès et je ne stocke plus les données bancaires en confiance aveugle.",
       "sources": [
         {
-          "name": "Actu IA",
-          "url": "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/"
+          "name": "01net",
+          "url": "https://www.01net.com/actualites/iban-400-000-francais-pirates-app-credit-agricole-a-ete-compromise.html"
+        }
+      ]
+    },
+    {
+      "title": "Les salariés utilisent l'IA en secret, les patrons ratent le coche",
+      "why_it_matters": "Mes équipes utilisent déjà l'IA sans me le dire pendant que je cherche des cas d'usage. Je dois formaliser l'usage plutôt que le laisser au hasard.",
+      "sources": [
+        {
+          "name": "Journal du Net",
+          "url": "https://www.journaldunet.com/intelligence-artificielle/1560595-les-usages-de-l-ia-grands-oublies-des-formations/"
         }
       ]
     }
