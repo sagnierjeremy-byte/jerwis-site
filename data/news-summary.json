@@ -1,62 +1,66 @@
 {
-  "generated_at": "2026-12-17T11:26:55.508Z",
-  "day_label": "Jeudi 17 décembre",
+  "generated_at": "2026-12-18T10:56:43.579Z",
+  "day_label": "Vendredi 18 décembre",
   "items": [
     {
-      "title": "L'UE inflige une amende record de 1,9 milliard à TikTok",
-      "why_it_matters": "La régulation serrée sur les réseaux sociaux change les règles de la publicité en ligne. Je retiens que le modèle addictif est désormais un risque juridique.",
+      "title": "La Banque de France prévoit une croissance quasi nulle en 2027",
+      "why_it_matters": "Je retiens que la France s'endort économiquement. Je révise mes prévisions de trésorerie pour les deux ans qui viennent.",
       "sources": [
         {
           "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/economie/l-ue-condamne-tiktok-a-2-milliards-d-euros-d-amende-pour-avoir-expose-ses-utilisateurs-a-des-fonctionnalites-addictives-20261217"
+          "url": "https://www.lefigaro.fr/conjoncture/la-banque-de-france-revise-sa-prevision-de-croissance-2027-fortement-a-la-baisse-20261218"
         },
         {
-          "name": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/entreprises/une-amende-de-1-9-milliard-d-euros-l-union-europeenne-sanctionne-tres-lourdement-tik-tok-pour-atteinte-au-bien-etre-de-ses-utilisateurs_AD-202612170432.html"
-        },
-        {
-          "name": "Le Monde Pixels",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html"
+          "name": "France Info Éco",
+          "url": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/la-dette-publique-a-atteint-a-119-6-du-pib-a-la-fin-du-troisieme-trimestre-un-nouveau-record_8334813.html#xtor=RSS-3-%5Beconomie%5D"
         }
       ]
     },
     {
-      "title": "Le web est désormais dominé à 60% par des bots IA",
-      "why_it_matters": "Si vous comptez sur le trafic web naturel, sachez que les vrais humains sont minoritaires. Je révise ma stratégie SEO et analytics en conséquence.",
+      "title": "Budget 2027 : hausse d'impôts pour tous les revenus",
+      "why_it_matters": "Je retiens que le gouvernement assume une augmentation générale. Je recalcule mon pouvoir d'achat et celui de mes salariés.",
+      "sources": [
+        {
+          "name": "Capital",
+          "url": "https://www.capital.fr/economie-politique/une-augmentation-d-impots-pour-tout-le-monde-clement-beaune-assume-le-budget-2027-retraites-compris-1532768"
+        },
+        {
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/conjoncture/en-direct-budget-2027-sebastien-lecornu-article-49-3-impots-mesures-retraites-contrats-indemnites-rupture-20261218"
+        }
+      ]
+    },
+    {
+      "title": "Pénurie de mémoire pour l'IA jusqu'en 2028",
+      "why_it_matters": "Je retiens que les puces mémoire pour l'intelligence artificielle manqueront longtemps. Le cloud et le matériel vont coûter plus cher.",
       "sources": [
         {
           "name": "ZDNet France",
-          "url": "https://www.zdnet.fr/actualites/agents-ia-claude-depasse-chatgpt-dans-un-web-desormais-domine-a-60-par-les-bots-510389.htm#xtor=RSS-1"
+          "url": "https://www.zdnet.fr/actualites/la-penurie-de-memoire-vive-et-de-ssd-pourrait-durer-jusquen-2028-previent-micron-510490.htm#xtor=RSS-1"
+        },
+        {
+          "name": "Tech&Co",
+          "url": "https://www.bfmtv.com/tech/smartphone/une-chance-sur-20-que-votre-nouveau-smartphone-soit-equipe-de-memoire-recyclee-en-2027-les-composants-de-seconde-main-une-solution-a-la-crise-de-la-memoire-pour-certains-fabricants_AV-202612180366.html"
         }
       ]
     },
     {
-      "title": "L'Europe perd 125 milliards d'euros de TVA chaque année",
-      "why_it_matters": "La complexité fiscale européenne coûte cher à tout le monde. Je me prépare à plus de contrôles et je rêve d'une simplification administrative.",
+      "title": "L'IA santé devra prouver son efficacité en France",
+      "why_it_matters": "Je retiens que neuf professeurs exigent des preuves avant la mise sur le marché. La régulation se resserre sur ce secteur.",
       "sources": [
         {
-          "name": "Journal du Net",
-          "url": "https://www.journaldunet.com/fintech/1560587-pourquoi-les-etats-europeens-perdent-125-milliards-d-euros-de-tva-chaque-annee/"
+          "name": "Le Monde Pixels",
+          "url": "https://www.lemonde.fr/sciences/article/2026/12/18/les-exigences-de-preuve-s-appliquent-a-tous-les-produits-de-sante-et-il-n-y-a-aucune-raison-d-en-dispenser-l-ia-et-les-outils-numeriques-destines-aux-soins_6822808_1650684.html"
         }
       ]
     },
     {
-      "title": "400 000 IBAN français piratés via une app bancaire",
-      "why_it_matters": "La cybersécurité des outils financiers que j'utilise n'est pas garantie. Je vérifie mes accès et je ne stocke plus les données bancaires en confiance aveugle.",
+      "title": "Un faux recruteur LinkedIn a piraté 1Password",
+      "why_it_matters": "Je retiens que les hackers utilisent de faux profils de recruteurs pour infiltrer les entreprises. Je sensibilise mes équipes.",
       "sources": [
         {
-          "name": "01net",
-          "url": "https://www.01net.com/actualites/iban-400-000-francais-pirates-app-credit-agricole-a-ete-compromise.html"
-        }
-      ]
-    },
-    {
-      "title": "Les salariés utilisent l'IA en secret, les patrons ratent le coche",
-      "why_it_matters": "Mes équipes utilisent déjà l'IA sans me le dire pendant que je cherche des cas d'usage. Je dois formaliser l'usage plutôt que le laisser au hasard.",
-      "sources": [
-        {
-          "name": "Journal du Net",
-          "url": "https://www.journaldunet.com/intelligence-artificielle/1560595-les-usages-de-l-ia-grands-oublies-des-formations/"
+          "name": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2403989-chronique-dune-cyberattaque-presque-parfaite-1password-raconte-comment-un-faux-recruteur-linkedin-a-permis-a-des-hackers-dinfiltrer-ses-serveurs.html"
         }
       ]
     }
