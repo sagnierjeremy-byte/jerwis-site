@@ -1,70 +1,54 @@
 {
-  "generated_at": "2026-12-19T10:27:50.444Z",
-  "day_label": "Samedi 19 décembre",
+  "generated_at": "2026-12-20T10:33:24.247Z",
+  "day_label": "Dimanche 20 décembre",
   "items": [
     {
-      "title": "Budget 2027 adopté : ce qui change pour les entreprises",
-      "why_it_matters": "Je retiens que la fiscalité des très grandes entreprises et des concessionnaires augmente, mais que les patrons et l'agroalimentaire ont obtenu des assouplissements.",
+      "title": "L'open source, seule chance européenne face aux USA sur l'IA",
+      "why_it_matters": "Je retiens que sans modèles ouverts, l'Europe reste dépendante des géants américains. C'est un enjeu de souveraineté pour toutes les entreprises qui utilisent l'IA.",
+      "sources": [
+        {
+          "name": "Frandroid IA",
+          "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3372323_sans-lopen-source-personne-ne-peut-rivaliser-avec-les-etats-unis-dans-lia"
+        }
+      ]
+    },
+    {
+      "title": "Le BHV Paris menacé de liquidation judiciaire",
+      "why_it_matters": "Je note qu'un symbole du commerce parisien s'effondre. Cela confirme la crise du centre-ville et du pouvoir d'achat. J'y vois un signal d'alerte fort pour le retail.",
       "sources": [
         {
           "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/economie/budget/ce-qui-change-pour-les-entreprises-dans-le-budget-2027_8335800.html#xtor=RSS-3-%5Beconomie%5D"
-        },
+          "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/bhv-le-grand-magasin-historique-baisse-le-rideau_8337267.html#xtor=RSS-3-%5Beconomie%5D"
+        }
+      ]
+    },
+    {
+      "title": "Piratage d'Arkéa : le préjudice grimpe à 220 millions",
+      "why_it_matters": "Je retiens que la cyberattaque contre Arkéa coûte le double de l'estimation initiale. Cela me rappelle que la cybersécurité n'est pas une option, même pour les PME.",
+      "sources": [
         {
           "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/conjoncture/un-assommoir-fiscal-le-marathon-budgetaire-se-solde-par-de-lourdes-hausses-d-impots-pour-2027-20261218"
+          "url": "https://www.lefigaro.fr/societes/un-braquage-d-un-genre-nouveau-le-prejudice-du-piratage-de-credit-mutuel-arkea-estime-a-220-millions-d-euros-plus-du-double-de-l-estimation-initiale-20261220"
         }
       ]
     },
     {
-      "title": "Rachat de SFR : Bouygues, Free et Orange signent l'accord final",
-      "why_it_matters": "Je note que le marché des télécoms français se reconfigure autour de trois opérateurs, ce qui impactera les prix pour les entreprises.",
-      "sources": [
-        {
-          "name": "Le Monde Économie",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html"
-        },
-        {
-          "name": "La Tribune",
-          "url": "https://www.latribune.fr/article/tech/telecoms/90505672495533/cession-de-sfr-les-parties-signent-un-accord-engageant"
-        },
-        {
-          "name": "Frenchweb",
-          "url": "https://www.frenchweb.fr/breaking-news/rachat-de-sfr-bouygues-telecom-free-et-orange-signent-et-prevoient-750-millions-d-euros-d-avance/e8f63f1f-0837-468e-a515-bef71f7444c1?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
-        }
-      ]
-    },
-    {
-      "title": "Défense : les transactions mondiales explosent de 86% en un an",
-      "why_it_matters": "Je retiens que Thales et Safran participent à un marché record de 74 milliards de dollars, avec des opportunités pour la filière française.",
-      "sources": [
-        {
-          "name": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/entreprises/defense/les-mastodontes-francais-thales-et-safran-y-ont-contribue-pourquoi-les-transactions-mondiales-dans-le-secteur-de-la-defense-ont-explose-de-86-en-un-an-jusqu-a-atteindre-un-niveau-record-en-2026_AV-202612190173.html"
-        },
-        {
-          "name": "Le Monde Économie",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html"
-        }
-      ]
-    },
-    {
-      "title": "Une vidéo IA de 30 secondes = 120 kg de CO2",
-      "why_it_matters": "Je note que l'IA générative a un coût écologique massif, un vrai sujet pour la réputation et la stratégie marketing des entreprises.",
-      "sources": [
-        {
-          "name": "Presse-citron",
-          "url": "https://www.presse-citron.net/120-kg-de-co2-pour-une-video-de-30-secondes-la-face-cachee-des-publicites-generees-par-ia/"
-        }
-      ]
-    },
-    {
-      "title": "Un tiers des salariés ont perdu du pouvoir d'achat depuis 2021",
-      "why_it_matters": "Je retiens qu'un salarié sur trois gagne moins qu'en 2021 en tenant compte de l'inflation, ce qui change la donne pour les recrutements et les augmentations.",
+      "title": "L'État pourrait geler des crédits dès début 2027",
+      "why_it_matters": "J'entends que le gouvernement se prépare à de nouvelles restrictions budgétaires. Cela peut freiner les aides et les marchés publics. Je garde cela en tête pour mes prévisions.",
       "sources": [
         {
           "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/un-tiers-des-salaries-37-ont-un-salaire-net-inferieur-a-celui-qu-ils-avaient-en-2021-quand-on-prend-on-compte-l-inflation_8315610.html#xtor=RSS-3-%5Beconomie%5D"
+          "url": "https://www.franceinfo.fr/economie/budget/le-gouvernement-pourrait-geler-de-nouveaux-credits-debut-2027-si-la-situation-economique-se-degrade-affirme-le-ministre-des-comptes-publics_8337216.html#xtor=RSS-3-%5Beconomie%5D"
+        }
+      ]
+    },
+    {
+      "title": "Immobilier : PTZ, LMNP et rénovation changent en 2027",
+      "why_it_matters": "Je note que le budget 2027 modifie la fiscalité immobilière et l'accès au PTZ. Cela change la donne si vous avez un local ou investissez dans la pierre.",
+      "sources": [
+        {
+          "name": "Capital",
+          "url": "https://www.capital.fr/immobilier/ptz-lmnp-maprimerenov-tout-ce-qui-change-dans-l-immobilier-en-2027-1532785"
         }
       ]
     }
