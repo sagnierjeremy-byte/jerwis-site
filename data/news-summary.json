@@ -1,54 +1,78 @@
 {
-  "generated_at": "2026-12-20T10:33:24.247Z",
-  "day_label": "Dimanche 20 décembre",
+  "generated_at": "2026-12-21T12:33:26.081Z",
+  "day_label": "Lundi 21 décembre",
   "items": [
     {
-      "title": "L'open source, seule chance européenne face aux USA sur l'IA",
-      "why_it_matters": "Je retiens que sans modèles ouverts, l'Europe reste dépendante des géants américains. C'est un enjeu de souveraineté pour toutes les entreprises qui utilisent l'IA.",
+      "title": "Rachat de SFR validé à 20 milliards par Orange, Free et Bouygues",
+      "why_it_matters": "Je retiens que le marché telecom français change de visage. Pour mon entreprise, les prix et la qualité de la connexion vont bouger.",
       "sources": [
         {
-          "name": "Frandroid IA",
-          "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3372323_sans-lopen-source-personne-ne-peut-rivaliser-avec-les-etats-unis-dans-lia"
+          "name": "ZDNet France",
+          "url": "https://www.zdnet.fr/actualites/rachat-de-sfr-bouygues-telecom-free-et-orange-signent-un-accord-a-2035-milliards-deuros-510593.htm#xtor=RSS-1"
+        },
+        {
+          "name": "01net",
+          "url": "https://www.01net.com/actualites/rachat-de-sfr-une-etape-importante-vient-detre-franchie-voici-ce-qui-attend-les-clients.html"
         }
       ]
     },
     {
-      "title": "Le BHV Paris menacé de liquidation judiciaire",
-      "why_it_matters": "Je note qu'un symbole du commerce parisien s'effondre. Cela confirme la crise du centre-ville et du pouvoir d'achat. J'y vois un signal d'alerte fort pour le retail.",
-      "sources": [
-        {
-          "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/bhv-le-grand-magasin-historique-baisse-le-rideau_8337267.html#xtor=RSS-3-%5Beconomie%5D"
-        }
-      ]
-    },
-    {
-      "title": "Piratage d'Arkéa : le préjudice grimpe à 220 millions",
-      "why_it_matters": "Je retiens que la cyberattaque contre Arkéa coûte le double de l'estimation initiale. Cela me rappelle que la cybersécurité n'est pas une option, même pour les PME.",
+      "title": "Cyberattaques : Arkéa, Eurostar et le secteur financier en alerte",
+      "why_it_matters": "Je note que le risque cyber explose. Même les grandes banques et Eurostar se font pirater. Je vérifie ma propre sécurité.",
       "sources": [
         {
           "name": "Le Figaro Économie",
           "url": "https://www.lefigaro.fr/societes/un-braquage-d-un-genre-nouveau-le-prejudice-du-piratage-de-credit-mutuel-arkea-estime-a-220-millions-d-euros-plus-du-double-de-l-estimation-initiale-20261220"
-        }
-      ]
-    },
-    {
-      "title": "L'État pourrait geler des crédits dès début 2027",
-      "why_it_matters": "J'entends que le gouvernement se prépare à de nouvelles restrictions budgétaires. Cela peut freiner les aides et les marchés publics. Je garde cela en tête pour mes prévisions.",
-      "sources": [
+        },
+        {
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/conjoncture/le-secteur-financier-plus-que-jamais-expose-au-risque-de-cyberattaques-alertent-bercy-et-la-banque-de-france-20261221"
+        },
         {
           "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/economie/budget/le-gouvernement-pourrait-geler-de-nouveaux-credits-debut-2027-si-la-situation-economique-se-degrade-affirme-le-ministre-des-comptes-publics_8337216.html#xtor=RSS-3-%5Beconomie%5D"
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-compagnie-ferroviaire-eurostar-a-ete-ciblee-par-une-cyberattaque-via-l-application-d-un-fournisseurs_8338371.html#xtor=RSS-3-%5Beconomie%5D"
         }
       ]
     },
     {
-      "title": "Immobilier : PTZ, LMNP et rénovation changent en 2027",
-      "why_it_matters": "Je note que le budget 2027 modifie la fiscalité immobilière et l'accès au PTZ. Cela change la donne si vous avez un local ou investissez dans la pierre.",
+      "title": "ChatGPT lance les fiches entreprise pour contrôler son image",
+      "why_it_matters": "Je retiens que mes clients peuvent voir ma fiche dans ChatGPT. C'est un nouveau canal de visibilité à surveiller.",
+      "sources": [
+        {
+          "name": "Journal du Net",
+          "url": "https://www.journaldunet.com/seo/1560645-chatgpt-a-sa-fiche-d-entreprise-ce-que-business-hub-change-vraiment/"
+        }
+      ]
+    },
+    {
+      "title": "La guerre des agents IA est lancée entre Google, OpenAI et Apple",
+      "why_it_matters": "Je note que les agents qui agissent seuls arrivent vite. Cela va changer l'automatisation en entreprise dès 2027.",
+      "sources": [
+        {
+          "name": "01net",
+          "url": "https://www.01net.com/actualites/apple-veut-enfin-des-agents-ia-pour-siri-mais-meta-et-openai-ont-deja-une-longueur-davance.html"
+        },
+        {
+          "name": "Numerama",
+          "url": "https://www.numerama.com/tech/2405257-nous-developpons-la-prochaine-generation-dagents-apple-a-compris-que-siri-devait-sinspirer-de-muse-et-dots-mais-est-tres-en-retard.html"
+        },
+        {
+          "name": "ZDNet France",
+          "url": "https://www.zdnet.fr/actualites/quand-lia-fait-travailler-dautres-ia-la-guerre-des-agents-est-declaree-entre-google-openai-et-anthropic-510628.htm#xtor=RSS-1"
+        }
+      ]
+    },
+    {
+      "title": "Budget 2027 : hausse des charges et coupes dans les transports",
+      "why_it_matters": "Je retiens que l'État augmente les prélèvements sur les indemnités et coupe les dotations. Mon cash flow risque d'en pâtir.",
       "sources": [
         {
           "name": "Capital",
-          "url": "https://www.capital.fr/immobilier/ptz-lmnp-maprimerenov-tout-ce-qui-change-dans-l-immobilier-en-2027-1532785"
+          "url": "https://www.capital.fr/economie-politique/arret-maladie-indemnites-de-depart-l-etat-va-leur-en-piquer-41-nicolas-dupont-aignan-charge-le-budget-2027-1532827"
+        },
+        {
+          "name": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/entreprises/transports/aujourd-hui-la-parole-de-l-etat-n-a-plus-aucune-valeur-dans-le-budget-2027-le-gouvernement-supprime-plus-de-50-millions-d-euros-de-dotations-a-trois-regions-pour-leurs-trains_AV-202612210359.html"
         }
       ]
     }
