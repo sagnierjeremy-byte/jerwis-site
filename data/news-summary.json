@@ -1,86 +1,62 @@
 {
-  "generated_at": "2026-12-22T12:24:36.133Z",
-  "day_label": "Mardi 22 décembre",
+  "generated_at": "2026-12-23T11:59:34.227Z",
+  "day_label": "Mercredi 23 décembre",
   "items": [
     {
-      "title": "Les USA restreignent les puces : l'Europe crie à la souveraineté",
-      "why_it_matters": "Je retiens que l'accès au matériel d'IA risque de se compliquer et de coûter plus cher pour les entreprises françaises.",
+      "title": "AWS contourne SecNumCloud avec Outscale",
+      "why_it_matters": "Je retiens que les géants du cloud signent des accords pour contourner les blocages français. Ça change les options d'hébergement pour les entreprises.",
       "sources": [
         {
-          "name": "Le Monde Pixels",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html"
-        },
-        {
-          "name": "Le Monde Économie",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html"
-        },
-        {
-          "name": "Tech&Co",
-          "url": "https://www.bfmtv.com/tech/intelligence-artificielle/les-agissements-des-etats-unis-sont-particulierement-reprehensibles-la-chine-critique-les-restrictions-sur-les-exportations-de-puces-votees-par-le-congres-americain-et-promet-des-contre-mesures_AD-202612220303.html"
+          "name": "ZDNet France",
+          "url": "https://www.zdnet.fr/actualites/faute-de-secnumcloud-aws-contourne-le-verrou-francais-avec-outscale-510833.htm#xtor=RSS-1"
         }
       ]
     },
     {
-      "title": "Cyberattaques en série sur les banques et les commerçants",
-      "why_it_matters": "Je note que personne n'est à l'abri. Même les grandes banques se font pirater. C'est un risque concret pour toute entreprise.",
+      "title": "L'inflation IT bouffe 40% des budgets 2027",
+      "why_it_matters": "Je note que le renchérissement des logiciels et du cloud absorbe la moitié des hausses de budget. Les entrepreneurs paieront plus pour la même chose.",
       "sources": [
         {
-          "name": "Tech&Co",
-          "url": "https://www.bfmtv.com/tech/cybersecurite/un-jour-vous-allez-ouvrir-votre-compte-bancaire-et-vous-verrez-un-debit-de-20-000-apres-les-recentes-cyberattaques-bruno-le-maire-met-en-garde-contre-des-piratages-des-comptes-bancaires-de-particuliers_AV-202612220309.html"
-        },
-        {
-          "name": "Presse-citron",
-          "url": "https://www.presse-citron.net/la-banque-en-ligne-sumeria-piratee-des-centaines-de-clients-concernes/"
-        },
-        {
-          "name": "Presse-citron",
-          "url": "https://www.presse-citron.net/piratage-confirme-sur-une-app-du-credit-agricole-les-infos-concernees-sont-les-noms-prenoms-adresses-email-iban-soldes-des-comptes-et-historiques-de-transactions/"
-        },
-        {
-          "name": "01net",
-          "url": "https://www.01net.com/actualites/fuite-de-donnees-chez-fnac-darty-un-acte-malveillant-expose-vos-informations-juste-avant-noel.html"
-        },
-        {
-          "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/vague-de-cyberattaques-cette-annee-le-pere-noel-est-devenu-une-ordure-numerique-lance-michel-edouard-leclerc-20261222"
+          "name": "IT for Business",
+          "url": "https://www.itforbusiness.fr/inflation-it-budgets-2027-dependances-dsi-111466"
         }
       ]
     },
     {
-      "title": "L'industrie auto européenne échoue à Bruxelles",
-      "why_it_matters": "Je retiens que le Made in Europe échoue et que Stellantis ferme Rennes. Les fournisseurs locaux risquent d'être pénalisés.",
+      "title": "Mistral recule sur son IA pour PC portable",
+      "why_it_matters": "Je retiens que Mistral 5 Nano n'arrive pas dans les temps annoncés. Attention aux promesses d'IA locale : la fiabilité prime sur la vitesse.",
+      "sources": [
+        {
+          "name": "Frandroid IA",
+          "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3374875_mistral-nous-avait-promis-une-ia-pour-pc-portable-pourquoi-5-nano-chamboule-les-plans"
+        },
+        {
+          "name": "Next",
+          "url": "https://next.ink/275296/mistral-5-nano-pour-coder-notre-comparatif-maison-face-a-opus-5-5-et-gpt-6-1-terra/"
+        },
+        {
+          "name": "Frandroid IA",
+          "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3374813_petit-modele-consignes-courtes-et-boucles-trois-conseils-dun-patron-de-mistral-pour-mieux-utiliser-lia"
+        }
+      ]
+    },
+    {
+      "title": "L'État subventionne l'électricité des industriels",
+      "why_it_matters": "Je note que 900 sites industriels vont payer leur électricité moins cher. Une bonne nouvelle pour les entrepreneurs qui produisent en France.",
       "sources": [
         {
           "name": "La Tribune",
-          "url": "https://www.latribune.fr/article/entreprises-finance/industrie/48420710306242/made-in-europe-automobile-pourquoi-la-france-a-rejete-laccord-cense-contrer-la-chine"
-        },
-        {
-          "name": "Presse-citron",
-          "url": "https://www.presse-citron.net/automobile-fiasco-total-a-bruxelles-sur-le-made-in-europe-et-la-fin-du-thermique-en-2035-pourquoi-les-negociations-ont-capote/"
-        },
-        {
-          "name": "Numerama",
-          "url": "https://www.numerama.com/vroom/2406297-pendant-que-le-gouvernement-se-veut-rassurant-stellantis-ferme-son-usine-de-rennes-pour-un-mois-de-plus.html"
+          "url": "https://www.latribune.fr/article/entreprises-finance/industrie/43961227567278/la-france-va-subventionner-l-achat-d-electricite-pour-900-sites-industriels"
         }
       ]
     },
     {
-      "title": "Société Générale : 18 mois pour un seul agent IA en prod",
-      "why_it_matters": "Je note que l'industrialisation de l'IA prend du temps. La promesse du tout automatique reste encore loin.",
+      "title": "ElevenLabs lance un assistant de réunion à 11 dollars",
+      "why_it_matters": "Je retiens qu'un nouvel acteur propose des comptes rendus et dictée vocale pour 11 dollars par mois. La productivité à distance se démocratise.",
       "sources": [
         {
           "name": "ZDNet France",
-          "url": "https://www.zdnet.fr/actualites/18-mois-pour-un-premier-agent-laveu-de-societe-generale-sur-la-realite-de-lindustrialisation-de-lia-510726.htm#xtor=RSS-1"
-        }
-      ]
-    },
-    {
-      "title": "Téléphonie et TV payante : les factures vont grimper en 2027",
-      "why_it_matters": "Je retiens que la taxe copie privée s'étend et que la TVA double. Mon budget télécom pro va augmenter.",
-      "sources": [
-        {
-          "name": "ZDNet France",
-          "url": "https://www.zdnet.fr/actualites/smartphones-sfr-tva-sur-canal-ce-qui-va-alourdir-votre-facture-en-2027-510739.htm#xtor=RSS-1"
+          "url": "https://www.zdnet.fr/actualites/elevenlabs-lance-elevenai-une-application-qui-transforme-vos-reunions-en-documents-et-vos-paroles-en-e-mails-510816.htm#xtor=RSS-1"
         }
       ]
     }
