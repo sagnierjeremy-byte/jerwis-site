@@ -1,62 +1,58 @@
 {
-  "generated_at": "2026-12-23T11:59:34.227Z",
-  "day_label": "Mercredi 23 décembre",
+  "generated_at": "2026-12-24T12:04:59.711Z",
+  "day_label": "Jeudi 24 décembre",
   "items": [
     {
-      "title": "AWS contourne SecNumCloud avec Outscale",
-      "why_it_matters": "Je retiens que les géants du cloud signent des accords pour contourner les blocages français. Ça change les options d'hébergement pour les entreprises.",
+      "title": "Cyberattaque Cegid : 22 000 entreprises sans paiement",
+      "why_it_matters": "Je retiens que même un simple logiciel de comptabilité peut bloquer votre trésorerie. Je vérifie mes connexions bancaires.",
       "sources": [
         {
-          "name": "ZDNet France",
-          "url": "https://www.zdnet.fr/actualites/faute-de-secnumcloud-aws-contourne-le-verrou-francais-avec-outscale-510833.htm#xtor=RSS-1"
+          "name": "01net",
+          "url": "https://www.01net.com/actualites/cyberattaque-chez-cegid-des-milliers-dentreprises-confrontees-a-des-problemes-de-paiement.html"
         }
       ]
     },
     {
-      "title": "L'inflation IT bouffe 40% des budgets 2027",
-      "why_it_matters": "Je note que le renchérissement des logiciels et du cloud absorbe la moitié des hausses de budget. Les entrepreneurs paieront plus pour la même chose.",
-      "sources": [
-        {
-          "name": "IT for Business",
-          "url": "https://www.itforbusiness.fr/inflation-it-budgets-2027-dependances-dsi-111466"
-        }
-      ]
-    },
-    {
-      "title": "Mistral recule sur son IA pour PC portable",
-      "why_it_matters": "Je retiens que Mistral 5 Nano n'arrive pas dans les temps annoncés. Attention aux promesses d'IA locale : la fiabilité prime sur la vitesse.",
-      "sources": [
-        {
-          "name": "Frandroid IA",
-          "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3374875_mistral-nous-avait-promis-une-ia-pour-pc-portable-pourquoi-5-nano-chamboule-les-plans"
-        },
-        {
-          "name": "Next",
-          "url": "https://next.ink/275296/mistral-5-nano-pour-coder-notre-comparatif-maison-face-a-opus-5-5-et-gpt-6-1-terra/"
-        },
-        {
-          "name": "Frandroid IA",
-          "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3374813_petit-modele-consignes-courtes-et-boucles-trois-conseils-dun-patron-de-mistral-pour-mieux-utiliser-lia"
-        }
-      ]
-    },
-    {
-      "title": "L'État subventionne l'électricité des industriels",
-      "why_it_matters": "Je note que 900 sites industriels vont payer leur électricité moins cher. Une bonne nouvelle pour les entrepreneurs qui produisent en France.",
+      "title": "L'épargne française fuit à cause de l'incertitude",
+      "why_it_matters": "Je note que les entreprises et les ménages font sortir leur argent. C'est un signal rouge pour qui veut investir en France.",
       "sources": [
         {
           "name": "La Tribune",
-          "url": "https://www.latribune.fr/article/entreprises-finance/industrie/43961227567278/la-france-va-subventionner-l-achat-d-electricite-pour-900-sites-industriels"
+          "url": "https://www.latribune.fr/article/idees/62837060627273/opinion-la-fuite-des-capitaux-francais-quand-lepargne-devient-vote-de-defiance"
         }
       ]
     },
     {
-      "title": "ElevenLabs lance un assistant de réunion à 11 dollars",
-      "why_it_matters": "Je retiens qu'un nouvel acteur propose des comptes rendus et dictée vocale pour 11 dollars par mois. La productivité à distance se démocratise.",
+      "title": "Identité numérique européenne : aucun pays prêt",
+      "why_it_matters": "Je retiens que le 24 décembre, aucun pays n'avait son identité numérique prête. La bureaucratie européenne patine encore.",
       "sources": [
         {
-          "name": "ZDNet France",
-          "url": "https://www.zdnet.fr/actualites/elevenlabs-lance-elevenai-une-application-qui-transforme-vos-reunions-en-documents-et-vos-paroles-en-e-mails-510816.htm#xtor=RSS-1"
+          "name": "01net",
+          "url": "https://www.01net.com/actualites/0-pays-sur-27-lidentite-numerique-europeenne-devait-arriver-aujourdhui-personne-nest-pret.html"
+        }
+      ]
+    },
+    {
+      "title": "Mistral AI mise tout sur l'ouverture contre les USA",
+      "why_it_matters": "Je note que Mistral lance un laboratoire de recherche et joue la carte des modèles ouverts. Une vraie alternative souveraine.",
+      "sources": [
+        {
+          "name": "Next",
+          "url": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs/"
+        },
+        {
+          "name": "L'Usine Digitale",
+          "url": "https://www.usine-digitale.fr/intelligence-artificielle/face-au-durcissement-des-restrictions-des-laboratoires-americains-mistral-ai-fait-de-louverture-un-argument-strategique.PCFNHYGJE5HCLOF552NXN6UKFQ.html"
+        }
+      ]
+    },
+    {
+      "title": "L'accès à l'IA devient un argument d'embauche",
+      "why_it_matters": "Je retiens que le budget outils IA pourrait bientôt compter autant que le télétravail pour attirer les talents.",
+      "sources": [
+        {
+          "name": "IT for Business",
+          "url": "https://www.itforbusiness.fr/acces-ia-argument-embauche-attractivite-111433"
         }
       ]
     }
