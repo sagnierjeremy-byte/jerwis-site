@@ -1,58 +1,74 @@
 {
-  "generated_at": "2026-12-24T12:04:59.711Z",
-  "day_label": "Jeudi 24 décembre",
+  "generated_at": "2026-12-25T11:57:00.583Z",
+  "day_label": "Vendredi 25 décembre",
   "items": [
     {
-      "title": "Cyberattaque Cegid : 22 000 entreprises sans paiement",
-      "why_it_matters": "Je retiens que même un simple logiciel de comptabilité peut bloquer votre trésorerie. Je vérifie mes connexions bancaires.",
+      "title": "Amendes.gouv à l'arrêt, la cybersécurité en péril",
+      "why_it_matters": "Je retiens que les services publics français sont vulnérables. Cela impacte la confiance numérique et oblige les entreprises à renforcer leur propre sécurité.",
       "sources": [
         {
-          "name": "01net",
-          "url": "https://www.01net.com/actualites/cyberattaque-chez-cegid-des-milliers-dentreprises-confrontees-a-des-problemes-de-paiement.html"
+          "name": "Capital",
+          "url": "https://www.capital.fr/economie-politique/vous-avez-une-amende-a-payer-le-site-officiel-est-suspendu-apres-un-soupcon-de-piratage-comment-la-regler-1532888"
+        },
+        {
+          "name": "La Tribune",
+          "url": "https://www.latribune.fr/article/tech/17598717735668/cyberattaque-le-ministere-de-linterieur-suspend-un-systeme-informatique"
+        },
+        {
+          "name": "Frenchweb",
+          "url": "https://www.frenchweb.fr/breaking-news/amendes-gouv-fr-a-l-arret-quatorze-jours-apres-l-alerte-publique-de-la-cnil-sur-la-cybersecurite-de-bercy/c8bd8a1b-391d-4791-8ee8-d885bfcbf17b?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
+        },
+        {
+          "name": "Tech&Co",
+          "url": "https://www.bfmtv.com/tech/video-les-eclaireurs-ce-que-l-on-sait-de-la-suspension-du-service-de-paiement-des-contraventions-en-ligne-l-antai-apres-une-possible-cyberattaque_VN-202612250125.html"
+        },
+        {
+          "name": "Tech&Co",
+          "url": "https://www.bfmtv.com/tech/cybersecurite/nous-sommes-a-l-approche-d-une-pandemie-bousculee-par-l-ia-affaiblie-par-une-lourde-dette-technologique-la-cybersecurite-a-bout-de-souffle_AN-202612250145.html"
         }
       ]
     },
     {
-      "title": "L'épargne française fuit à cause de l'incertitude",
-      "why_it_matters": "Je note que les entreprises et les ménages font sortir leur argent. C'est un signal rouge pour qui veut investir en France.",
+      "title": "Budget 2027 : 27 milliards d'impôts et taxes nouveaux",
+      "why_it_matters": "Je note que le budget adopté prévoit 27 milliards de prélèvements supplémentaires. Cela change la donne pour la trésorerie des entreprises françaises.",
+      "sources": [
+        {
+          "name": "Capital",
+          "url": "https://www.capital.fr/economie-politique/27-milliards-d-impots-et-taxes-en-2027-ce-budget-ne-sera-jamais-applique-predit-le-centriste-herve-marseille-1532887"
+        }
+      ]
+    },
+    {
+      "title": "Virements bancaires bloqués six jours pour les fêtes",
+      "why_it_matters": "Je retiens que les virements SEPA sont suspendus du 25 au 30 décembre. Il faut anticiper les paiements pour éviter les problèmes de trésorerie.",
+      "sources": [
+        {
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/conjoncture/les-virements-bancaires-seront-suspendus-six-jours-pendant-les-fetes-de-fin-d-annee-20261203"
+        }
+      ]
+    },
+    {
+      "title": "Trump durcit l'embargo sur les puces vers la Chine",
+      "why_it_matters": "Je note que Washington resserre les restrictions sur les semi-conducteurs d'IA. Cela risque de créer des tensions sur les prix et l'approvisionnement.",
       "sources": [
         {
           "name": "La Tribune",
-          "url": "https://www.latribune.fr/article/idees/62837060627273/opinion-la-fuite-des-capitaux-francais-quand-lepargne-devient-vote-de-defiance"
-        }
-      ]
-    },
-    {
-      "title": "Identité numérique européenne : aucun pays prêt",
-      "why_it_matters": "Je retiens que le 24 décembre, aucun pays n'avait son identité numérique prête. La bureaucratie européenne patine encore.",
-      "sources": [
-        {
-          "name": "01net",
-          "url": "https://www.01net.com/actualites/0-pays-sur-27-lidentite-numerique-europeenne-devait-arriver-aujourdhui-personne-nest-pret.html"
-        }
-      ]
-    },
-    {
-      "title": "Mistral AI mise tout sur l'ouverture contre les USA",
-      "why_it_matters": "Je note que Mistral lance un laboratoire de recherche et joue la carte des modèles ouverts. Une vraie alternative souveraine.",
-      "sources": [
-        {
-          "name": "Next",
-          "url": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs/"
+          "url": "https://www.latribune.fr/article/tech/10247559890997/semi-conducteurs-donald-trump-va-signer-un-texte-renforcant-les-restrictions-contre-la-chine"
         },
         {
-          "name": "L'Usine Digitale",
-          "url": "https://www.usine-digitale.fr/intelligence-artificielle/face-au-durcissement-des-restrictions-des-laboratoires-americains-mistral-ai-fait-de-louverture-un-argument-strategique.PCFNHYGJE5HCLOF552NXN6UKFQ.html"
+          "name": "01net",
+          "url": "https://www.01net.com/actualites/scandale-des-puces-nvidia-une-affaire-a-13-milliards-de-dollars-dans-le-viseur-de-la-justice.html"
         }
       ]
     },
     {
-      "title": "L'accès à l'IA devient un argument d'embauche",
-      "why_it_matters": "Je retiens que le budget outils IA pourrait bientôt compter autant que le télétravail pour attirer les talents.",
+      "title": "Prime d'activité et RSA moins accessibles en 2027",
+      "why_it_matters": "Je retiens que les salariés et fonctionnaires seront moins éligibles. Cela change le pouvoir d'achat et la politique de rémunération des entreprises.",
       "sources": [
         {
-          "name": "IT for Business",
-          "url": "https://www.itforbusiness.fr/acces-ia-argument-embauche-attractivite-111433"
+          "name": "Journal du Net",
+          "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560697-hf1-salaries-fonctionnaires-aides/"
         }
       ]
     }
