@@ -1,74 +1,54 @@
 {
-  "generated_at": "2026-12-25T11:57:00.583Z",
-  "day_label": "Vendredi 25 décembre",
+  "generated_at": "2026-12-26T11:25:29.437Z",
+  "day_label": "Samedi 26 décembre",
   "items": [
     {
-      "title": "Amendes.gouv à l'arrêt, la cybersécurité en péril",
-      "why_it_matters": "Je retiens que les services publics français sont vulnérables. Cela impacte la confiance numérique et oblige les entreprises à renforcer leur propre sécurité.",
+      "title": "Bercy prépare la réduction du déficit avec 4 économistes",
+      "why_it_matters": "La présidentielle 2027 approche. Je note que les futurs choix de fiscalité toucheront nos marges et notre pouvoir d'investissement.",
       "sources": [
         {
-          "name": "Capital",
-          "url": "https://www.capital.fr/economie-politique/vous-avez-une-amende-a-payer-le-site-officiel-est-suspendu-apres-un-soupcon-de-piratage-comment-la-regler-1532888"
-        },
-        {
-          "name": "La Tribune",
-          "url": "https://www.latribune.fr/article/tech/17598717735668/cyberattaque-le-ministere-de-linterieur-suspend-un-systeme-informatique"
-        },
-        {
-          "name": "Frenchweb",
-          "url": "https://www.frenchweb.fr/breaking-news/amendes-gouv-fr-a-l-arret-quatorze-jours-apres-l-alerte-publique-de-la-cnil-sur-la-cybersecurite-de-bercy/c8bd8a1b-391d-4791-8ee8-d885bfcbf17b?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
-        },
-        {
-          "name": "Tech&Co",
-          "url": "https://www.bfmtv.com/tech/video-les-eclaireurs-ce-que-l-on-sait-de-la-suspension-du-service-de-paiement-des-contraventions-en-ligne-l-antai-apres-une-possible-cyberattaque_VN-202612250125.html"
-        },
-        {
-          "name": "Tech&Co",
-          "url": "https://www.bfmtv.com/tech/cybersecurite/nous-sommes-a-l-approche-d-une-pandemie-bousculee-par-l-ia-affaiblie-par-une-lourde-dette-technologique-la-cybersecurite-a-bout-de-souffle_AN-202612250145.html"
+          "name": "Le Monde Économie",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html"
         }
       ]
     },
     {
-      "title": "Budget 2027 : 27 milliards d'impôts et taxes nouveaux",
-      "why_it_matters": "Je note que le budget adopté prévoit 27 milliards de prélèvements supplémentaires. Cela change la donne pour la trésorerie des entreprises françaises.",
+      "title": "Google change tout son modèle sous la pression de l'IA",
+      "why_it_matters": "Le leader de la recherche en ligne réinvente sa pub. Je retiens que nos façons d'être vus en ligne et nos budgets vont devoir suivre ce mouvement.",
       "sources": [
         {
-          "name": "Capital",
-          "url": "https://www.capital.fr/economie-politique/27-milliards-d-impots-et-taxes-en-2027-ce-budget-ne-sera-jamais-applique-predit-le-centriste-herve-marseille-1532887"
+          "name": "Le Monde Économie",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html"
         }
       ]
     },
     {
-      "title": "Virements bancaires bloqués six jours pour les fêtes",
-      "why_it_matters": "Je retiens que les virements SEPA sont suspendus du 25 au 30 décembre. Il faut anticiper les paiements pour éviter les problèmes de trésorerie.",
+      "title": "La Défense : les bureaux s'écroulent, ventes forcées à venir",
+      "why_it_matters": "Le télétravail a laissé des traces. Je retiens que louer ou acheter des bureaux reste un pari risqué qui peut coûter cher.",
       "sources": [
         {
-          "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/conjoncture/les-virements-bancaires-seront-suspendus-six-jours-pendant-les-fetes-de-fin-d-annee-20261203"
+          "name": "L'Express Économie",
+          "url": "https://www.lexpress.fr/economie/entreprises/on-commence-a-voir-des-ventes-forcees-les-bureaux-de-la-defense-cherchent-un-nouveau-souffle-7526EKPLQFGFZGH3C4N5DPS4VM/"
         }
       ]
     },
     {
-      "title": "Trump durcit l'embargo sur les puces vers la Chine",
-      "why_it_matters": "Je note que Washington resserre les restrictions sur les semi-conducteurs d'IA. Cela risque de créer des tensions sur les prix et l'approvisionnement.",
+      "title": "Le prix de l'essence pousse les Français à refuser des emplois",
+      "why_it_matters": "Quand le plein coûte trop cher, les salariés fuient les longs trajets. Je vois que recruter local et ajuster les salaires s'impose.",
       "sources": [
         {
-          "name": "La Tribune",
-          "url": "https://www.latribune.fr/article/tech/10247559890997/semi-conducteurs-donald-trump-va-signer-un-texte-renforcant-les-restrictions-contre-la-chine"
-        },
-        {
-          "name": "01net",
-          "url": "https://www.01net.com/actualites/scandale-des-puces-nvidia-une-affaire-a-13-milliards-de-dollars-dans-le-viseur-de-la-justice.html"
+          "name": "Le Monde Économie",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html"
         }
       ]
     },
     {
-      "title": "Prime d'activité et RSA moins accessibles en 2027",
-      "why_it_matters": "Je retiens que les salariés et fonctionnaires seront moins éligibles. Cela change le pouvoir d'achat et la politique de rémunération des entreprises.",
+      "title": "Des entreprises créent des avantages pour garder les jeunes parents",
+      "why_it_matters": "La guerre des talents passe par la qualité de vie. Je retiens que congés en plus et plannings allégés deviennent des atouts majeurs.",
       "sources": [
         {
           "name": "Journal du Net",
-          "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560697-hf1-salaries-fonctionnaires-aides/"
+          "url": "https://www.journaldunet.com/management/ressources-humaines/1560701-rv1-mesures-jeunes-parents/"
         }
       ]
     }
