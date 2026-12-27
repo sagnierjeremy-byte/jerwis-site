@@ -1,54 +1,62 @@
 {
-  "generated_at": "2026-12-26T11:25:29.437Z",
-  "day_label": "Samedi 26 décembre",
+  "generated_at": "2026-12-27T11:33:37.451Z",
+  "day_label": "Dimanche 27 décembre",
   "items": [
     {
-      "title": "Bercy prépare la réduction du déficit avec 4 économistes",
-      "why_it_matters": "La présidentielle 2027 approche. Je note que les futurs choix de fiscalité toucheront nos marges et notre pouvoir d'investissement.",
+      "title": "Le farm bill de Trump menace nos fromages AOP",
+      "why_it_matters": "Je retiens que les Américains veulent utiliser nos appellations comme brie ou camembert. Nos exportateurs vont souffrir.",
       "sources": [
         {
-          "name": "Le Monde Économie",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html"
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/conjoncture/brie-camembert-gorgonzola-parmesan-la-france-et-l-italie-sous-la-menace-du-farm-bill-de-trump-20261226"
+        },
+        {
+          "name": "La Tribune",
+          "url": "https://www.latribune.fr/article/economie/agroconso/41583817041517/de-la-brie-de-meaux-au-jambon-de-la-foret-noire-pourquoi-les-aop-europeennes-sont-visees-par-une-loi-americaine"
+        },
+        {
+          "name": "France Info Éco",
+          "url": "https://www.franceinfo.fr/economie/commerce/ils-n-auront-jamais-le-gout-qu-on-a-ici-les-fromages-americains-porteront-ils-bientot-les-appellations-francaises_8345459.html#xtor=RSS-3-%5Beconomie%5D"
         }
       ]
     },
     {
-      "title": "Google change tout son modèle sous la pression de l'IA",
-      "why_it_matters": "Le leader de la recherche en ligne réinvente sa pub. Je retiens que nos façons d'être vus en ligne et nos budgets vont devoir suivre ce mouvement.",
-      "sources": [
-        {
-          "name": "Le Monde Économie",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html"
-        }
-      ]
-    },
-    {
-      "title": "La Défense : les bureaux s'écroulent, ventes forcées à venir",
-      "why_it_matters": "Le télétravail a laissé des traces. Je retiens que louer ou acheter des bureaux reste un pari risqué qui peut coûter cher.",
-      "sources": [
-        {
-          "name": "L'Express Économie",
-          "url": "https://www.lexpress.fr/economie/entreprises/on-commence-a-voir-des-ventes-forcees-les-bureaux-de-la-defense-cherchent-un-nouveau-souffle-7526EKPLQFGFZGH3C4N5DPS4VM/"
-        }
-      ]
-    },
-    {
-      "title": "Le prix de l'essence pousse les Français à refuser des emplois",
-      "why_it_matters": "Quand le plein coûte trop cher, les salariés fuient les longs trajets. Je vois que recruter local et ajuster les salaires s'impose.",
-      "sources": [
-        {
-          "name": "Le Monde Économie",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html"
-        }
-      ]
-    },
-    {
-      "title": "Des entreprises créent des avantages pour garder les jeunes parents",
-      "why_it_matters": "La guerre des talents passe par la qualité de vie. Je retiens que congés en plus et plannings allégés deviennent des atouts majeurs.",
+      "title": "L'État prépare un prélèvement de 40% sur l'épargne",
+      "why_it_matters": "Je note que l'État va prendre 40% sur certains comptes oubliés. Je vérifie si mes vieux livrets sont concernés.",
       "sources": [
         {
           "name": "Journal du Net",
-          "url": "https://www.journaldunet.com/management/ressources-humaines/1560701-rv1-mesures-jeunes-parents/"
+          "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560705-hf1-prelevement-compte-epargne/"
+        }
+      ]
+    },
+    {
+      "title": "Nos assurances vont payer les dégâts d'émeutes",
+      "why_it_matters": "Je retiens qu'un décret ajoute les émeutes dans les contrats auto et habitation. Mes cotisations risquent de grimper.",
+      "sources": [
+        {
+          "name": "Capital",
+          "url": "https://www.capital.fr/economie-politique/des-le-1er-janvier-votre-assurance-habitation-et-auto-financera-les-degats-des-emeutes-ce-que-prevoit-le-decret-1532908"
+        }
+      ]
+    },
+    {
+      "title": "Accident du travail : 4 ans maximum d'indemnités",
+      "why_it_matters": "Je note que dès janvier, les indemnités s'arrêtent au bout de 4 ans. Je pense à bien couvrir mes salariés et moi.",
+      "sources": [
+        {
+          "name": "Capital",
+          "url": "https://www.capital.fr/votre-carriere/accident-du-travail-apres-le-1er-janvier-vos-indemnites-journalieres-s-arreteront-au-bout-de-quatre-ans-1532910"
+        }
+      ]
+    },
+    {
+      "title": "Le Smic grimpe et entraîne certaines retraites",
+      "why_it_matters": "Je retiens que la hausse du Smic fait augmenter le minimum contributif. Ça change le calcul pour mes salariés proches de la retraite.",
+      "sources": [
+        {
+          "name": "Capital",
+          "url": "https://www.capital.fr/votre-retraite/la-hausse-du-smic-va-aussi-faire-grimper-certaines-pensions-de-retraite-des-2027-1532907"
         }
       ]
     }
