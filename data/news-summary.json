@@ -1,62 +1,74 @@
 {
-  "generated_at": "2026-12-27T11:33:37.451Z",
-  "day_label": "Dimanche 27 décembre",
+  "generated_at": "2026-12-28T13:55:55.675Z",
+  "day_label": "Lundi 28 décembre",
   "items": [
     {
-      "title": "Le farm bill de Trump menace nos fromages AOP",
-      "why_it_matters": "Je retiens que les Américains veulent utiliser nos appellations comme brie ou camembert. Nos exportateurs vont souffrir.",
+      "title": "Mistral piraté : la pépite française de l'IA dans la tourmente",
+      "why_it_matters": "Je retiens que Mistral a été piraté. Son agent Vibe est compromis. Vérifiez vos données. La confiance des startups tech françaises en prend un coup.",
       "sources": [
         {
-          "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/conjoncture/brie-camembert-gorgonzola-parmesan-la-france-et-l-italie-sous-la-menace-du-farm-bill-de-trump-20261226"
+          "name": "01net",
+          "url": "https://www.01net.com/actualites/mistral-victime-dune-cyberattaque-quelles-mesures-doivent-prendre-les-utilisateurs.html"
+        },
+        {
+          "name": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2408713-cinquante-jours-plus-tard-mistral-ai-previent-des-utilisateurs-de-son-assistant-ia-vibe-quun-intrus-a-pu-acceder-a-leurs-fichiers-sans-savoir-dire-lesquels-ont-ete-copies.html"
         },
         {
           "name": "La Tribune",
-          "url": "https://www.latribune.fr/article/economie/agroconso/41583817041517/de-la-brie-de-meaux-au-jambon-de-la-foret-noire-pourquoi-les-aop-europeennes-sont-visees-par-une-loi-americaine"
+          "url": "https://www.latribune.fr/article/tech/intelligence-artificielle/7313176356630/ia-victime-dune-cyberattaque-la-pepite-francaise-mistral-assure-avoir-maitrise-lincident"
+        }
+      ]
+    },
+    {
+      "title": "Le paracétamol fait son retour en France après 20 ans",
+      "why_it_matters": "Je note que Seqens investit 120 millions pour relocaliser le paracétamol. C'est un signal fort pour la souveraineté industrielle et les opportunités en France.",
+      "sources": [
+        {
+          "name": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/entreprises/industries/un-pari-industriel-a-120-millions-d-euros-fermee-il-y-a-pres-de-20-ans-l-usine-iseroise-de-seqens-renait-pour-concurrencer-la-chine-sur-le-paracetamol_AV-202612280293.html"
         },
         {
-          "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/economie/commerce/ils-n-auront-jamais-le-gout-qu-on-a-ici-les-fromages-americains-porteront-ils-bientot-les-appellations-francaises_8345459.html#xtor=RSS-3-%5Beconomie%5D"
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/societes/paracetamol-made-in-france-les-premieres-boites-arriveront-dans-les-pharmacies-des-juillet-20261228"
+        },
+        {
+          "name": "Le Monde Économie",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/28/paracetamol-les-premieres-boites-du-medicament-fabrique-en-france-arriveront-dans-les-pharmacies-en-juillet-2027_6826043_3234.html"
         }
       ]
     },
     {
-      "title": "L'État prépare un prélèvement de 40% sur l'épargne",
-      "why_it_matters": "Je note que l'État va prendre 40% sur certains comptes oubliés. Je vérifie si mes vieux livrets sont concernés.",
+      "title": "Les virements bancaires bloqués six jours pendant les fêtes",
+      "why_it_matters": "Je retiens que les virements SEPA sont suspendus du 1er au 3 janvier. Anticipez votre trésorerie pour payer fournisseurs et salariés sans retard.",
       "sources": [
         {
-          "name": "Journal du Net",
-          "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560705-hf1-prelevement-compte-epargne/"
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/conjoncture/les-virements-bancaires-seront-suspendus-six-jours-pendant-les-fetes-de-fin-d-annee-20261203"
         }
       ]
     },
     {
-      "title": "Nos assurances vont payer les dégâts d'émeutes",
-      "why_it_matters": "Je retiens qu'un décret ajoute les émeutes dans les contrats auto et habitation. Mes cotisations risquent de grimper.",
-      "sources": [
-        {
-          "name": "Capital",
-          "url": "https://www.capital.fr/economie-politique/des-le-1er-janvier-votre-assurance-habitation-et-auto-financera-les-degats-des-emeutes-ce-que-prevoit-le-decret-1532908"
-        }
-      ]
-    },
-    {
-      "title": "Accident du travail : 4 ans maximum d'indemnités",
-      "why_it_matters": "Je note que dès janvier, les indemnités s'arrêtent au bout de 4 ans. Je pense à bien couvrir mes salariés et moi.",
+      "title": "David Lisnard prépare des réformes par ordonnances dès 2027",
+      "why_it_matters": "Je note que le candidat veut gouverner par ordonnances dès l'été 2027. Les réformes des retraites et de la Sécu vont impacter le coût du travail.",
       "sources": [
         {
           "name": "Capital",
-          "url": "https://www.capital.fr/votre-carriere/accident-du-travail-apres-le-1er-janvier-vos-indemnites-journalieres-s-arreteront-au-bout-de-quatre-ans-1532910"
+          "url": "https://www.capital.fr/economie-politique/je-gouvernerai-largement-par-ordonnances-des-l-ete-2027-les-premieres-reformes-que-prepare-david-lisnard-1532929"
         }
       ]
     },
     {
-      "title": "Le Smic grimpe et entraîne certaines retraites",
-      "why_it_matters": "Je retiens que la hausse du Smic fait augmenter le minimum contributif. Ça change le calcul pour mes salariés proches de la retraite.",
+      "title": "Les lunettes connectées Meta interdites aux Pays-Bas",
+      "why_it_matters": "Je retiens que la justice néerlandaise suspend la vente des Ray-Ban Meta pour protéger la vie privée. La France pourrait suivre et freiner ce marché.",
       "sources": [
         {
-          "name": "Capital",
-          "url": "https://www.capital.fr/votre-retraite/la-hausse-du-smic-va-aussi-faire-grimper-certaines-pensions-de-retraite-des-2027-1532907"
+          "name": "Numerama",
+          "url": "https://www.numerama.com/tech/2408709-faut-il-interdire-les-lunettes-connectees-en-france-attention-a-ne-pas-se-tromper-de-cible.html"
+        },
+        {
+          "name": "01net",
+          "url": "https://www.01net.com/actualites/meta-contraint-de-suspendre-la-vente-de-ses-lunettes-connectees-aux-pays-bas.html"
         }
       ]
     }
