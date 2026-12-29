@@ -1,74 +1,62 @@
 {
-  "generated_at": "2026-12-28T13:55:55.675Z",
-  "day_label": "Lundi 28 décembre",
+  "generated_at": "2026-12-29T13:17:03.732Z",
+  "day_label": "Mardi 29 décembre",
   "items": [
     {
-      "title": "Mistral piraté : la pépite française de l'IA dans la tourmente",
-      "why_it_matters": "Je retiens que Mistral a été piraté. Son agent Vibe est compromis. Vérifiez vos données. La confiance des startups tech françaises en prend un coup.",
+      "title": "OpenAI change de cap : priorité aux revenus, fin de l'IA gratuite ?",
+      "why_it_matters": "Je retiens que l'ère de l'IA gratuite massive touche à sa fin. OpenAI vise la Bourse et les entreprises. Nos abonnements vont changer.",
       "sources": [
         {
-          "name": "01net",
-          "url": "https://www.01net.com/actualites/mistral-victime-dune-cyberattaque-quelles-mesures-doivent-prendre-les-utilisateurs.html"
-        },
-        {
-          "name": "Numerama",
-          "url": "https://www.numerama.com/cyberguerre/2408713-cinquante-jours-plus-tard-mistral-ai-previent-des-utilisateurs-de-son-assistant-ia-vibe-quun-intrus-a-pu-acceder-a-leurs-fichiers-sans-savoir-dire-lesquels-ont-ete-copies.html"
-        },
-        {
-          "name": "La Tribune",
-          "url": "https://www.latribune.fr/article/tech/intelligence-artificielle/7313176356630/ia-victime-dune-cyberattaque-la-pepite-francaise-mistral-assure-avoir-maitrise-lincident"
+          "name": "ZDNet France",
+          "url": "https://www.zdnet.fr/actualites/openai-change-de-cap-pour-2027-priorite-aux-revenus-plutot-qua-la-conquete-de-nouveaux-utilisateurs-511043.htm#xtor=RSS-1"
         }
       ]
     },
     {
-      "title": "Le paracétamol fait son retour en France après 20 ans",
-      "why_it_matters": "Je note que Seqens investit 120 millions pour relocaliser le paracétamol. C'est un signal fort pour la souveraineté industrielle et les opportunités en France.",
+      "title": "Le patron de Microsoft doute du retour sur investissement de l'IA",
+      "why_it_matters": "Je note que même Satya Nadella demande des preuves. Avant d'acheter un outil IA coûteux, je vais exiger des chiffres de productivité clairs.",
       "sources": [
         {
-          "name": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/entreprises/industries/un-pari-industriel-a-120-millions-d-euros-fermee-il-y-a-pres-de-20-ans-l-usine-iseroise-de-seqens-renait-pour-concurrencer-la-chine-sur-le-paracetamol_AV-202612280293.html"
-        },
-        {
-          "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/societes/paracetamol-made-in-france-les-premieres-boites-arriveront-dans-les-pharmacies-des-juillet-20261228"
-        },
-        {
-          "name": "Le Monde Économie",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/28/paracetamol-les-premieres-boites-du-medicament-fabrique-en-france-arriveront-dans-les-pharmacies-en-juillet-2027_6826043_3234.html"
+          "name": "IT for Business",
+          "url": "https://www.itforbusiness.fr/satya-nadella-doute-ia-valeur-dsi-111586"
         }
       ]
     },
     {
-      "title": "Les virements bancaires bloqués six jours pendant les fêtes",
-      "why_it_matters": "Je retiens que les virements SEPA sont suspendus du 1er au 3 janvier. Anticipez votre trésorerie pour payer fournisseurs et salariés sans retard.",
-      "sources": [
-        {
-          "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/conjoncture/les-virements-bancaires-seront-suspendus-six-jours-pendant-les-fetes-de-fin-d-annee-20261203"
-        }
-      ]
-    },
-    {
-      "title": "David Lisnard prépare des réformes par ordonnances dès 2027",
-      "why_it_matters": "Je note que le candidat veut gouverner par ordonnances dès l'été 2027. Les réformes des retraites et de la Sécu vont impacter le coût du travail.",
+      "title": "La taxe sur les logements vides double à Paris au 1er janvier",
+      "why_it_matters": "Je calcule : si j'ai un bien vacant à Paris, ça va me coûter le double. Mieux vaut le louer ou revendre avant de me faire taper dessus.",
       "sources": [
         {
           "name": "Capital",
-          "url": "https://www.capital.fr/economie-politique/je-gouvernerai-largement-par-ordonnances-des-l-ete-2027-les-premieres-reformes-que-prepare-david-lisnard-1532929"
+          "url": "https://www.capital.fr/immobilier/taxe-sur-les-logements-vacants-a-paris-ce-que-rapporte-la-mise-en-location-1532942"
         }
       ]
     },
     {
-      "title": "Les lunettes connectées Meta interdites aux Pays-Bas",
-      "why_it_matters": "Je retiens que la justice néerlandaise suspend la vente des Ray-Ban Meta pour protéger la vie privée. La France pourrait suivre et freiner ce marché.",
+      "title": "Gmail va couper les adresses Orange, Free et SFR",
+      "why_it_matters": "Je vérifie immédiatement mes comptes. Si ma boîte pro passe par une adresse FAI sur Gmail, je dois migrer avant la fermeture du service.",
       "sources": [
         {
-          "name": "Numerama",
-          "url": "https://www.numerama.com/tech/2408709-faut-il-interdire-les-lunettes-connectees-en-france-attention-a-ne-pas-se-tromper-de-cible.html"
+          "name": "Presse-citron",
+          "url": "https://www.presse-citron.net/vous-utilisez-gmail-avec-une-adresse-orange-free-ou-sfr-cest-bientot-fini/"
+        }
+      ]
+    },
+    {
+      "title": "Amendes.gouv.fr fermé après une cyberattaque, délai accordé",
+      "why_it_matters": "Je retiens que les services publics en ligne tombent aussi. J'ai un délai pour payer mais pas pour contester. Je vérifie mes échéances vite.",
+      "sources": [
+        {
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/conjoncture/bercy-accorde-un-delai-de-tolerance-pour-payer-les-amendes-en-ligne-apres-une-suspicion-de-cyberattaque-20261229"
         },
         {
-          "name": "01net",
-          "url": "https://www.01net.com/actualites/meta-contraint-de-suspendre-la-vente-de-ses-lunettes-connectees-aux-pays-bas.html"
+          "name": "Presse-citron",
+          "url": "https://www.presse-citron.net/amendes-gouv-fr-en-panne-depuis-noel-attention-vous-avez-moins-de-temps-pour-contester-votre-pv-que-pour-le-payer/"
+        },
+        {
+          "name": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2409399-finalement-un-repit-pour-les-pv-le-site-des-amendes-est-toujours-ferme-apres-un-piratage-mais-les-retardataires-auront-droit-a-un-delai-de-tolerance.html"
         }
       ]
     }
