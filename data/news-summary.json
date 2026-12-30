@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-29T13:17:03.732Z",
-  "day_label": "Mardi 29 décembre",
+  "generated_at": "2026-12-30T12:31:17.907Z",
+  "day_label": "Mercredi 30 décembre",
   "items": [
     {
-      "title": "OpenAI change de cap : priorité aux revenus, fin de l'IA gratuite ?",
-      "why_it_matters": "Je retiens que l'ère de l'IA gratuite massive touche à sa fin. OpenAI vise la Bourse et les entreprises. Nos abonnements vont changer.",
+      "title": "Cyberattaques en série : le gouvernement prévient d'interruptions prolongées",
+      "why_it_matters": "Je retiens que la France subit une vague de cyberattaques sans précédent. Le Premier ministre prévient que les sites publics vont tomber. Je vérifie la sécurité de mes outils.",
+      "sources": [
+        {
+          "name": "Tech&Co",
+          "url": "https://www.bfmtv.com/tech/cybersecurite/la-france-fait-face-a-une-vague-de-cyberattaques-sans-precedent-le-premier-ministre-previent-qu-il-faudra-accepter-des-interruptions-temporaires-de-sites-gouvernementaux-et-va-accelerer-dans-la-cybersecurite_AV-202612300317.html"
+        },
+        {
+          "name": "Capital",
+          "url": "https://www.capital.fr/economie-politique/cadastre-amendes-il-faudra-encore-accepter-ces-interruptions-de-sites-publics-previent-sebastien-lecornu-1532964"
+        },
+        {
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/conjoncture/l-etat-a-la-peine-pour-proteger-ses-administrations-contre-les-cyberattaques-20261229"
+        }
+      ]
+    },
+    {
+      "title": "94% des dirigeants de PME gagnent du temps grâce à l'IA",
+      "why_it_matters": "Je note que 94% des dirigeants de PME utilisant l'IA disent que leurs équipes gagnent un temps considérable. C'est un signal fort pour ceux qui hésitent encore.",
       "sources": [
         {
           "name": "ZDNet France",
-          "url": "https://www.zdnet.fr/actualites/openai-change-de-cap-pour-2027-priorite-aux-revenus-plutot-qua-la-conquete-de-nouveaux-utilisateurs-511043.htm#xtor=RSS-1"
+          "url": "https://www.zdnet.fr/actualites/ia-en-entreprise-94-des-dirigeants-de-pme-lutilisant-affirment-que-celle-ci-permet-a-leurs-equipes-de-gagner-un-temps-considerable-511112.htm#xtor=RSS-1"
         }
       ]
     },
     {
-      "title": "Le patron de Microsoft doute du retour sur investissement de l'IA",
-      "why_it_matters": "Je note que même Satya Nadella demande des preuves. Avant d'acheter un outil IA coûteux, je vais exiger des chiffres de productivité clairs.",
+      "title": "Urssaf : plus de contrôle sur les vendeurs Leboncoin et Vinted",
+      "why_it_matters": "Je retiens que l'Urssaf peut désormais obtenir plus de données sur les vendeurs de Leboncoin et Vinted. Si je vends en ligne, je dois vérifier ma conformité.",
+      "sources": [
+        {
+          "name": "France Info Éco",
+          "url": "https://www.franceinfo.fr/economie/impots/leboncoin-vinted-pourquoi-l-urssaf-peut-desormais-obtenir-plus-de-donnees-sur-les-vendeurs_8349923.html#xtor=RSS-3-%5Beconomie%5D"
+        }
+      ]
+    },
+    {
+      "title": "L'IA crée de la valeur concrète, mais la gouvernance reste le défi",
+      "why_it_matters": "Je note que l'IA sort du laboratoire : presque la moitié des entreprises en tire une valeur mesurable. Mais la gouvernance des agents IA va tout changer.",
       "sources": [
         {
           "name": "IT for Business",
-          "url": "https://www.itforbusiness.fr/satya-nadella-doute-ia-valeur-dsi-111586"
+          "url": "https://www.itforbusiness.fr/valeur-ia-bcg-gouvernance-agents-111591"
         }
       ]
     },
     {
-      "title": "La taxe sur les logements vides double à Paris au 1er janvier",
-      "why_it_matters": "Je calcule : si j'ai un bien vacant à Paris, ça va me coûter le double. Mieux vaut le louer ou revendre avant de me faire taper dessus.",
+      "title": "Taxe émeutes : mes assurances habitation et auto vont augmenter",
+      "why_it_matters": "Je retiens que la taxe émeutes entre en vigueur demain. Elle va alourdir mes contrats d'assurance habitation et auto. Je vérifie mon budget pour 2027.",
       "sources": [
         {
           "name": "Capital",
-          "url": "https://www.capital.fr/immobilier/taxe-sur-les-logements-vacants-a-paris-ce-que-rapporte-la-mise-en-location-1532942"
-        }
-      ]
-    },
-    {
-      "title": "Gmail va couper les adresses Orange, Free et SFR",
-      "why_it_matters": "Je vérifie immédiatement mes comptes. Si ma boîte pro passe par une adresse FAI sur Gmail, je dois migrer avant la fermeture du service.",
-      "sources": [
-        {
-          "name": "Presse-citron",
-          "url": "https://www.presse-citron.net/vous-utilisez-gmail-avec-une-adresse-orange-free-ou-sfr-cest-bientot-fini/"
-        }
-      ]
-    },
-    {
-      "title": "Amendes.gouv.fr fermé après une cyberattaque, délai accordé",
-      "why_it_matters": "Je retiens que les services publics en ligne tombent aussi. J'ai un délai pour payer mais pas pour contester. Je vérifie mes échéances vite.",
-      "sources": [
-        {
-          "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/conjoncture/bercy-accorde-un-delai-de-tolerance-pour-payer-les-amendes-en-ligne-apres-une-suspicion-de-cyberattaque-20261229"
-        },
-        {
-          "name": "Presse-citron",
-          "url": "https://www.presse-citron.net/amendes-gouv-fr-en-panne-depuis-noel-attention-vous-avez-moins-de-temps-pour-contester-votre-pv-que-pour-le-payer/"
-        },
-        {
-          "name": "Numerama",
-          "url": "https://www.numerama.com/cyberguerre/2409399-finalement-un-repit-pour-les-pv-le-site-des-amendes-est-toujours-ferme-apres-un-piratage-mais-les-retardataires-auront-droit-a-un-delai-de-tolerance.html"
+          "url": "https://www.capital.fr/economie-politique/habitation-auto-combien-la-taxe-emeutes-vous-coutera-des-vendredi-selon-olivier-moustacakis-assurland-1532961"
         }
       ]
     }
