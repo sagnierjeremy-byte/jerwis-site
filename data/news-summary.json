@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-30T12:31:17.907Z",
-  "day_label": "Mercredi 30 décembre",
+  "generated_at": "2026-12-31T12:52:16.723Z",
+  "day_label": "Jeudi 31 décembre",
   "items": [
     {
-      "title": "Cyberattaques en série : le gouvernement prévient d'interruptions prolongées",
-      "why_it_matters": "Je retiens que la France subit une vague de cyberattaques sans précédent. Le Premier ministre prévient que les sites publics vont tomber. Je vérifie la sécurité de mes outils.",
+      "title": "Cyberattaques : impôts et permis fermés jusqu'au 4 janvier",
+      "why_it_matters": "Je retiens que l'État ferme préventivement ses sites. C'est bloquant pour mes démarches et inquiétant pour la sécurité de mes données.",
       "sources": [
+        {
+          "name": "Le Monde Pixels",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaques-le-site-des-impots-ferme-jusqu-au-4-janvier-a-titre-preventif_6826975_4408996.html"
+        },
         {
           "name": "Tech&Co",
-          "url": "https://www.bfmtv.com/tech/cybersecurite/la-france-fait-face-a-une-vague-de-cyberattaques-sans-precedent-le-premier-ministre-previent-qu-il-faudra-accepter-des-interruptions-temporaires-de-sites-gouvernementaux-et-va-accelerer-dans-la-cybersecurite_AV-202612300317.html"
+          "url": "https://www.bfmtv.com/tech/actualites/cybersecurite/site-des-impots-dossier-facile-pour-renforcer-la-securite-des-services-publics-face-aux-cyberattaques-les-operations-de-maintenance-s-enchainent-et-elles-pourraient-durer-plusieurs-jours_AV-202612310266.html"
         },
         {
-          "name": "Capital",
-          "url": "https://www.capital.fr/economie-politique/cadastre-amendes-il-faudra-encore-accepter-ces-interruptions-de-sites-publics-previent-sebastien-lecornu-1532964"
-        },
-        {
-          "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/conjoncture/l-etat-a-la-peine-pour-proteger-ses-administrations-contre-les-cyberattaques-20261229"
+          "name": "Presse-citron",
+          "url": "https://www.presse-citron.net/cyberattaque-apres-les-amendes-cest-au-tour-du-site-des-permis-de-conduire-detre-suspendu/"
         }
       ]
     },
     {
-      "title": "94% des dirigeants de PME gagnent du temps grâce à l'IA",
-      "why_it_matters": "Je note que 94% des dirigeants de PME utilisant l'IA disent que leurs équipes gagnent un temps considérable. C'est un signal fort pour ceux qui hésitent encore.",
+      "title": "Le fisc transmet vos ventes en ligne à l'Urssaf, même anciennes",
+      "why_it_matters": "Je note que les petites ventes sur Vinted ou Leboncoin sont désormais traquées. Si je revends du matériel pro, je dois anticiper.",
       "sources": [
         {
-          "name": "ZDNet France",
-          "url": "https://www.zdnet.fr/actualites/ia-en-entreprise-94-des-dirigeants-de-pme-lutilisant-affirment-que-celle-ci-permet-a-leurs-equipes-de-gagner-un-temps-considerable-511112.htm#xtor=RSS-1"
+          "name": "Presse-citron",
+          "url": "https://www.presse-citron.net/vinted-leboncoin-le-fisc-peut-desormais-transmettre-trois-nouvelles-informations-sur-vous-a-lurssaf-meme-pour-vos-anciennes-ventes/"
         }
       ]
     },
     {
-      "title": "Urssaf : plus de contrôle sur les vendeurs Leboncoin et Vinted",
-      "why_it_matters": "Je retiens que l'Urssaf peut désormais obtenir plus de données sur les vendeurs de Leboncoin et Vinted. Si je vends en ligne, je dois vérifier ma conformité.",
+      "title": "Le simulateur de cotisation Urssaf mis hors service",
+      "why_it_matters": "Je retiens que l'outil de simulation est down pour une erreur de calcul. Je vérifie mes prochains paiements avant de les valider.",
       "sources": [
         {
           "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/economie/impots/leboncoin-vinted-pourquoi-l-urssaf-peut-desormais-obtenir-plus-de-donnees-sur-les-vendeurs_8349923.html#xtor=RSS-3-%5Beconomie%5D"
+          "url": "https://www.franceinfo.fr/economie/le-simulateur-de-cotisation-de-l-urssaf-mis-hors-service-des-verifications-en-cours-sur-une-possible-erreur-de-calcul_8351123.html#xtor=RSS-3-%5Beconomie%5D"
         }
       ]
     },
     {
-      "title": "L'IA crée de la valeur concrète, mais la gouvernance reste le défi",
-      "why_it_matters": "Je note que l'IA sort du laboratoire : presque la moitié des entreprises en tire une valeur mesurable. Mais la gouvernance des agents IA va tout changer.",
-      "sources": [
-        {
-          "name": "IT for Business",
-          "url": "https://www.itforbusiness.fr/valeur-ia-bcg-gouvernance-agents-111591"
-        }
-      ]
-    },
-    {
-      "title": "Taxe émeutes : mes assurances habitation et auto vont augmenter",
-      "why_it_matters": "Je retiens que la taxe émeutes entre en vigueur demain. Elle va alourdir mes contrats d'assurance habitation et auto. Je vérifie mon budget pour 2027.",
+      "title": "Assurance émeutes obligatoire : vos contrats vont grimper",
+      "why_it_matters": "Je note que les assureurs doivent couvrir les émeutes dès demain. Mon contrat pro va probablement coûter plus cher.",
       "sources": [
         {
           "name": "Capital",
-          "url": "https://www.capital.fr/economie-politique/habitation-auto-combien-la-taxe-emeutes-vous-coutera-des-vendredi-selon-olivier-moustacakis-assurland-1532961"
+          "url": "https://www.capital.fr/economie-politique/vos-assurances-paieront-pour-les-emeutes-des-demain-meme-le-macroniste-sylvain-maillard-juge-cela-inacceptable-1532988"
+        }
+      ]
+    },
+    {
+      "title": "Comptes oubliés : l'État prend 40% de vos avoirs dès demain",
+      "why_it_matters": "Je retiens que l'État récupère 40% des comptes et assurances vie oubliés. Je vérifie mes vieux contrats avant qu'ils ne disparaissent.",
+      "sources": [
+        {
+          "name": "Capital",
+          "url": "https://www.capital.fr/votre-argent/comptes-et-assurances-vie-oublies-40-partiront-a-l-etat-des-demain-ce-que-prevoit-la-loi-si-vous-les-reclamez-1532986"
         }
       ]
     }
