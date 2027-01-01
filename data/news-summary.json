@@ -1,62 +1,66 @@
 {
-  "generated_at": "2026-12-31T12:52:16.723Z",
-  "day_label": "Jeudi 31 décembre",
+  "generated_at": "2027-01-01T13:22:46.385Z",
+  "day_label": "Vendredi 1 janvier",
   "items": [
     {
-      "title": "Cyberattaques : impôts et permis fermés jusqu'au 4 janvier",
-      "why_it_matters": "Je retiens que l'État ferme préventivement ses sites. C'est bloquant pour mes démarches et inquiétant pour la sécurité de mes données.",
+      "title": "Cyberattaques : l'État crée une cellule de crise",
+      "why_it_matters": "Je note que les attaques sur les services publics s'intensifient. Je vérifie la sécurité de mes données et de mes outils cloud sans attendre.",
       "sources": [
         {
-          "name": "Le Monde Pixels",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaques-le-site-des-impots-ferme-jusqu-au-4-janvier-a-titre-preventif_6826975_4408996.html"
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/politique/cyberattaques-contre-les-services-publics-sebastien-lecornu-presidera-lundi-une-cellule-interministerielle-de-crise-20270101"
+        },
+        {
+          "name": "L'Express Économie",
+          "url": "https://www.lexpress.fr/economie/high-tech/vague-de-cyberattaques-sans-precedent-en-france-derriere-lalerte-de-sebastien-lecornu-les-chantiers-5PP4BUPTGJCGJLYPAXWRQTJ6NQ/"
         },
         {
           "name": "Tech&Co",
-          "url": "https://www.bfmtv.com/tech/actualites/cybersecurite/site-des-impots-dossier-facile-pour-renforcer-la-securite-des-services-publics-face-aux-cyberattaques-les-operations-de-maintenance-s-enchainent-et-elles-pourraient-durer-plusieurs-jours_AV-202612310266.html"
+          "url": "https://www.bfmtv.com/tech/cybersecurite/c-est-un-jeu-du-chat-et-de-la-souris-entre-outil-d-industrialisation-des-attaques-pour-les-hackers-et-menace-pour-le-chiffrement-comment-l-ia-a-mis-a-terre-la-cybersecurite-en-2026_AV-202701010221.html"
         },
         {
-          "name": "Presse-citron",
-          "url": "https://www.presse-citron.net/cyberattaque-apres-les-amendes-cest-au-tour-du-site-des-permis-de-conduire-detre-suspendu/"
+          "name": "Frandroid IA",
+          "url": "https://www.frandroid.com/marques/plaud/3382667_plaud-pirate-des-intrus-ont-accede-a-des-enregistrements-et-des-transcriptions-de-clients"
         }
       ]
     },
     {
-      "title": "Le fisc transmet vos ventes en ligne à l'Urssaf, même anciennes",
-      "why_it_matters": "Je note que les petites ventes sur Vinted ou Leboncoin sont désormais traquées. Si je revends du matériel pro, je dois anticiper.",
+      "title": "Les agents IA remplacent déjà les tâches admin",
+      "why_it_matters": "Je retiens que l'IA gère maintenant seule les mails et les factures. Cela change mon organisation et mes besoins en recrutement.",
       "sources": [
         {
-          "name": "Presse-citron",
-          "url": "https://www.presse-citron.net/vinted-leboncoin-le-fisc-peut-desormais-transmettre-trois-nouvelles-informations-sur-vous-a-lurssaf-meme-pour-vos-anciennes-ventes/"
+          "name": "Frandroid IA",
+          "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3381971_mails-factures-agenda-comment-les-agents-ia-ont-commence-a-nous-remplacer-en-2026"
         }
       ]
     },
     {
-      "title": "Le simulateur de cotisation Urssaf mis hors service",
-      "why_it_matters": "Je retiens que l'outil de simulation est down pour une erreur de calcul. Je vérifie mes prochains paiements avant de les valider.",
+      "title": "L'économie française a sérieusement décroché en 2026",
+      "why_it_matters": "Je note que la dette et l'inflation grimpent vite. Je serre ma trésorerie et je reporte les gros investissements.",
       "sources": [
         {
-          "name": "France Info Éco",
-          "url": "https://www.franceinfo.fr/economie/le-simulateur-de-cotisation-de-l-urssaf-mis-hors-service-des-verifications-en-cours-sur-une-possible-erreur-de-calcul_8351123.html#xtor=RSS-3-%5Beconomie%5D"
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/conjoncture/croissance-en-berne-flambee-de-l-inflation-explosion-de-la-dette-le-decrochage-de-l-economie-francaise-en-2026-en-cinq-infographies-20270101"
         }
       ]
     },
     {
-      "title": "Assurance émeutes obligatoire : vos contrats vont grimper",
-      "why_it_matters": "Je note que les assureurs doivent couvrir les émeutes dès demain. Mon contrat pro va probablement coûter plus cher.",
+      "title": "La justice peine à encadrer les dégâts de l'IA",
+      "why_it_matters": "Je retiens que le droit actuel ne protège pas assez. Si mon outil IA cause un préjudice, je risque d'être seul jugé responsable.",
       "sources": [
         {
-          "name": "Capital",
-          "url": "https://www.capital.fr/economie-politique/vos-assurances-paieront-pour-les-emeutes-des-demain-meme-le-macroniste-sylvain-maillard-juge-cela-inacceptable-1532988"
+          "name": "Le Monde Pixels",
+          "url": "https://www.lemonde.fr/idees/article/2027/01/01/le-droit-de-la-responsabilite-civile-ne-peut-pas-a-lui-seul-encadrer-l-ia_6827289_3232.html"
         }
       ]
     },
     {
-      "title": "Comptes oubliés : l'État prend 40% de vos avoirs dès demain",
-      "why_it_matters": "Je retiens que l'État récupère 40% des comptes et assurances vie oubliés. Je vérifie mes vieux contrats avant qu'ils ne disparaissent.",
+      "title": "Plusieurs règles changent pour mon budget ce 1er janvier",
+      "why_it_matters": "Je note la hausse du gaz, du passe Navigo et les nouvelles règles sur les impayés de loyer. Je mets mes budgets à jour.",
       "sources": [
         {
-          "name": "Capital",
-          "url": "https://www.capital.fr/votre-argent/comptes-et-assurances-vie-oublies-40-partiront-a-l-etat-des-demain-ce-que-prevoit-la-loi-si-vous-les-reclamez-1532986"
+          "name": "Le Monde Économie",
+          "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html"
         }
       ]
     }
