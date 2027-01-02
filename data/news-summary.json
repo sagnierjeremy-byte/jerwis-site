@@ -1,66 +1,70 @@
 {
-  "generated_at": "2027-01-01T13:22:46.385Z",
-  "day_label": "Vendredi 1 janvier",
+  "generated_at": "2027-01-02T11:55:58.498Z",
+  "day_label": "Samedi 2 janvier",
   "items": [
     {
-      "title": "Cyberattaques : l'État crée une cellule de crise",
-      "why_it_matters": "Je note que les attaques sur les services publics s'intensifient. Je vérifie la sécurité de mes données et de mes outils cloud sans attendre.",
+      "title": "Tempête Éric : 350 000 foyers sans électricité, trains bloqués",
+      "why_it_matters": "Je retiens que la tempête bloque encore trains et électricité. Si vous avez des salariés ou des livraisons en France, vérifiez vos plans de continuité.",
       "sources": [
         {
           "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/politique/cyberattaques-contre-les-services-publics-sebastien-lecornu-presidera-lundi-une-cellule-interministerielle-de-crise-20270101"
+          "url": "https://www.lefigaro.fr/actualite-france/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-12-departements-en-vigilance-orange-ce-samedi-20270102"
         },
         {
-          "name": "L'Express Économie",
-          "url": "https://www.lexpress.fr/economie/high-tech/vague-de-cyberattaques-sans-precedent-en-france-derriere-lalerte-de-sebastien-lecornu-les-chantiers-5PP4BUPTGJCGJLYPAXWRQTJ6NQ/"
+          "name": "Numerama",
+          "url": "https://www.numerama.com/vroom/2411665-rails-bloques-vols-annules-routes-encombrees-le-bilan-de-la-tempete-eric-au-lendemain-du-nouvel-an.html"
         },
         {
-          "name": "Tech&Co",
-          "url": "https://www.bfmtv.com/tech/cybersecurite/c-est-un-jeu-du-chat-et-de-la-souris-entre-outil-d-industrialisation-des-attaques-pour-les-hackers-et-menace-pour-le-chiffrement-comment-l-ia-a-mis-a-terre-la-cybersecurite-en-2026_AV-202701010221.html"
-        },
-        {
-          "name": "Frandroid IA",
-          "url": "https://www.frandroid.com/marques/plaud/3382667_plaud-pirate-des-intrus-ont-accede-a-des-enregistrements-et-des-transcriptions-de-clients"
+          "name": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/entreprises/energie/la-tempete-eric-paralyse-encore-une-partie-de-la-france-350-000-foyers-restent-prives-d-electricite-la-bourgogne-franche-comte-est-de-loin-la-plus-touchee_AD-202701020117.html"
         }
       ]
     },
     {
-      "title": "Les agents IA remplacent déjà les tâches admin",
-      "why_it_matters": "Je retiens que l'IA gère maintenant seule les mails et les factures. Cela change mon organisation et mes besoins en recrutement.",
+      "title": "Claude a fuité les titres de nos conversations pendant 2 ans",
+      "why_it_matters": "Je note qu'Anthropic a envoyé par erreur des titres de conversations à un prestataire. Si vous utilisez Claude pour du confidentiel, méfiance.",
       "sources": [
         {
-          "name": "Frandroid IA",
-          "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3381971_mails-factures-agenda-comment-les-agents-ia-ont-commence-a-nous-remplacer-en-2026"
+          "name": "Actu IA",
+          "url": "https://www.actuia.com/actualite/claude-a-transmis-pendant-deux-ans-et-demi-des-titres-de-conversations-a-un-prestataire-antifraude/"
         }
       ]
     },
     {
-      "title": "L'économie française a sérieusement décroché en 2026",
-      "why_it_matters": "Je note que la dette et l'inflation grimpent vite. Je serre ma trésorerie et je reporte les gros investissements.",
+      "title": "L'État va prélever 40 % sur les Livret A oubliés",
+      "why_it_matters": "Je retiens que l'État va piocher dans les livrets dormants. C'est un signal sur la pression fiscale et la gestion de votre trésorerie.",
+      "sources": [
+        {
+          "name": "Presse-citron",
+          "url": "https://www.presse-citron.net/livret-a-cest-officiel-letat-va-prelever-40-directement-sur-votre-compte-en-2027/"
+        }
+      ]
+    },
+    {
+      "title": "Piratages dopés à l'IA : la cybersécurité s'alarme pour 2027",
+      "why_it_matters": "Je retiens que les attaques contre banques et transports se renforcent avec l'IA. Pensez à vérifier la sécurité de vos outils.",
       "sources": [
         {
           "name": "Le Figaro Économie",
-          "url": "https://www.lefigaro.fr/conjoncture/croissance-en-berne-flambee-de-l-inflation-explosion-de-la-dette-le-decrochage-de-l-economie-francaise-en-2026-en-cinq-infographies-20270101"
+          "url": "https://www.lefigaro.fr/secteur/high-tech/piratages-des-banques-et-des-transports-dopes-a-l-ia-cybersecurite-2027-sera-t-elle-vraiment-l-annee-de-tous-les-dangers-20270102"
         }
       ]
     },
     {
-      "title": "La justice peine à encadrer les dégâts de l'IA",
-      "why_it_matters": "Je retiens que le droit actuel ne protège pas assez. Si mon outil IA cause un préjudice, je risque d'être seul jugé responsable.",
+      "title": "Air France suspend ses vols vers le Moyen-Orient",
+      "why_it_matters": "Je note que les frappes au Moyen-Orient bloquent le trafic aérien. Si vous avez des déplacements ou fournisseurs là-bas, prévoyez du retard.",
       "sources": [
         {
-          "name": "Le Monde Pixels",
-          "url": "https://www.lemonde.fr/idees/article/2027/01/01/le-droit-de-la-responsabilite-civile-ne-peut-pas-a-lui-seul-encadrer-l-ia_6827289_3232.html"
-        }
-      ]
-    },
-    {
-      "title": "Plusieurs règles changent pour mon budget ce 1er janvier",
-      "why_it_matters": "Je note la hausse du gaz, du passe Navigo et les nouvelles règles sur les impayés de loyer. Je mets mes budgets à jour.",
-      "sources": [
+          "name": "France Info Éco",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_8353394.html"
+        },
         {
-          "name": "Le Monde Économie",
-          "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html"
+          "name": "Le Figaro Économie",
+          "url": "https://www.lefigaro.fr/societes/guerre-au-moyen-orient-air-france-suspend-ses-vols-vers-plusieurs-pays-20270102"
+        },
+        {
+          "name": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/entreprises/transports/british-airways-lufthansa-et-maintenant-air-france-les-bombardements-au-moyen-orient-paralysent-le-trafic-aerien-international_AD-202701020139.html"
         }
       ]
     }
